@@ -4158,7 +4158,7 @@
     ],
     "triggerClue": "«propósito de las etapas de ingesta y preparación de datos»",
     "mentalRule": "La ingesta y preparación limpian, transforman y etiquetan datos crudos para que el modelo pueda entrenarse con calidad.",
-    "exp": "Más del 80% del esfuerzo del ciclo de vida de IA está en recolectar, limpiar (valores faltantes, anomalías) y transformar los datos crudos."
+    "exp": "Una gran parte del esfuerzo del ciclo de vida de IA está en recolectar, limpiar (valores faltantes, anomalías) y transformar los datos crudos para que sean utilizables."
   },
   {
     "id": "C92",
@@ -4205,7 +4205,7 @@
     "subtopicId": "3.3",
     "confusionPairId": "rag-vs-finetuning",
     "topic": "Propósito del Grounding",
-    "q": "¿Cuál es el propósito fundamental del Grounding (anclaje) en la IA generativa?",
+    "q": "¿Cuál es el propósito fundamental de la Fundamentación (grounding) en la IA generativa?",
     "options": [
       [
         "A",
@@ -4425,7 +4425,7 @@
     "options": [
       [
         "A",
-        "Realiza grounding (anclaje), conectando las salidas del Gem a fuentes específicas y verificables para mantener la consistencia.",
+        "Realiza fundamentación (grounding), conectando las salidas del Gem a fuentes específicas y verificables para mantener la consistencia.",
         true
       ],
       [
@@ -4817,7 +4817,7 @@
     "subtopicId": "1.1",
     "confusionPairId": "ml-approaches",
     "topic": "Aprendizaje Supervisado (Detección de Fraude)",
-    "q": "Se entrena un modelo para detectar fraude con tarjetas con un conjunto de datos donde cada transacción está etiquetada como \"fraudulenta\" o \"legítima\".",
+    "q": "Se entrena un modelo para detectar fraude con tarjetas con un conjunto de datos donde cada transacción está etiquetada como \"fraudulenta\" o \"legítima\". ¿Qué enfoque de aprendizaje automático es?",
     "options": [
       [
         "A",
@@ -4853,7 +4853,7 @@
     "subtopicId": "1.1",
     "confusionPairId": "ml-approaches",
     "topic": "Aprendizaje por Refuerzo en Navegación",
-    "q": "Un agente aprende a salir de un laberinto probando caminos: recibe recompensa si se acerca a la salida y castigo si choca.",
+    "q": "Un agente aprende a salir de un laberinto probando caminos: recibe recompensa si se acerca a la salida y castigo si choca. ¿Qué enfoque de aprendizaje automático es?",
     "options": [
       [
         "A",
@@ -4908,7 +4908,7 @@
       ],
       [
         "D",
-        "Ejecutar Gemini Nano sin conexión a internet mediante LiteRT.",
+        "Mayor capacidad ilimitada de cómputo al depender siempre de un clúster en la nube.",
         false
       ]
     ],
@@ -5033,7 +5033,7 @@
     "subtopicId": "1.1",
     "confusionPairId": "ml-approaches",
     "topic": "Aprendizaje por Refuerzo en Videojuegos",
-    "q": "Una empresa crea un personaje de videojuego que aprende a moverse por un entorno complejo: puntaje positivo si logra algo, negativo si choca o pierde progreso.",
+    "q": "Una empresa crea un personaje de videojuego que aprende a moverse por un entorno complejo: puntaje positivo si logra algo, negativo si choca o pierde progreso. ¿Qué enfoque de aprendizaje automático es?",
     "options": [
       [
         "A",
@@ -5249,7 +5249,7 @@
     "subtopicId": "2.4",
     "confusionPairId": null,
     "topic": "Asistencia en el IDE con Gemini Code Assist",
-    "q": "Un equipo de desarrollo quiere una herramienta en su IDE que sugiera código, genere bloques desde descripciones en lenguaje natural y explique código existente.",
+    "q": "Un equipo de desarrollo quiere una herramienta en su IDE que sugiera código, genere bloques desde descripciones en lenguaje natural y explique código existente. ¿Qué herramienta conviene?",
     "options": [
       [
         "A",
@@ -5321,7 +5321,7 @@
     "subtopicId": "2.5",
     "confusionPairId": "studio-vs-agent-studio",
     "topic": "Prototipado Rápido con Google AI Studio",
-    "q": "Un aficionado quiere prototipar rápido con modelos Gemini en una interfaz web fácil de usar, sin integración inmediata con Google Cloud.",
+    "q": "Un aficionado quiere prototipar rápido con modelos Gemini en una interfaz web fácil de usar, sin integración inmediata con Google Cloud. ¿Qué herramienta conviene?",
     "options": [
       [
         "A",
@@ -5393,7 +5393,7 @@
     "subtopicId": "2.3",
     "confusionPairId": "cx-suite",
     "topic": "Búsqueda Externa Empresarial con Agent Search",
-    "q": "Un e-commerce con un catálogo enorme y muchos documentos de soporte, donde los clientes no encuentran información, quiere mejorar la búsqueda del sitio, bajar costos de soporte y subir la satisfacción.",
+    "q": "Un e-commerce con un catálogo enorme y muchos documentos de soporte, donde los clientes no encuentran información, quiere mejorar la búsqueda del sitio, bajar costos de soporte y subir la satisfacción. ¿Qué solución de Google Cloud conviene?",
     "options": [
       [
         "A",
@@ -5429,7 +5429,7 @@
     "subtopicId": "2.4",
     "confusionPairId": "rag-vs-finetuning",
     "topic": "RAG Prediseñada con Agent Search",
-    "q": "Un e-commerce con un catálogo muy cambiante quiere mejorar la precisión y eficiencia de la búsqueda para clientes y para su equipo de soporte.",
+    "q": "Un e-commerce con un catálogo muy cambiante quiere mejorar la precisión y eficiencia de la búsqueda para clientes y para su equipo de soporte. ¿Qué solución conviene?",
     "options": [
       [
         "A",
@@ -5717,7 +5717,7 @@
     "subtopicId": "3.3",
     "confusionPairId": "rag-vs-finetuning",
     "topic": "Fundamentación (Grounding) contra Alucinaciones",
-    "q": "¿En qué consiste el grounding para mitigar alucinaciones y mejorar la exactitud?",
+    "q": "¿En qué consiste la fundamentación (grounding) para mitigar alucinaciones y mejorar la exactitud?",
     "options": [
       [
         "A",
@@ -5757,7 +5757,7 @@
     "options": [
       [
         "A",
-        "Todas las opciones: correos de clientes, transcripciones de llamadas y contenido multimedia (audio, video, imágenes)",
+        "Correos de clientes, transcripciones de llamadas y contenido multimedia (audio, video, imágenes)",
         true
       ],
       [
@@ -5825,7 +5825,7 @@
     "subtopicId": "3.2",
     "confusionPairId": null,
     "topic": "Instrucciones Basadas en Funciones (Role Prompting)",
-    "q": "\"Actúa como un asesor financiero con experiencia y explica los riesgos de invertir en criptomonedas a un principiante\".",
+    "q": "\"Actúa como un asesor financiero con experiencia y explica los riesgos de invertir en criptomonedas a un principiante\". ¿Qué técnica de instrucciones se usa?",
     "options": [
       [
         "A",
@@ -5861,7 +5861,7 @@
     "subtopicId": "3.2",
     "confusionPairId": null,
     "topic": "Encadenamiento de Instrucciones (Prompt Chaining)",
-    "q": "Primero pides a Gemini un plan de negocio para una cafetería y luego, en la misma conversación, una estrategia de marketing de tres meses para esa cafetería.",
+    "q": "Primero pides a Gemini un plan de negocio para una cafetería y luego, en la misma conversación, una estrategia de marketing de tres meses para esa cafetería. ¿Qué técnica de instrucciones es?",
     "options": [
       [
         "A",
@@ -6077,7 +6077,7 @@
     "subtopicId": "2.3",
     "confusionPairId": "cx-suite",
     "topic": "Analítica Conversacional con Conversational Insights",
-    "q": "Una organización quiere entender tendencias, problemas recurrentes y sentimiento de los clientes en chatbots y en atención con agentes humanos, a partir de sus conversaciones. ¿Qué componente de Customer Engagement Suite usa?",
+    "q": "Una organización quiere entender tendencias, problemas recurrentes y sentimiento de los clientes en chatbots y en atención con agentes humanos, a partir de sus conversaciones. ¿Qué componente del Paquete de interacción con los clientes de Google usa?",
     "options": [
       [
         "A",
@@ -6101,7 +6101,7 @@
       ]
     ],
     "triggerClue": "«entender tendencias, problemas recurrentes y sentimiento en conversaciones»",
-    "mentalRule": "Para analizar tendencias y sentimiento histórico de llamadas y chats en Customer Engagement Suite, usa Conversational Insights.",
+    "mentalRule": "Para analizar tendencias y sentimiento histórico de llamadas y chats en el Paquete de interacción con los clientes de Google, usa Conversational Insights.",
     "exp": "Conversational Insights analiza grandes volúmenes de conversaciones (de chatbots y agentes humanos) para detectar motivos de contacto, temas emergentes, sentimiento del cliente y oportunidades de mejora."
   },
   {

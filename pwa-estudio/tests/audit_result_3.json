@@ -1,0 +1,259 @@
+{
+ "batch": 3,
+ "audited_count": 58,
+ "verified_ids": [
+  "C90",
+  "C91",
+  "C92",
+  "C93",
+  "C94",
+  "C95",
+  "C96",
+  "C97",
+  "C98",
+  "C99",
+  "C100",
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "M6",
+  "M7",
+  "M8",
+  "M9",
+  "M10",
+  "M11",
+  "M12",
+  "M13",
+  "M14",
+  "M15",
+  "M16",
+  "M17",
+  "M18",
+  "M19",
+  "M20",
+  "M21",
+  "M22",
+  "M23",
+  "M24",
+  "M25",
+  "M26",
+  "M27",
+  "M28",
+  "M29",
+  "M30",
+  "M31",
+  "M32",
+  "M33",
+  "M34",
+  "M35",
+  "M36",
+  "M37",
+  "M38",
+  "M39",
+  "M40",
+  "M41",
+  "M42",
+  "M43",
+  "M44",
+  "M45",
+  "M46",
+  "M47"
+ ],
+ "passed_clean_count": 42,
+ "issues_found": [
+  {
+   "id": "C93",
+   "severity": "TRANSLATION_NUANCE",
+   "reason": "Término oficial Spanish-Modern es Fundamentación.",
+   "proposed_fix": {
+    "q": "¿Cuál es el propósito fundamental de la Fundamentación (grounding) en la IA generativa?"
+   }
+  },
+  {
+   "id": "C99",
+   "severity": "TRANSLATION_NUANCE",
+   "reason": "Usar 'Fundamentación (grounding)' en lugar de 'anclaje'.",
+   "proposed_fix": {
+    "options": [
+     [
+      "A",
+      "Realiza fundamentación (grounding), conectando las salidas del Gem a fuentes específicas y verificables para mantener la consistencia.",
+      true
+     ],
+     [
+      "B",
+      "Reduce la ventana de contexto del modelo a cero tokens.",
+      false
+     ],
+     [
+      "C",
+      "Convierte al Gem en un agente determinista basado únicamente en árboles de decisión.",
+      false
+     ],
+     [
+      "D",
+      "Obliga al Gem a buscar únicamente en redes sociales externas.",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M35",
+   "severity": "TRANSLATION_NUANCE",
+   "reason": "Usar término oficial Fundamentación.",
+   "proposed_fix": {
+    "q": "¿En qué consiste la fundamentación (grounding) para mitigar alucinaciones y mejorar la exactitud?"
+   }
+  },
+  {
+   "id": "C91",
+   "severity": "EXPLANATION_OR_RULE_FIX",
+   "reason": "Cifra '80%' no está respaldada por el currículo oficial.",
+   "proposed_fix": {
+    "exp": "Una gran parte del esfuerzo del ciclo de vida de IA está en recolectar, limpiar (valores faltantes, anomalías) y transformar los datos crudos para que sean utilizables."
+   }
+  },
+  {
+   "id": "M10",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Se entrena un modelo para detectar fraude con tarjetas con un conjunto de datos donde cada transacción está etiquetada como \"fraudulenta\" o \"legítima\". ¿Qué enfoque de aprendizaje automático es?"
+   }
+  },
+  {
+   "id": "M11",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Un agente aprende a salir de un laberinto probando caminos: recibe recompensa si se acerca a la salida y castigo si choca. ¿Qué enfoque de aprendizaje automático es?"
+   }
+  },
+  {
+   "id": "M16",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Una empresa crea un personaje de videojuego que aprende a moverse por un entorno complejo: puntaje positivo si logra algo, negativo si choca o pierde progreso. ¿Qué enfoque de aprendizaje automático es?"
+   }
+  },
+  {
+   "id": "M22",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Un equipo de desarrollo quiere una herramienta en su IDE que sugiera código, genere bloques desde descripciones en lenguaje natural y explique código existente. ¿Qué herramienta conviene?"
+   }
+  },
+  {
+   "id": "M24",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Un aficionado quiere prototipar rápido con modelos Gemini en una interfaz web fácil de usar, sin integración inmediata con Google Cloud. ¿Qué herramienta conviene?"
+   }
+  },
+  {
+   "id": "M26",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Un e-commerce con un catálogo enorme y muchos documentos de soporte, donde los clientes no encuentran información, quiere mejorar la búsqueda del sitio, bajar costos de soporte y subir la satisfacción. ¿Qué solución de Google Cloud conviene?"
+   }
+  },
+  {
+   "id": "M27",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Un e-commerce con un catálogo muy cambiante quiere mejorar la precisión y eficiencia de la búsqueda para clientes y para su equipo de soporte. ¿Qué solución conviene?"
+   }
+  },
+  {
+   "id": "M38",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "\"Actúa como un asesor financiero con experiencia y explica los riesgos de invertir en criptomonedas a un principiante\". ¿Qué técnica de instrucciones se usa?"
+   }
+  },
+  {
+   "id": "M39",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Stem sin pregunta explícita (vago); añadir interrogante.",
+   "proposed_fix": {
+    "q": "Primero pides a Gemini un plan de negocio para una cafetería y luego, en la misma conversación, una estrategia de marketing de tres meses para esa cafetería. ¿Qué técnica de instrucciones es?"
+   }
+  },
+  {
+   "id": "M12",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Distractor D (ejecutar Gemini Nano sin conexión) describe también una ventaja real del borde; es arguably verdadero. Reemplazado por distractor claramente falso, misma letra TRUE.",
+   "proposed_fix": {
+    "options": [
+     [
+      "A",
+      "Menor latencia, respuestas más rápidas y mayor privacidad porque los datos se quedan en local",
+      true
+     ],
+     [
+      "B",
+      "Reentrenar el modelo desde cero con datos no etiquetados en una GPU local.",
+      false
+     ],
+     [
+      "C",
+      "Google Cloud Contact Center as a Service (CCaaS) para enrutamiento telefónico.",
+      false
+     ],
+     [
+      "D",
+      "Mayor capacidad ilimitada de cómputo al depender siempre de un clúster en la nube.",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M36",
+   "severity": "AMBIGUOUS_OPTION",
+   "reason": "Opción A dice 'Todas las opciones' pero B-D no son datos; redacción incoherente. Reformular sin 'todas las opciones'.",
+   "proposed_fix": {
+    "options": [
+     [
+      "A",
+      "Correos de clientes, transcripciones de llamadas y contenido multimedia (audio, video, imágenes)",
+      true
+     ],
+     [
+      "B",
+      "Reentrenar el modelo desde cero con datos no etiquetados en una GPU local.",
+      false
+     ],
+     [
+      "C",
+      "Google Cloud Contact Center as a Service (CCaaS) para enrutamiento telefónico.",
+      false
+     ],
+     [
+      "D",
+      "Ejecutar Gemini Nano sin conexión a internet mediante LiteRT.",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M45",
+   "severity": "TRANSLATION_NUANCE",
+   "reason": "'Customer Engagement Suite' debe ser 'Paquete de interacción con los clientes de Google' (Spanish-Modern); RULE también.",
+   "proposed_fix": {
+    "q": "Una organización quiere entender tendencias, problemas recurrentes y sentimiento de los clientes en chatbots y en atención con agentes humanos, a partir de sus conversaciones. ¿Qué componente del Paquete de interacción con los clientes de Google usa?",
+    "mentalRule": "Para analizar tendencias y sentimiento histórico de llamadas y chats en el Paquete de interacción con los clientes de Google, usa Conversational Insights."
+   }
+  }
+ ]
+}
