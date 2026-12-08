@@ -1,0 +1,1657 @@
+{
+  "examMeta": {
+    "code": "PR000309",
+    "name": "Google Cloud Certified - Generative AI Leader",
+    "language": "Spanish-Modern (Español Moderno)",
+    "date_iso": "2027-01-19T08:45:00-05:00",
+    "date_label": "Martes, 19 de enero de 2027",
+    "checkin_time": "8:45 AM (America/Bogota - COT)",
+    "start_time": "9:15 AM (America/Bogota - COT)",
+    "length_minutes": 105,
+    "questions_range": "50 a 60 preguntas de opción múltiple",
+    "registration_id": "554638420",
+    "order_number": "0082-2031-7990"
+  },
+  "rebrandingDictionary": [
+    {
+      "old": "Vertex AI (Plataforma unificada ML)",
+      "exam_es": "Gemini Enterprise Agent Platform / Agent Platform",
+      "tip": "En la Guía Oficial en español aparece como 'Agent Platform' o 'Gemini Enterprise Agent Platform'."
+    },
+    {
+      "old": "Vertex AI Studio",
+      "exam_es": "Agent Studio",
+      "tip": "Producción empresarial a escala con IAM (distinto de Google AI Studio que es para prototipado rápido gratuito)."
+    },
+    {
+      "old": "Vertex AI Search",
+      "exam_es": "Agent Search (en Gemini Enterprise Agent Platform)",
+      "tip": "Motor de búsqueda empresarial y RAG prediseñada ('RAG prediseñada con Agent Search')."
+    },
+    {
+      "old": "Google Agentspace",
+      "exam_es": "Gemini Enterprise",
+      "tip": "Portal central de búsqueda multimodal y agentes internos conectados a datos de la empresa."
+    },
+    {
+      "old": "NotebookLM / NotebookLM Enterprise",
+      "exam_es": "Gemini Notebook / API de Gemini Notebook",
+      "tip": "Asistente de investigación anclado exclusivamente en los documentos subidos por el usuario."
+    },
+    {
+      "old": "Vertex AI AutoML / Feature Store",
+      "exam_es": "Agent Platform AutoML / Agent Platform Feature Store",
+      "tip": "Entrenamiento sin código y almacén de características dentro de Agent Platform."
+    },
+    {
+      "old": "Google Customer Engagement Suite / Contact Center AI",
+      "exam_es": "Paquete de interacción con los clientes de Google",
+      "tip": "Incluye: Agentes conversacionales (CX Agent Studio), Agent Assist, Conversational Insights y Centro de contacto como servicio (CCaaS)."
+    },
+    {
+      "old": "Prompt Engineering / Prompt Tuning",
+      "exam_es": "Ingeniería de instrucciones / Ajuste de instrucciones",
+      "tip": "En Spanish-Modern 'Prompt' se traduce consistentemente como 'Instrucción'."
+    },
+    {
+      "old": "Zero-shot / One-shot / Few-shot / Role prompting",
+      "exam_es": "Sin ejemplos / Con un solo ejemplo / Con varios ejemplos / Instrucciones basadas en funciones",
+      "tip": "¡Ojo! 'Role prompting' en el examen en español aparece como 'Instrucciones basadas en funciones'."
+    },
+    {
+      "old": "Prompt Chaining / Chain-of-Thought (CoT)",
+      "exam_es": "Encadenamiento de instrucciones / Cadena de pensamientos",
+      "tip": "Y ReAct aparece como 'Escritura de instrucciones ReAct'."
+    },
+    {
+      "old": "Grounding / Retrieval-Augmented Generation (RAG)",
+      "exam_es": "Fundamentación / Generación mejorada por recuperación (RAG)",
+      "tip": "Las 3 ofertas oficiales en el examen: 1) RAG prediseñada con Agent Search, 2) APIs de RAG, 3) Fundamentación en la Búsqueda de Google."
+    },
+    {
+      "old": "First-party data / Third-party data / World data",
+      "exam_es": "Datos empresariales de origen / Datos de terceros / Datos mundiales",
+      "tip": "Términos exactos de la Sección 3.3 para diferenciar tipos de fundamentación."
+    },
+    {
+      "old": "Top-P (Nucleus sampling) / Edge cases / Drift",
+      "exam_es": "Top-P (muestreo de núcleo) / Casos extremos / Monitoreo de las desviaciones",
+      "tip": "Y Human-in-the-loop (HITL) se traduce como 'Interacción humana (HITL)'."
+    },
+    {
+      "old": "Foundation Models / Data Ingestion",
+      "exam_es": "Modelos de base / Transferencia de datos",
+      "tip": "'Data ingestion' en la Sección 1.1 se traduce como 'Transferencia de datos'."
+    }
+  ],
+  "studyPlanWeeks": [
+    {
+      "week": "Semana 1 (8 – 14 Dic)",
+      "focus": "Sección 1 Oficial (~30%): Aspectos Básicos, Datos, ML y Modelos de Base",
+      "goal": "Dominar jerarquía IA/AA/PLN/Modelos de base, datos estructurados vs. no estructurados, supervisado/no supervisado/refuerzo, ciclo de vida AA y familia Gemini, Gemma, Imagen y Veo.",
+      "daily": "15–20 min/día: Leer Micro-Lecciones 1 y 2 + 1 Sprint Inteligente diario (10 preguntas) + revisar Diccionario Spanish-Modern."
+    },
+    {
+      "week": "Semana 2 (15 – 21 Dic)",
+      "focus": "Sección 2A Oficial (~18%): Infraestructura, Productividad y Gemini Enterprise",
+      "goal": "Dominar las 5 capas del panorama, Hypercomputer/TPU/GPU, LiteRT + Gemini Nano en el borde, Gemini App/Advanced (Gems), Gemini para Workspace y Gemini Enterprise (Gemini Notebook).",
+      "daily": "15–20 min/día: Leer Micro-Lecciones 4 y 5 + 1 Sprint Inteligente diario + modo autoevaluación en Matriz 'Si dice X → Elige Y'."
+    },
+    {
+      "week": "Semana 3 (22 – 28 Dic)",
+      "focus": "Sección 2B Oficial (~17%): Agent Platform, Agent Search, Paquete CX y APIs",
+      "goal": "Diferenciar sin dudar Google AI Studio vs. Agent Studio, Model Garden vs. AutoML, las 4 herramientas de agentes (Extensiones, Funciones, Almacenes de datos, Complementos), Paquete CX (CCaaS, Agent Assist, Insights) y APIs prediseñadas (Document AI, Vision, Speech, Video, Natural Language).",
+      "daily": "15 min/día (ritmo ligero navideño): Micro-Lección 6 + repaso de las 78 Flashcards 3D."
+    },
+    {
+      "week": "Semana 4 (29 Dic – 4 Ene)",
+      "focus": "Sección 3 Oficial (~20%): Ingeniería de Instrucciones, Fundamentación (RAG) y Muestreo",
+      "goal": "Dominar limitaciones (fecha límite, alucinaciones, casos extremos), sin/un/varios ejemplos, instrucciones basadas en funciones, cadena de pensamientos vs. ReAct, las 3 ofertas de fundamentación en GCP y parámetros (Temperatura, Top-P muestreo de núcleo, Tokens, Seguridad).",
+      "daily": "15–20 min/día: Micro-Lección 3 + Sprint de las 25 Sample Questions Oficiales hasta lograr 25/25."
+    },
+    {
+      "week": "Semana 5 (5 – 11 Ene)",
+      "focus": "Sección 4 Oficial (~15%) + Limpieza Total de Caja 1 (Leitner)",
+      "goal": "Dominar estrategia Top-Down + Bottom-Up, medición de impacto/KPIs, IA Segura (SAIF, IAM, Security Command Center) e IA Responsable (anonimización/seudonimización, sesgo, equidad, explicabilidad, HITL). Vaciar la Caja 1 (Falladas).",
+      "daily": "20 min/día: Filtrar en el Simulador únicamente '🔴 Por aprender / Falladas' hasta llevar Dominadas ≥ 85% (146+/172)."
+    },
+    {
+      "week": "Semana 6 (12 – 18 Ene) + Día D (19 Ene)",
+      "focus": "Simulacros Cronometrados Reales (105 min / 55 preguntas) y Check-in",
+      "goal": "Hacer 2 simulacros completos con el cronómetro de 105 min obteniendo ≥ 90%. El lunes 18 de enero dejar listo escritorio despejado, documento físico oficial y prueba de sistema Pearson VUE.",
+      "daily": "Martes 19 de enero de 2027: Check-in 8:45 AM COT • Inicio de examen 9:15 AM COT (105 minutos disponibles)."
+    }
+  ],
+  "officialChecklist": [
+    {
+      "section": "Sección 1: Aspectos básicos de la IA generativa (~30% del examen)",
+      "items": [
+        "1.1 Conceptos básicos (IA, PLN, AA, IA generativa, modelos de base, multimodales, difusión, ajuste e ingeniería de instrucciones, LLM), enfoques (supervisado, no supervisado, por refuerzo), ciclo de vida del AA (transferencia, preparación, entrenamiento, implementación, administración), criterios de elección de modelo (modalidad, ventana de contexto, seguridad, disponibilidad, costo, rendimiento, ajuste) y 4 usos comerciales (crear, resumir, descubrir, automatizar).",
+        "1.2 Datos en IA generativa: calidad y accesibilidad (integridad, coherencia, relevancia, disponibilidad, costo, formato), datos estructurados vs. no estructurados, y datos etiquetados vs. no etiquetados.",
+        "1.3 Las 5 capas centrales del panorama de IA generativa: Infraestructura, Modelos, Plataformas, Agentes y Aplicaciones.",
+        "1.4 Fortalezas y casos de uso de los modelos de base de Google: Gemini (multimodal), Gemma (abierto/local), Imagen (difusión texto a imagen) y Veo (texto/imagen a video)."
+      ]
+    },
+    {
+      "section": "Sección 2: Ofertas de IA generativa de Google Cloud (~35% del examen)",
+      "items": [
+        "2.1 Fortalezas de Google Cloud: enfoque centrado en IA, plataforma empresarial, enfoque abierto, infraestructura optimizada (Hypercomputer, TPU personalizadas, GPU, centros de datos), control de datos y desarrollo sin código/poco código.",
+        "2.2 Ofertas prediseñadas para el trabajo: app de Gemini y Gemini Advanced (Gems), Gemini Enterprise (API de Gemini Notebook, búsqueda multimodal, agentes personalizados) y Gemini para Google Workspace.",
+        "2.3 Experiencia del cliente: búsqueda externa con Agent Search en Gemini Enterprise Agent Platform y Búsqueda de Google; Paquete de interacción con los clientes (Agentes conversacionales, Agent Assist, Conversational Insights y Centro de contacto como servicio CCaaS).",
+        "2.4 Herramientas para desarrolladores: Agent Platform (Model Garden, Agent Search, Agent Platform AutoML), ofertas de RAG (RAG prediseñada con Agent Search y APIs de RAG) y creación de agentes personalizados.",
+        "2.5 Herramientas para agentes: Extensiones, Funciones, Almacenes de datos y Complementos; servicios y APIs prediseñadas (Cloud Storage, Cloud Functions/Run, Speech-to-Text, Text-to-Speech, Translation, Document Translation, Document AI, Cloud Vision, Video Intelligence, Natural Language); cuándo usar Agent Studio vs. Google AI Studio."
+      ]
+    },
+    {
+      "section": "Sección 3: Técnicas para mejorar el resultado del modelo (~20% del examen)",
+      "items": [
+        "3.1 Superar limitaciones de los modelos de base (dependencia de datos, fecha límite de conocimiento, sesgo, equidad, alucinaciones, casos extremos) con fundamentación, RAG, ingeniería de instrucciones, ajuste e interacción humana (HITL); supervisión continua (control de versiones, monitoreo de desviaciones, KPIs, Agent Platform Feature Store).",
+        "3.2 Ingeniería de instrucciones: sin ejemplos (zero-shot), con un solo ejemplo (one-shot), con varios ejemplos (few-shot), instrucciones basadas en funciones (role prompting), encadenamiento de instrucciones (prompt chaining), cadena de pensamientos (CoT) y escritura de instrucciones ReAct.",
+        "3.3 Fundamentación y parámetros de muestreo: datos empresariales de origen vs. datos de terceros vs. datos mundiales; las 3 ofertas (RAG prediseñada con Agent Search, APIs de RAG, Fundamentación en la Búsqueda de Google); recuento de tokens, temperatura, Top-P (muestreo de núcleo), configuración de seguridad y longitud del resultado."
+      ]
+    },
+    {
+      "section": "Sección 4: Estrategias comerciales para una solución exitosa (~15% del examen)",
+      "items": [
+        "4.1 Implementación estratégica: factores clave (escala, personalización, privacidad, latencia, conectividad, personas, presupuesto, tiempo), enfoque Top-Down + Bottom-Up, pasos de integración organizacional y medición de impacto/ROI.",
+        "4.2 IA segura: seguridad en todo el ciclo de vida del AA, propósito y beneficios de Google Secure AI Framework (SAIF), infraestructura segura por diseño, Identity and Access Management (IAM), Security Command Center y supervisión de cargas de trabajo.",
+        "4.3 IA responsable: transparencia, privacidad (anonimización y seudonimización de datos), calidad/sesgo/equidad de los datos, rendición de cuentas y explicabilidad."
+      ]
+    }
+  ],
+  "decisionMatrix": [
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Razonamiento multimodal general (texto, imagen, audio, video, código) o distintos tamaños según costo/latencia",
+      "pick": "Gemini (Pro, Flash, Flash-Lite)",
+      "trap": "No elijas Imagen o Veo si la tarea principal es analizar múltiples formatos o razonar sobre texto/código."
+    },
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Problema complejo que requiere descomponer tareas, planificar antes de responder, 'thinking budget' configurable y 'thought summaries'",
+      "pick": "Gemini 2.5 (Thinking Models / Modelos de razonamiento)",
+      "trap": "Los resúmenes de pensamiento (thought summaries) dan transparencia y ayudan a depurar prompts."
+    },
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Modelo abierto (open weights), liviano, personalizable para despliegues locales o entornos propios de desarrolladores",
+      "pick": "Gemma (Gemma 2, CodeGemma, PaliGemma)",
+      "trap": "No confundas Gemini (cerrado/propietario multimodal) con Gemma (abierto y liviano). Gemma no genera imágenes de marketing."
+    },
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Ejecutar IA directamente en el dispositivo móvil o en el borde (Edge) sin internet, con máxima privacidad y mínima latencia (ej. Pixel Recorder / Call Notes)",
+      "pick": "Gemini Nano + LiteRT (Lite Runtime)",
+      "trap": "No uses modelos en la nube si el escenario exige cirugía en tiempo real o ausencia de conexión a internet."
+    },
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Generar o editar imágenes fotorrealistas de alta calidad a partir de descripciones de texto (ej. campañas publicitarias o maquetas de fundas de teléfono)",
+      "pick": "Imagen (también llamado Nano Banana en los cursos)",
+      "trap": "Es un modelo de difusión texto-a-imagen. No sirve para transcribir audio (Chirp) ni para predecir demanda de ventas (ML clásico)."
+    },
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Generar videos personalizados a partir de entradas estáticas (texto o imágenes fijas), como pitches de ventas en video",
+      "pick": "Veo",
+      "trap": "¡TRAMPA OFICIAL (Sample Q22)! Veo NO sirve para visualizar flujos de datos en vivo (live data streams) en un dashboard porque solo procesa entradas estáticas."
+    },
+    {
+      "cat": "Modelos de Google",
+      "trigger": "Reconocimiento de voz, transcripción (Speech-to-Text) y traducción de audio en múltiples idiomas",
+      "pick": "Chirp",
+      "trap": "No uses Imagen ni Gemma para transcripción de voz."
+    },
+    {
+      "cat": "Aplicaciones y Productividad",
+      "trigger": "Lluvia de ideas rápida (brainstorming), crear eslóganes (taglines) o borradores iniciales al instante SIN configuración previa",
+      "pick": "Gemini app (gemini.google.com)",
+      "trap": "¡TRAMPA OFICIAL (Sample Q25)! Si piden rapidez sin configuración adicional ('without additional setup'), elige Gemini app y NO crear un Gem (que requiere configuración previa) ni Slides."
+    },
+    {
+      "cat": "Aplicaciones y Productividad",
+      "trigger": "Asistente personalizado dentro de Gemini para una tarea repetitiva con tono/estilo fijo (ej. escritor freelance) o practicar pitches con sesiones limpias",
+      "pick": "Gems",
+      "trap": "Cada conversación con un Gem inicia limpia con sus instrucciones. En cambio, 'Saved info' aplica preferencias globales a TODAS tus conversaciones."
+    },
+    {
+      "cat": "Aplicaciones y Productividad",
+      "trigger": "Analizar múltiples documentos largos propios (PDFs, reportes, Drive), encontrar tendencias cruzadas, crear quizzes o Audio Overviews CON CITAS exactas y sin internet abierto",
+      "pick": "Gemini Notebook / NotebookLM Enterprise",
+      "trap": "Se ancla estrictamente en los documentos subidos (límite mencionado en mentoría: 50 consultas/día y 3 resúmenes de audio/día en versión estándar)."
+    },
+    {
+      "cat": "Aplicaciones y Productividad",
+      "trigger": "Empleados pierden tiempo buscando datos dispersos en varios sistemas internos (ventas, inventario, marketing, Jira, ServiceNow, Drive) y necesitan un portal central de agentes",
+      "pick": "Gemini Enterprise (antes Google Agentspace)",
+      "trap": "¡TRAMPA OFICIAL (Sample Q8 y Q15)! Workspace con Gemini solo actúa dentro de Gmail/Docs/Sheets; Agent Search es el motor para construir buscadores; Gemini Enterprise es el portal central para empleados."
+    },
+    {
+      "cat": "Aplicaciones y Productividad",
+      "trigger": "Reunión virtual en Google Meet con participantes en distintos idiomas o acentos",
+      "pick": "Gemini in Google Meet (Live translated captions with speaker identification)",
+      "trap": "Genera subtítulos traducidos en vivo identificando quién habla, además de tomar notas automáticas."
+    },
+    {
+      "cat": "Experiencia del Cliente (CX)",
+      "trigger": "Soporte fragmentado en teléfono, email y chat web que requiere una solución en la nube unificada, omnicanal, escalable y integrada con CRM",
+      "pick": "Google Cloud Contact Center as a Service (CCaaS)",
+      "trap": "¡TRAMPA OFICIAL (Sample Q14)! Si la clave es unificar canales de contacto (omnicanal: voz, email, chat), elige CCaaS y no Agent Platform ni Agent Search."
+    },
+    {
+      "cat": "Experiencia del Cliente (CX)",
+      "trigger": "Crear chatbots de atención al cliente combinando control estricto (reglas deterministas) con flexibilidad natural (IA generativa)",
+      "pick": "CX Agent Studio / Conversational Agents (Enfoque Híbrido)",
+      "trap": "El enfoque híbrido ofrece lo mejor de ambos mundos: control determinista para pagos/políticas y fluidez generativa para conversar."
+    },
+    {
+      "cat": "Experiencia del Cliente (CX)",
+      "trigger": "Apoyar a los agentes HUMANOS en vivo con sugerencias de respuesta, coaching en tiempo real, traducción y resúmenes al terminar la llamada",
+      "pick": "Agent Assist",
+      "trap": "Es aumentación (Augmentation) para el operador humano, no lo reemplaza."
+    },
+    {
+      "cat": "Experiencia del Cliente (CX)",
+      "trigger": "Analizar miles de conversaciones pasadas (de bots y humanos) para entender el sentimiento del cliente, temas recurrentes y necesidades de coaching",
+      "pick": "Conversational Insights (CX Insights) & Quality AI",
+      "trap": "Convierte las transcripciones del centro de contacto en inteligencia de negocio."
+    },
+    {
+      "cat": "Plataforma, Búsqueda y MLOps",
+      "trigger": "Equipos separados usan herramientas distintas con trabajo duplicado y necesitan una PLATAFORMA CENTRAL unificada para desarrollar, desplegar y monitorear todo su ML/IA",
+      "pick": "Gemini Enterprise Agent Platform (Vertex AI)",
+      "trap": "¡TRAMPA OFICIAL (Sample Q9)! Para construir/entrenar/monitorear modelos de ML es Gemini Enterprise Agent Platform; para que los empleados busquen info interna es Gemini Enterprise."
+    },
+    {
+      "cat": "Plataforma, Búsqueda y MLOps",
+      "trigger": "Construir buscadores empresariales con RAG prediseñado sobre catálogos cambiantes, medios, salud o comercio, mitigando alucinaciones mediante Grounding",
+      "pick": "Agent Search (Vertex AI Search)",
+      "trap": "Incluye búsqueda por imagen (ej. tienda de ropa), resúmenes de búsqueda y preguntas de seguimiento."
+    },
+    {
+      "cat": "Plataforma, Búsqueda y MLOps",
+      "trigger": "Equipo con poca experiencia en ML quiere entrenar un modelo personalizado (imágenes, video o datos tabulares) escribiendo el mínimo código posible",
+      "pick": "Agent Platform AutoML",
+      "trap": "Si en cambio es un investigador experto que exige control total de la arquitectura (ej. plegamiento de proteínas), elige Custom Training."
+    },
+    {
+      "cat": "Plataforma, Búsqueda y MLOps",
+      "trigger": "Gestionar versiones de modelos, rastrear experimentos y mantener historial de cambios",
+      "pick": "Agent Platform Model Registry",
+      "trap": "Para detectar caída de rendimiento/drift en producción es Model Monitoring; para automatizar el pipeline es Pipelines (Workflow orchestration); para reutilizar variables es Feature Store."
+    },
+    {
+      "cat": "Técnicas, Riesgos y Gobernanza",
+      "trigger": "Chatbot no conoce funciones recién lanzadas o políticas recientes y la empresa quiere respuestas actualizadas basadas en documentos oficiales SIN reentrenar el modelo",
+      "pick": "RAG (Retrieval-Augmented Generation) / Grounding",
+      "trap": "¡TRAMPA OFICIAL (Sample Q10 y Q12)! Grounding es el objetivo general (conectar a fuentes verificables); RAG es la técnica (Recuperar → Aumentar → Generar) sin reentrenar."
+    },
+    {
+      "cat": "Técnicas, Riesgos y Gobernanza",
+      "trigger": "El modelo de RR. HH. o de préstamos descarta candidatos/solicitantes sin dar ninguna razón y la empresa necesita resolver la falta de transparencia",
+      "pick": "Explainable Gen AI policies / Vertex Explainable AI",
+      "trap": "¡TRAMPA OFICIAL (Sample Q1)! Más datos (A), fine-tuning (B) o evaluaciones de equidad (D) no explican por qué tomó cada decisión individual; la respuesta es Explainable AI."
+    },
+    {
+      "cat": "Técnicas, Riesgos y Gobernanza",
+      "trigger": "La empresa teme quedar atada a un solo proveedor tecnológico (vendor lock-in) y quiere integrar distintas herramientas y modelos a medida que evoluciona",
+      "pick": "El enfoque abierto de Google Cloud (Open approach: Model Garden, estándares abiertos, MCP, A2A, OSS)",
+      "trap": "¡TRAMPA OFICIAL (Sample Q6)! Google Cloud destaca su ecosistema abierto (soporte a Llama, Claude, Mistral, PyTorch, TensorFlow, LangGraph)."
+    },
+    {
+      "cat": "Términos Spanish-Modern",
+      "trigger": "El examen pregunta por asignar un rol o persona ('Actúa como asesor financiero...') usando terminología Spanish-Modern",
+      "pick": "Instrucciones basadas en funciones (Role prompting)",
+      "trap": "No busques 'prompting por rol': en Spanish-Modern la traducción oficial es 'Instrucciones basadas en funciones'."
+    },
+    {
+      "cat": "Desarrollo y Estudio",
+      "trigger": "Diferenciar cuándo elegir prototipado rápido gratuito con API key vs. producción empresarial con IAM, VPC-SC y CMEK",
+      "pick": "Google AI Studio (prototipo gratuito) vs. Agent Studio (producción en Agent Platform)",
+      "trap": "Agent Studio corresponde al antiguo Vertex AI Studio y está pensado para escala empresarial, no solo pruebas de aficionado."
+    },
+    {
+      "cat": "Productividad y Búsqueda Interna",
+      "trigger": "Necesidad de analizar múltiples PDFs propios con citas exactas vs. portal central conectado a Drive, Jira, CRM y sistemas internos",
+      "pick": "Gemini Notebook (documentos subidos) vs. Gemini Enterprise (portal central interno)",
+      "trap": "Gemini Notebook se limita exclusivamente a las fuentes cargadas; Gemini Enterprise conecta agentes y búsqueda a toda la organización."
+    },
+    {
+      "cat": "Parámetros de Muestreo",
+      "trigger": "Controlar la probabilidad acumulada de los tokens candidatos más probables durante la generación de texto",
+      "pick": "Top-P (muestreo de núcleo)",
+      "trap": "No lo confundas con Temperatura (escala de aleatoriedad) ni con Longitud del resultado (límite de tokens)."
+    },
+    {
+      "cat": "Experiencia del Cliente (CX)",
+      "trigger": "La pregunta menciona unificar atención omnicanal con bots híbridos, apoyo a agentes humanos en vivo y análisis de sentimiento",
+      "pick": "Paquete de interacción con los clientes de Google (CCaaS + CX Agent Studio + Agent Assist + Insights)",
+      "trap": "En Spanish-Modern ya no se llama Customer Engagement Suite ni CCAI sino 'Paquete de interacción con los clientes de Google'."
+    },
+    {
+      "cat": "Seguridad vs. Ética",
+      "trigger": "Proteger contra ataques maliciosos (prompt injection, data poisoning) vs. resolver decisiones opacas o sesgos en créditos/RR. HH.",
+      "pick": "SAIF + IAM + SCC (IA Segura) vs. Explainable AI + auditoría de datos diversos (IA Responsable)",
+      "trap": "SAIF combate amenazas maliciosas; Explainable AI y equidad responden a transparencia ética y discriminación no intencional."
+    }
+  ],
+  "caseStudies": [
+    {
+      "name": "Morrisons (Supermercado en Reino Unido)",
+      "course": "Curso 1",
+      "solution": "BigQuery + Agent Platform (Vertex AI) + Gemini",
+      "impact": "Crearon 'Product Finder' en su app móvil: el cliente escribe un producto y le indica el pasillo exacto. 50.000 consultas diarias en Pascua 2025. Lección: con un modelo preentrenado un equipo pequeño construye en semanas lo que antes tomaba meses."
+    },
+    {
+      "name": "Warner Bros. Discovery ('Caption AI')",
+      "course": "Curso 1",
+      "solution": "Vertex AI + Human-in-the-Loop (HITL)",
+      "impact": "Generación de subtítulos con IA revisados por personas. Reducción del 50 % en costos y 80 % en tiempo (subtitular un programa de 30 minutos bajó de ~4 horas a menos de 1 hora)."
+    },
+    {
+      "name": "Encuesta Ejecutiva UK (Eugénie Rives, Google DeepMind)",
+      "course": "Curso 1",
+      "solution": "Adopción de herramientas de Gen AI en el trabajo",
+      "impact": "Los trabajadores ahorran en promedio 122 horas al año usando IA generativa. No adoptarla representa un costo de oportunidad y pérdida de competitividad."
+    },
+    {
+      "name": "Cymbal Cleaning (Clasificación de Datos de Pedidos)",
+      "course": "Curso 2",
+      "solution": "Datos Estructurados vs. No Estructurados",
+      "impact": "De 9 datos por pedido: son ESTRUCTURADOS (calificación 1-5 estrellas, ID cliente, nombre, dirección, fecha de compra, costo) y son NO ESTRUCTURADOS (imagen del producto, comentario en texto libre, contenido de emails)."
+    },
+    {
+      "name": "Understood.org (ONG Educativa)",
+      "course": "Curso 4",
+      "solution": "Google Workspace con Gemini",
+      "impact": "Usa Gemini para detectar tendencias, crear perfiles de donantes y personalizar comunicaciones. Ahorra ~10 horas por proyecto de investigación y ~2 horas diarias en el equipo de alianzas."
+    },
+    {
+      "name": "Cymbal Retail (Democratización de Datos en Marketing)",
+      "course": "Curso 4",
+      "solution": "Gemini en BigQuery con Function Calling",
+      "impact": "El equipo de marketing hace preguntas en lenguaje natural y Gemini las traduce a consultas SQL. Libera tiempo de los analistas y eleva la alfabetización de datos."
+    },
+    {
+      "name": "Tienda de Ropa Online (Descubrimiento Visual)",
+      "course": "Curso 5",
+      "solution": "Agent Search (Búsqueda Multimodal por Imagen)",
+      "impact": "Permitió a los clientes subir una foto para encontrar prendas en el catálogo que no sabían cómo describir con palabras."
+    },
+    {
+      "name": "Cymbal Taxes (Temporada Alta de Impuestos)",
+      "course": "Curso 5",
+      "solution": "Gemini Enterprise for Customer Experience (CX Agent Studio / CCaaS)",
+      "impact": "Resolvió el cuello de botella del altísimo volumen de consultas en temporada de impuestos: +15 puntos en NPS, −20 % en llamadas telefónicas y −30 % en correos de soporte."
+    }
+  ],
+  "confusionPairs": [
+    {
+      "id": "studio-vs-agent-studio",
+      "title": "Google AI Studio vs. Agent Studio (antes Vertex AI Studio)",
+      "description": "Ambos acceden a la API de Gemini, pero cambian drásticamente en público objetivo, seguridad y escala.",
+      "versus": [
+        "Google AI Studio",
+        "Agent Studio (en Agent Platform)"
+      ],
+      "rule": "Prototipado rápido gratuito con Gmail y API key -> Google AI Studio. Producción empresarial a escala con IAM, VPC-SC y CMEK -> Agent Studio."
+    },
+    {
+      "id": "enterprise-vs-notebook-vs-platform",
+      "title": "Gemini Enterprise vs. Gemini Notebook vs. Agent Platform",
+      "description": "Los tres nombres nuevos comparten la marca Gemini y suelen aparecer juntos como distractores.",
+      "versus": [
+        "Gemini Enterprise",
+        "Gemini Notebook",
+        "Agent Platform"
+      ],
+      "rule": "Portal interno para buscar en Drive/Jira/CRM -> Gemini Enterprise. Investigar documentos propios subidos con citas -> Gemini Notebook. Construir/entrenar/desplegar modelos ML -> Agent Platform."
+    },
+    {
+      "id": "rag-vs-finetuning",
+      "title": "Fundamentación (RAG) vs. Ajuste Fino (Fine-tuning)",
+      "description": "Ambas técnicas mejoran la salida de un modelo de base, pero atacan problemas distintos.",
+      "versus": [
+        "RAG / Fundamentación",
+        "Ajuste fino (Fine-tuning)"
+      ],
+      "rule": "Conocimiento reciente o cambiante sin reentrenar (políticas, catálogos) -> RAG. Enseñar un tono, formato complejo o jerga muy específica cuando el prompting no basta -> Fine-tuning."
+    },
+    {
+      "id": "gems-vs-savedinfo",
+      "title": "Gems vs. Información Guardada (Saved Info)",
+      "description": "Dos funciones de personalización dentro de la app de Gemini / Gemini Advanced.",
+      "versus": [
+        "Gems",
+        "Saved Info (Información guardada)"
+      ],
+      "rule": "Expertos aislados por tarea o estilo donde cada chat arranca limpio (ej. escritor freelance o practicar pitches) -> Gems. Contexto global que aplica a TODAS tus conversaciones -> Saved Info."
+    },
+    {
+      "id": "saif-vs-rai",
+      "title": "IA Segura (SAIF) vs. IA Responsable / Explicable",
+      "description": "Seguridad protege contra atacantes; Responsabilidad evita daños éticos, sesgos y opacidad.",
+      "versus": [
+        "IA Segura (SAIF / IAM / SCC)",
+        "IA Responsable (Explainable AI / Equidad)"
+      ],
+      "rule": "Ataques maliciosos (prompt injection, data poisoning, robo de modelo, acceso no autorizado) -> SAIF + IAM + SCC. Sesgo, privacidad (PII) o falta de transparencia en decisiones -> IA Responsable / Explainable AI."
+    },
+    {
+      "id": "cx-suite",
+      "title": "Paquete de Interacción con Clientes (CX): CCaaS vs. CX Agent Studio vs. Agent Assist vs. Insights",
+      "description": "Los cuatro componentes del paquete CX resuelven etapas diferentes del centro de contacto.",
+      "versus": [
+        "CCaaS",
+        "CX Agent Studio",
+        "Agent Assist",
+        "Conversational Insights"
+      ],
+      "rule": "Unificar canales voz/email/chat -> CCaaS. Chatbot híbrido -> CX Agent Studio. Apoyar humanos en vivo -> Agent Assist. Analizar sentimiento/coaching de llamadas -> Conversational Insights."
+    },
+    {
+      "id": "ml-approaches",
+      "title": "Supervisado vs. No Supervisado vs. Aprendizaje por Refuerzo",
+      "description": "Los tres enfoques clásicos del aprendizaje automático según tipo de datos y retroalimentación.",
+      "versus": [
+        "Supervisado",
+        "No supervisado",
+        "Por refuerzo"
+      ],
+      "rule": "Datos etiquetados para predecir/clasificar -> Supervisado. Datos sin etiquetar para agrupar/hallar anomalías -> No supervisado. Entorno + prueba y error con recompensas/castigos -> Por refuerzo."
+    },
+    {
+      "id": "agent-tools",
+      "title": "Extensiones vs. Funciones vs. Almacenes de Datos vs. Complementos",
+      "description": "Las cuatro herramientas que conectan a un agente de IA generativa con el entorno externo.",
+      "versus": [
+        "Extensiones",
+        "Funciones",
+        "Almacenes de datos",
+        "Complementos"
+      ],
+      "rule": "Conectar servicios externos vía API -> Extensiones. Definir acciones/tareas específicas -> Funciones. Acceder a conocimiento (RAG) -> Almacenes de datos. Agregar habilidades/integraciones -> Complementos."
+    },
+    {
+      "id": "models-family",
+      "title": "Gemini vs. Gemma vs. Imagen vs. Veo",
+      "description": "La familia oficial de modelos de base de Google Cloud en la Sección 1.4.",
+      "versus": [
+        "Gemini",
+        "Gemma",
+        "Imagen",
+        "Veo"
+      ],
+      "rule": "Razonamiento multimodal propietario (Pro/Flash/Nano) -> Gemini. Pesos abiertos liviano/local -> Gemma. Difusión texto a imagen -> Imagen. Texto/foto fija a video (no live streams) -> Veo."
+    }
+  ],
+  "topics": [
+    {
+      "id": "0.0",
+      "sectionId": "S0",
+      "weightLabel": "Guía Táctica y Spanish-Modern",
+      "title": "Cita PR000309, Reglas de 105 Minutos y Nombres Oficiales",
+      "pretestQuestionId": "C8",
+      "feynmanSummary": "El examen Google Cloud Generative AI Leader no evalúa código ni matemáticas, sino criterio estratégico para elegir la solución correcta de Google Cloud ante cada escenario de negocio. Como presentas el examen en formato Spanish-Modern, dominar las traducciones oficiales nuevas (como Agent Platform, Agent Studio o Instrucciones basadas en funciones) te evita fallar preguntas fáciles por vocabulario.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mapa del examen PR000309 Spanish-Modern\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">PR000309 • Spanish-Modern: 105 min + Mapa de Nombres Renovados</text><rect x=\"18\" y=\"34\" width=\"182\" height=\"82\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"109.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Cita Confirmada</text><text x=\"109.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">19 Ene 2027 • Check-in 8:45</text><text x=\"109.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Inicio 9:15 AM COT</text><text x=\"109.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">50-60 preguntas (105 min)</text><rect x=\"218\" y=\"34\" width=\"184\" height=\"82\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Regla &#x27;Mejor Respuesta&#x27;</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Sin penalización (contesta todo)</text><text x=\"310.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Prioriza: Menor esfuerzo</text><text x=\"310.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Seguridad IAM + Menor costo</text><rect x=\"420\" y=\"34\" width=\"182\" height=\"82\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"511.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Traducción Spanish-Modern</text><text x=\"511.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Prompt = Instrucción</text><text x=\"511.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Role = Basadas en funciones</text><text x=\"511.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Grounding = Fundamentación</text><rect x=\"18\" y=\"134\" width=\"584\" height=\"82\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Equivalencias Oficiales de Productos en el Examen</text><text x=\"310.0\" y=\"173\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Vertex AI -&gt; Agent Platform   |   Vertex AI Studio -&gt; Agent Studio   |   Vertex AI Search -&gt; Agent Search</text><text x=\"310.0\" y=\"188\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Agentspace -&gt; Gemini Enterprise   |   NotebookLM -&gt; Gemini Notebook   |   CCAI -&gt; Paquete CX</text><text x=\"310.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Data ingestion -&gt; Transferencia de datos   |   Drift -&gt; Monitoreo de las desviaciones</text></svg>",
+      "keyPoints": [
+        "Cita confirmada (PR000309): Martes 19 de enero de 2027 • Check-in 8:45 AM COT • Inicio 9:15 AM COT • Idioma Spanish-Modern • 105 minutos para 50 a 60 preguntas (~1.8 min por pregunta).",
+        "Renombramiento oficial de productos en tu examen: Vertex AI -> Gemini Enterprise Agent Platform / Agent Platform; Vertex AI Studio -> Agent Studio; Vertex AI Search -> Agent Search; Google Agentspace -> Gemini Enterprise; NotebookLM -> Gemini Notebook; Customer Engagement Suite / CCAI -> Paquete de interacción con los clientes de Google.",
+        "Traducciones clave de Spanish-Modern: Prompt -> Instrucción; Role prompting -> Instrucciones basadas en funciones; Chain-of-Thought -> Cadena de pensamientos; Prompt chaining -> Encadenamiento de instrucciones; ReAct -> Escritura de instrucciones ReAct.",
+        "Traducciones de datos y MLOps: Foundation models -> Modelos de base; Data ingestion -> Transferencia de datos; Grounding -> Fundamentación; Top-P -> muestreo de núcleo; Drift monitoring -> Monitoreo de las desviaciones; HITL -> Interacción humana.",
+        "Formato 'Mejor Respuesta' sin puntos negativos: nunca dejes una pregunta en blanco; ante dos opciones viables, prioriza menor esfuerzo/sin código, seguridad empresarial (IAM/SAIF), privacidad o menor costo.",
+        "Preparación Pearson VUE del día anterior (18 de enero): ejecutar System Test en el mismo equipo y red Wi-Fi, documento de identidad físico vigente que coincida exactamente con tu registro (554638420), escritorio despejado sin relojes ni monitores extra."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Nombre anterior / Inglés",
+          "Nombre exacto en examen Spanish-Modern",
+          "Uso principal"
+        ],
+        "rows": [
+          [
+            "Vertex AI / Vertex AI Studio",
+            "Agent Platform / Agent Studio",
+            "Plataforma ML unificada y estudio de producción con IAM"
+          ],
+          [
+            "Vertex AI Search / Agentspace",
+            "Agent Search / Gemini Enterprise",
+            "Motor RAG empresarial vs. portal central para empleados"
+          ],
+          [
+            "NotebookLM / CCAI",
+            "Gemini Notebook / Paquete de interacción con los clientes",
+            "Investigación con fuentes subidas vs. suite CX omnicanal"
+          ],
+          [
+            "Role prompting / Data ingestion",
+            "Instrucciones basadas en funciones / Transferencia de datos",
+            "Asignar persona al LLM vs. primera etapa del ciclo AA"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Vertex AI / Vertex AI Studio",
+          "es": "Agent Platform / Agent Studio"
+        },
+        {
+          "en": "Google Agentspace / NotebookLM",
+          "es": "Gemini Enterprise / Gemini Notebook"
+        },
+        {
+          "en": "Role prompting / Data ingestion",
+          "es": "Instrucciones basadas en funciones / Transferencia de datos"
+        },
+        {
+          "en": "Grounding / Drift monitoring",
+          "es": "Fundamentación / Monitoreo de las desviaciones"
+        }
+      ],
+      "realCases": [
+        "Escenario típico del examen: mencionan 'Agent Search en Gemini Enterprise Agent Platform' — es exactamente el antiguo Vertex AI Search dentro de Vertex AI.",
+        "Pregunta sobre técnicas de escritura: aparece 'instrucciones basadas en funciones' entre las opciones — corresponde a Role prompting (asignar rol/persona)."
+      ],
+      "examTraps": [
+        "Confundir Gemini Enterprise (portal central para empleados, antes Agentspace) con Gemini Enterprise Agent Platform (plataforma técnica para construir ML, antes Vertex AI).",
+        "Elegir opciones absolutas con 'garantiza 100% de precisión' o 'reemplaza por completo el juicio humano': en Google Cloud el criterio humano siempre permanece."
+      ]
+    },
+    {
+      "id": "1.1",
+      "sectionId": "S1",
+      "weightLabel": "Sección 1 (~30%)",
+      "title": "Conceptos Básicos, Enfoques de AA, Ciclo de Vida y Usos Comerciales",
+      "pretestQuestionId": "C92",
+      "feynmanSummary": "La IA generativa es una rama especializada del aprendizaje automático que, en lugar de limitarse a clasificar o predecir un número, crea contenido nuevo (texto, imágenes, código, audio o video). Su motor son los modelos de base, entrenados con cantidades masivas de datos para adaptarse a múltiples tareas mediante instrucciones o ajuste fino.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Jerarquía de IA y 5 etapas del ciclo de vida de AA\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Jerarquía IA y Ciclo de Vida del Aprendizaje Automático (AA)</text><rect x=\"18\" y=\"32\" width=\"278\" height=\"118\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"157.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Jerarquía Anidada</text><text x=\"157.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">IA (Concepto amplio)</text><text x=\"157.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">  ⊃ Machine Learning (AA)</text><text x=\"157.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">    ⊃ Deep Learning (Redes)</text><text x=\"157.0\" y=\"116\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">      ⊃ Modelos de base (Gemini/Veo)</text><text x=\"157.0\" y=\"131\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">        ⊃ LLM (Lenguaje humano)</text><rect x=\"314\" y=\"32\" width=\"288\" height=\"118\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"458.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">3 Enfoques de AA</text><text x=\"458.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Supervisado: Datos etiquetados (Spam)</text><text x=\"458.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">No supervisado: Sin etiqueta (Segmentos)</text><text x=\"458.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Por refuerzo: Recompensa/castigo (Rutas)</text><text x=\"458.0\" y=\"116\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">4 Usos: Crear • Resumir • Descubrir • Automatizar</text><rect x=\"18\" y=\"164\" width=\"104\" height=\"52\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"70.0\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">1. Transferencia</text><text x=\"70.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Pub/Sub, GCS</text><line x1=\"122\" y1=\"190\" x2=\"136\" y2=\"190\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><rect x=\"136\" y=\"164\" width=\"108\" height=\"52\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"190.0\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">2. Preparación</text><text x=\"190.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">BigQuery/Dataplex</text><line x1=\"244\" y1=\"190\" x2=\"258\" y2=\"190\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><rect x=\"258\" y=\"164\" width=\"108\" height=\"52\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"312.0\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">3. Entrenamiento</text><text x=\"312.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Agent Platform</text><line x1=\"366\" y1=\"190\" x2=\"380\" y2=\"190\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><rect x=\"380\" y=\"164\" width=\"106\" height=\"52\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"433.0\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">4. Despliegue</text><text x=\"433.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Endpoints</text><line x1=\"486\" y1=\"190\" x2=\"500\" y2=\"190\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><rect x=\"500\" y=\"164\" width=\"102\" height=\"52\" rx=\"10\" fill=\"rgba(234,67,53,0.14)\" stroke=\"#ea4335\" stroke-width=\"1.6\"/><text x=\"551.0\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ea4335\">5. Gestión</text><text x=\"551.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">MLOps/Monitor</text></svg>",
+      "keyPoints": [
+        "Jerarquía exacta: IA ⊃ Aprendizaje Automático (AA/ML) ⊃ Deep Learning (redes neuronales profundas) ⊃ Modelos de base (Foundation Models) ⊃ Modelos de lenguaje grandes (LLM). Todos los LLM son modelos de base, pero NO todos los modelos de base son LLM (ej. Imagen y Veo son de difusión/video).",
+        "3 rasgos clave de un modelo de base: entrenado con datos masivos y diversos (generalmente no etiquetados), flexible para muchos casos de uso y adaptable a tareas específicas mediante ingeniería de instrucciones o ajuste.",
+        "3 enfoques del AA y sus ejemplos en GCP: Supervisado (datos etiquetados: filtro de spam, precios de casas, mantenimiento predictivo en Agent Platform); No supervisado (sin etiquetas: segmentación de clientes, modelado de temas, detección de fraude/anomalías en BigQuery ML); Por refuerzo (recompensas/castigos: robot repartidor, NPC, recomendaciones en Agent Platform).",
+        "Las 5 etapas del ciclo de vida del AA en Google Cloud: 1) Transferencia de datos (Pub/Sub streaming, Cloud Storage, Cloud SQL/Spanner), 2) Preparación (BigQuery, Dataplex), 3) Entrenamiento (Agent Platform), 4) Implementación/Despliegue (Endpoints) y 5) Administración/MLOps (Pipelines, Feature Store, Model Registry, Model Monitoring).",
+        "Los 8 criterios para elegir un modelo de base: modalidad (texto/imagen/audio/video), ventana de contexto (más grande = mayor coherencia pero mayor costo computacional), seguridad, disponibilidad y confiabilidad (uptime/SLA), costo, rendimiento (precisión/velocidad), ajuste/personalización y facilidad de integración.",
+        "Los 4 usos comerciales primarios: Crear (correos, imágenes, videos, código), Resumir (reportes, notas de Meet, tableros), Descubrir (búsqueda semántica, anomalías, predicción) y Automatizar (extracción de contratos, tickets CRM).",
+        "Aumentación vs. Automatización: Aumentar potencia el pensamiento crítico humano (la IA entrega datos/opciones y la persona decide); Automatizar ejecuta flujos repetitivos completos manteniendo supervisión humana (HITL)."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Enfoque / Etapa",
+          "Tipo de datos o herramienta GCP",
+          "Ejemplo de negocio"
+        ],
+        "rows": [
+          [
+            "AA Supervisado",
+            "Datos etiquetados (Agent Platform)",
+            "Clasificar correos de soporte o mantenimiento predictivo"
+          ],
+          [
+            "AA No Supervisado",
+            "Datos sin etiquetas (BigQuery ML)",
+            "Segmentación de clientes y detección de anomalías"
+          ],
+          [
+            "AA por Refuerzo",
+            "Interacción + recompensa/penalización",
+            "Robot que aprende rutas óptimas de entrega en ciudad"
+          ],
+          [
+            "Transferencia y Preparación",
+            "Pub/Sub, Cloud Storage, BigQuery, Dataplex",
+            "Ingesta en tiempo real y limpieza SQL antes de entrenar"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Foundation models / LLMs",
+          "es": "Modelos de base / Modelos de lenguaje grandes"
+        },
+        {
+          "en": "Data ingestion",
+          "es": "Transferencia de datos"
+        },
+        {
+          "en": "Reinforcement learning",
+          "es": "Aprendizaje por refuerzo"
+        },
+        {
+          "en": "Prompt engineering / Fine-tuning",
+          "es": "Ingeniería de instrucciones / Ajuste fino"
+        }
+      ],
+      "realCases": [
+        "Morrisons (supermercados UK): con BigQuery + Agent Platform + Gemini lanzaron 'Product Finder' en semanas (50.000 consultas/día en Pascua 2025) usando un modelo preentrenado.",
+        "Encuesta ejecutiva UK (DeepMind): los empleados que adoptan herramientas de IA generativa ahorran en promedio 122 horas al año en creación, resumen y descubrimiento."
+      ],
+      "examTraps": [
+        "Creer que todos los modelos de base son LLM: Imagen (difusión) y Veo (video) son modelos de base multimodales/visuales, no LLM.",
+        "Invertir el orden del ciclo de vida del AA: siempre inicia en Transferencia de datos -> Preparación -> Entrenamiento -> Implementación -> Administración."
+      ]
+    },
+    {
+      "id": "1.2",
+      "sectionId": "S1",
+      "weightLabel": "Sección 1 (~30%)",
+      "title": "Datos en IA Generativa: Calidad, Accesibilidad y Tipos",
+      "pretestQuestionId": "S17",
+      "feynmanSummary": "En proyectos de IA más del 80% del esfuerzo está en los datos, porque un modelo solo es tan bueno como la información con la que aprende. Si alimentas un modelo con datos incompletos, desactualizados o inconsistentes, aprenderá errores y producirá resultados sesgados o poco confiables.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Clasificación y calidad de datos en IA generativa\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Datos en IA Generativa: Estructura, Etiquetado y 8 Dimensiones</text><rect x=\"18\" y=\"34\" width=\"282\" height=\"86\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"159.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Estructurados vs. No Estructurados</text><text x=\"159.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Estructurados: Tablas SQL, IDs, fechas, precios</text><text x=\"159.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">No estructurados (~80%): PDFs, emails, fotos, audio</text><text x=\"159.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Ejemplo Cymbal Cleaning: 6 estruct. vs 3 no estruct.</text><rect x=\"320\" y=\"34\" width=\"282\" height=\"86\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"461.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Etiquetados vs. No Etiquetados</text><text x=\"461.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Etiquetados: Con categoría -&gt; ML Supervisado</text><text x=\"461.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">No etiquetados: Crudos -&gt; ML No Supervisado</text><text x=\"461.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">y preentrenamiento masivo de Modelos de base</text><rect x=\"18\" y=\"134\" width=\"386\" height=\"84\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"211.0\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">8 Dimensiones de Calidad de Datos</text><text x=\"211.0\" y=\"173\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1. Exactitud  2. Completitud  3. Representatividad  4. Consistencia</text><text x=\"211.0\" y=\"188\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">5. Relevancia  6. Frescura  7. Volumen (no basta solo)  8. Validez</text><text x=\"211.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Accesibilidad: Disponibilidad • Costo • Formato</text><rect x=\"420\" y=\"134\" width=\"182\" height=\"84\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"511.0\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Gobierno en GCP</text><text x=\"511.0\" y=\"173\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">BigQuery: Limpieza SQL</text><text x=\"511.0\" y=\"188\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Dataplex / Universal Catalog:</text><text x=\"511.0\" y=\"203\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gobierno unificado</text></svg>",
+      "keyPoints": [
+        "Datos estructurados vs. no estructurados: los estructurados viven en tablas con filas y columnas (SQL, fechas, IDs, precios, calificaciones 1-5); los no estructurados representan ~80% del dato empresarial (imágenes, reseñas en texto libre, correos, PDFs, audio, video) y requieren técnicas avanzadas o IA generativa.",
+        "Datos etiquetados vs. no etiquetados: los etiquetados poseen una marca o categoría conocida (necesarios para aprendizaje supervisado); los no etiquetados son información cruda sin etiquetas (usados en aprendizaje no supervisado y en el preentrenamiento masivo de modelos de base).",
+        "Las 8 dimensiones de calidad de datos (5 del curso + 3 de mentoría): 1) Exactitud (sin errores fácticos ni etiquetas incorrectas), 2) Completitud (sin nulos o vacíos), 3) Representatividad (incluye a todos los grupos demográficos), 4) Consistencia (mismo formato/etiquetado para no confundir al modelo), 5) Relevancia, 6) Frescura, 7) Volumen y 8) Validez/Unicidad.",
+        "Matiz crítico sobre el Volumen de datos: tener conjuntos masivos es útil, pero el volumen por sí solo NO garantiza buen rendimiento si los datos carecen de exactitud, relevancia o diversidad.",
+        "Los 3 factores de accesibilidad de datos: Disponibilidad (superar silos, restricciones de privacidad o muros de pago), Costo (esfuerzo económico de recolectar, limpiar y almacenar) y Formato (compatibilidad utilizable para el entrenamiento).",
+        "Herramientas líderes en Google Cloud para esta etapa: BigQuery sobresale en el análisis, preparación y limpieza SQL de datos antes de entrenar, mientras Dataplex / BigQuery universal catalog unifica el gobierno y los metadatos."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Dimensión / Tipo",
+          "Características clave",
+          "Ejemplo real (Cymbal Cleaning)"
+        ],
+        "rows": [
+          [
+            "Datos Estructurados",
+            "Organizados en tablas SQL, fáciles de buscar",
+            "ID cliente, fecha compra, costo, calificación 1-5 estrellas"
+          ],
+          [
+            "Datos No Estructurados",
+            "Sin esquema fijo (~80% de datos)",
+            "Foto del producto, comentario en texto libre, cuerpo de emails"
+          ],
+          [
+            "Datos Etiquetados",
+            "Incluyen etiqueta/respuesta correcta",
+            "Correos marcados como 'Facturación' o 'Soporte técnico'"
+          ],
+          [
+            "Exactitud vs. Consistencia",
+            "Sin errores fácticos vs. formato uniforme",
+            "Etiquetar fechas siempre como AAAA-MM-DD sin errores"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Structured vs. Unstructured data",
+          "es": "Datos estructurados vs. Datos no estructurados"
+        },
+        {
+          "en": "Labeled vs. Unlabeled data",
+          "es": "Datos etiquetados vs. Datos no etiquetados"
+        },
+        {
+          "en": "Completeness & Consistency",
+          "es": "Integridad/Completitud y Coherencia/Consistencia"
+        },
+        {
+          "en": "Data governance",
+          "es": "Administración y gobierno de datos (Dataplex / BigQuery)"
+        }
+      ],
+      "realCases": [
+        "Cymbal Cleaning: de 9 atributos por pedido, 6 son estructurados (calificación 1-5, ID, nombre, dirección, fecha, costo) y 3 no estructurados (imagen del producto, comentario libre, contenido de emails).",
+        "Dispositivo de voz sesgado: entrenar con audios de baja calidad y poca diversidad demográfica genera discriminación por acento (falla de exactitud y representatividad)."
+      ],
+      "examTraps": [
+        "Pensar que 'más datos = mejor modelo automáticamente': el examen evalúa el matiz de que el volumen sin calidad/relevancia no garantiza rendimiento.",
+        "Confundir datos etiquetados con datos estructurados: un archivo de audio o imagen (no estructurado) puede estar etiquetado (ej. foto con etiqueta 'gato')."
+      ]
+    },
+    {
+      "id": "1.3",
+      "sectionId": "S1",
+      "weightLabel": "Sección 1 (~30%)",
+      "title": "Las 5 Capas Centrales del Panorama de la IA Generativa",
+      "pretestQuestionId": "C59",
+      "feynmanSummary": "Para construir cualquier solución de IA generativa, Google Cloud organiza la tecnología como un edificio de 5 pisos: abajo está la fuerza bruta del hardware (Infraestructura), encima el cerebro (Modelos), luego el taller de herramientas (Plataforma), después el trabajador autónomo (Agentes) y arriba la pantalla que usa el cliente (Aplicaciones).",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"5 capas del panorama de IA generativa\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Las 5 Capas Centrales del Panorama de la IA Generativa</text><rect x=\"40\" y=\"30\" width=\"540\" height=\"32\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">5. APLICACIONES — Interfaz usuario final (Gemini app, Workspace, Notebook, Web/Móvil)</text><rect x=\"40\" y=\"68\" width=\"540\" height=\"32\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">4. AGENTES — Observan, razonan y actúan con herramientas (Conversacionales / Flujo de trabajo)</text><rect x=\"40\" y=\"106\" width=\"540\" height=\"32\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">3. PLATAFORMA — Agent Platform: APIs, MLOps, Model Registry, Pipelines, Evaluación</text><rect x=\"40\" y=\"144\" width=\"540\" height=\"32\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">2. MODELOS — Model Garden (+160), Gemini, Gemma, Imagen, Veo, AutoML, Custom Model</text><rect x=\"40\" y=\"182\" width=\"540\" height=\"36\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">1. INFRAESTRUCTURA — AI Hypercomputer, TPUs, GPUs, Almacenamiento rápido, Red de fibra</text></svg>",
+      "keyPoints": [
+        "Capa 1 — Infraestructura: cimientos de cómputo y almacenamiento físico/nube (servidores, GPUs, TPUs de Google, AI Hypercomputer, almacenamiento de alto rendimiento y red global de fibra). Si NO usas una plataforma administrada, debes gestionar infraestructura en las 5 etapas del ciclo de desarrollo.",
+        "Capa 2 — Modelos: algoritmos de base entrenados con grandes volúmenes de datos (Gemini, Gemma, Imagen, Veo, modelos abiertos y de terceros en Model Garden), además de opciones AutoML o entrenamiento personalizado.",
+        "Capa 3 — Plataformas (Agent Platform / Vertex AI): puente entre modelos y agentes que simplifica la complejidad de la infraestructura y ofrece APIs, gestión de datos y herramientas MLOps (Model Registry, Pipelines, Feature Store, Evaluation, Monitoring).",
+        "Capa 4 — Agentes: software autónomo que observa su entorno, razona (bucle de razonamiento) y actúa con herramientas para cumplir una meta. Incluye agentes conversacionales, de flujo de trabajo (Workflow agents: onboarding, pedidos e-commerce, logs de seguridad), creativos, de código y de datos.",
+        "Capa 5 — Aplicaciones impulsadas por IA generativa: la capa visible para el usuario final (app de Gemini, Workspace con Gemini, Gemini Notebook, apps web/móviles) que consume las capacidades de los agentes y modelos.",
+        "Los 3 roles organizacionales sobre el panorama: Business leaders (adoptan aplicaciones prediseñadas como Workspace), Developers (construyen agentes e integran APIs en apps) y AI practitioners (personalizan, evalúan y optimizan modelos con IA responsable)."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Capa",
+          "Responsabilidad principal",
+          "Ejemplo en Google Cloud"
+        ],
+        "rows": [
+          [
+            "5. Aplicaciones",
+            "Interfaz directa con el usuario final",
+            "App de Gemini, Google Workspace, Gemini Notebook"
+          ],
+          [
+            "4. Agentes",
+            "Razonar y ejecutar tareas con herramientas",
+            "CX Agent Studio, agentes de onboarding o seguridad"
+          ],
+          [
+            "3. Plataforma",
+            "Orquestar modelos, datos, APIs y MLOps",
+            "Gemini Enterprise Agent Platform (Registry, Pipelines)"
+          ],
+          [
+            "2. Modelos",
+            "Comprender y generar contenido multimodal",
+            "Gemini, Gemma, Imagen, Veo, Model Garden"
+          ],
+          [
+            "1. Infraestructura",
+            "Cómputo paralelo y almacenamiento veloz",
+            "AI Hypercomputer, TPUs, GPUs, almacenamiento alto rendimiento"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Gen AI landscape",
+          "es": "Panorama de la IA generativa"
+        },
+        {
+          "en": "Platform layer",
+          "es": "Capa de plataformas (Agent Platform)"
+        },
+        {
+          "en": "Workflow agents",
+          "es": "Agentes de flujo de trabajo"
+        },
+        {
+          "en": "AI practitioners",
+          "es": "Profesionales de IA"
+        }
+      ],
+      "realCases": [
+        "Lector de noticias inteligente: la capa de Aplicaciones muestra la interfaz al usuario, mientras la capa de Agentes recopila noticias, filtra por preferencias y genera resúmenes personalizados.",
+        "Videojuegos con NPCs realistas: la capa de Agentes dota a los personajes de diálogo dinámico y reacciones autónomas frente a las decisiones del jugador."
+      ],
+      "examTraps": [
+        "Creer que la infraestructura solo se necesita al entrenar: sin una plataforma administrada, debes gestionar infraestructura en TODAS las etapas (preparación, entrenamiento, ajuste, implementación y administración).",
+        "Confundir la capa de Agentes (lógica autónoma y herramientas) con la capa de Aplicaciones (interfaz de usuario)."
+      ]
+    },
+    {
+      "id": "1.4",
+      "sectionId": "S1",
+      "weightLabel": "Sección 1 (~30%)",
+      "title": "Modelos de Base de Google: Gemini, Gemma, Imagen y Veo",
+      "pretestQuestionId": "S22",
+      "feynmanSummary": "Google no usa un único modelo para todo: ofrece una familia especializada. Gemini es el cerebro multimodal principal; Gemma es su hermano ligero y de pesos abiertos para correr en entornos propios; Imagen crea fotografías a partir de texto; Veo produce videos desde texto o imágenes fijas; y Chirp domina voz y audio.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Familia de modelos de base de Google\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Familia de Modelos de Base de Google (y cuándo elegir cada uno)</text><rect x=\"18\" y=\"34\" width=\"182\" height=\"94\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"109.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Gemini (Multimodal)</text><text x=\"109.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Pro / Flash / Flash-Lite</text><text x=\"109.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gemini 2.5: Thinking budget</text><text x=\"109.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">+ Thought summaries</text><text x=\"109.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gemini Nano: En el dispositivo</text><rect x=\"218\" y=\"34\" width=\"184\" height=\"94\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Gemma (Pesos Abiertos)</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gemma 2 / CodeGemma / Pali</text><text x=\"310.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Liviano y personalizable</text><text x=\"310.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Despliegue local o propio</text><text x=\"310.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">No genera video ni fotos mkt</text><rect x=\"420\" y=\"34\" width=\"182\" height=\"94\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"511.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Imagen (Nano Banana)</text><text x=\"511.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Modelo de difusión</text><text x=\"511.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Texto -&gt; Imagen fotorrealista</text><text x=\"511.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Edición y campañas visuales</text><text x=\"511.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Maquetas / productos</text><rect x=\"18\" y=\"142\" width=\"282\" height=\"76\" rx=\"10\" fill=\"rgba(234,67,53,0.14)\" stroke=\"#ea4335\" stroke-width=\"1.6\"/><text x=\"159.0\" y=\"163\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ea4335\">Veo (Texto/Imagen -&gt; Video)</text><text x=\"159.0\" y=\"181\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Genera videos desde texto o foto fija</text><text x=\"159.0\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">TRAMPA Q22: NO sirve para flujos de</text><text x=\"159.0\" y=\"211\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">datos en vivo (live streams)</text><rect x=\"320\" y=\"142\" width=\"282\" height=\"76\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"461.0\" y=\"163\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Chirp + Model Garden Abierto</text><text x=\"461.0\" y=\"181\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Chirp: Voz a texto y traducción multilingüe</text><text x=\"461.0\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Model Garden: Llama, Mistral, Claude</text><text x=\"461.0\" y=\"211\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Elección: Modalidad • Contexto • Costo • Latencia</text></svg>",
+      "keyPoints": [
+        "Gemini (multimodal nativo): comprende y genera texto, imagen, audio, video y código. Variantes por costo/latencia: Pro (razonamiento complejo), Flash (equilibrio velocidad/costo) y Flash-Lite (alto volumen/baja latencia).",
+        "Gemini 2.5 (Thinking Models / Modelos de razonamiento): planifica y descompone problemas complejos antes de responder; ofrece 'thinking budget' configurable para equilibrar calidad vs. latencia/costo y 'thought summaries' para transparencia y depuración de instrucciones.",
+        "Gemini Nano: versión ultracompacta optimizada para ejecutarse localmente en teléfonos y dispositivos en el borde (ej. Pixel Recorder, Call Notes) mediante AI Edge SDK y LiteRT.",
+        "Gemma (pesos abiertos / open weights): familia abierta, liviana y personalizable (Gemma 2, CodeGemma, PaliGemma) ideal para despliegues locales, control de código abierto y aplicaciones especializadas de desarrolladores.",
+        "Imagen (referido también como Nano Banana en los cursos): modelo de difusión texto-a-imagen para generar y editar imágenes fotorrealistas de alta calidad (campañas publicitarias, maquetas de fundas de teléfono).",
+        "Veo: modelo generativo que crea contenido de video realista a partir de descripciones de texto o imágenes estáticas (ej. pitches de ventas personalizados). Solo procesa entradas estáticas, NO flujos de datos en vivo.",
+        "Chirp + Model Garden abierto: Chirp realiza reconocimiento de voz (Speech-to-Text) y traducción multilingüe; Model Garden suma modelos abiertos/terceros como Llama, Mistral y Claude para evitar dependencia de proveedor."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Modelo",
+          "Naturaleza",
+          "Caso de uso ideal",
+          "Qué NO hace"
+        ],
+        "rows": [
+          [
+            "Gemini (2.5 / Flash / Nano)",
+            "Propietario multimodal",
+            "Razonar texto, código, PDFs, audio, video y borde (Nano)",
+            "No es pesos abiertos (para eso usar Gemma)"
+          ],
+          [
+            "Gemma (Gemma 2 / CodeGemma)",
+            "Abierto (open weights) liviano",
+            "Despliegue local/propio y control de desarrolladores",
+            "No genera imágenes/video de marketing"
+          ],
+          [
+            "Imagen (Nano Banana)",
+            "Difusión texto-a-imagen",
+            "Fotografías de campañas o diseños personalizados",
+            "No transcribe audio ni predice series numéricas"
+          ],
+          [
+            "Veo",
+            "Texto/imagen fija a video",
+            "Pitches de ventas y piezas audiovisuales cortas",
+            "NO visualiza flujos de datos en vivo (live streams)"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Diffusion models",
+          "es": "Modelos de difusión (Imagen)"
+        },
+        {
+          "en": "Open-weights model",
+          "es": "Modelo de pesos abiertos (Gemma)"
+        },
+        {
+          "en": "Thinking budget & summaries",
+          "es": "Presupuesto y resúmenes de pensamiento (Gemini 2.5)"
+        },
+        {
+          "en": "Multimodal foundation model",
+          "es": "Modelo de base multimodal"
+        }
+      ],
+      "realCases": [
+        "Tienda de fundas de teléfono personalizadas: usa Imagen para generar rápidamente diseños fotorrealistas únicos a partir de descripciones de texto del cliente.",
+        "Equipo de ventas B2B: utiliza Veo para crear presentaciones de video personalizadas a partir de guiones e imágenes de producto estáticas."
+      ],
+      "examTraps": [
+        "TRAMPA OFICIAL (Sample Q22): Elegir Veo para visualizar flujos de datos en tiempo real en un tablero científico — Veo solo genera videos desde texto o imágenes estáticas, no dashboards en vivo.",
+        "Confundir Gemini (modelo propietario multimodal en nube/borde) con Gemma (familia abierta y liviana para desarrolladores)."
+      ]
+    },
+    {
+      "id": "2.1",
+      "sectionId": "S2",
+      "weightLabel": "Sección 2 (~35%)",
+      "title": "Fortalezas de Google Cloud, Infraestructura, Enfoque Abierto y Edge",
+      "pretestQuestionId": "S6",
+      "feynmanSummary": "Google Cloud destaca por ser una empresa centrada en IA de extremo a extremo: diseña sus propios chips (TPU) e infraestructura (Hypercomputer), te deja elegir modelos propios, abiertos o de terceros sin atarte a un proveedor, protege que tus datos nunca entrenen modelos públicos y democratiza la IA con opciones sin código.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fortalezas de Google Cloud y Edge vs Cloud\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Fortalezas de Google Cloud: Infraestructura, Enfoque Abierto y Edge</text><rect x=\"18\" y=\"34\" width=\"184\" height=\"88\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">AI-First &amp; Enfoque Abierto</text><text x=\"110.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">+160 modelos en Model Garden</text><text x=\"110.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Soporte MCP, A2A, PyTorch</text><text x=\"110.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Sin bloqueo (No lock-in)</text><rect x=\"218\" y=\"34\" width=\"184\" height=\"88\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Infraestructura Optimizada</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">AI Hypercomputer</text><text x=\"310.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">TPU personalizadas + GPU</text><text x=\"310.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Almacenamiento alto rendimiento</text><rect x=\"418\" y=\"34\" width=\"184\" height=\"88\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"510.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Control y Democratización</text><text x=\"510.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Tus datos no entrenan públicos</text><text x=\"510.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Sin código: AutoML, AppSheet</text><text x=\"510.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">APIs prediseñadas listas</text><rect x=\"18\" y=\"136\" width=\"584\" height=\"82\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"157\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">Cómputo en el Borde (Edge) vs. Nube (Cloud)</text><text x=\"310.0\" y=\"175\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">EDGE: Gemini Nano + LiteRT (Lite Runtime) -&gt; Offline, privacidad máxima, latencia real (cirugía, Pixel)</text><text x=\"310.0\" y=\"190\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">3 pasos LiteRT: 1) Convertir modelo a LiteRT  -&gt;  2) Empaquetar en contenedor  -&gt;  3) Monitorear</text><text x=\"310.0\" y=\"205\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">CLOUD: Escala masiva (millones de consultas e-commerce, tráfico urbano) con TPUs/GPUs</text></svg>",
+      "keyPoints": [
+        "Enfoque centrado en IA (AI-first) y ecosistema integral: investigación continua (DeepMind) integrada directamente en productos de consumo, Workspace y servicios empresariales de Google Cloud.",
+        "Enfoque abierto (Open approach) contra el vendor lock-in: acceso a +160 modelos en Model Garden (Gemini, Gemma, Llama, Mistral, Claude), compatibilidad con PyTorch/TensorFlow/LangGraph y estándares abiertos como MCP y A2A.",
+        "Infraestructura optimizada para IA: AI Hypercomputer (arquitectura integrada hardware+software), TPU de diseño personalizado por Google (máxima eficiencia para cargas de IA), GPU para procesamiento paralelo general, almacenamiento de alto rendimiento (para datasets masivos) y red global de fibra.",
+        "Cómputo en el Borde (Edge Computing) con LiteRT (Lite Runtime) y Gemini Nano: ejecuta modelos directamente en dispositivos o servidores locales para lograr baja latencia en tiempo real, máxima privacidad y operación sin conexión (offline).",
+        "Flujo de despliegue Edge en 3 pasos dentro de Agent Platform: 1) Convertir el modelo a formato LiteRT -> 2) Empaquetar y desplegar en contenedores -> 3) Gestionar y monitorear dispositivos en el borde.",
+        "Control de datos y privacidad empresarial: en Google Cloud los datos del cliente, prompts y ajustes permanecen bajo su gobierno, no se usan para entrenar modelos base públicos ni se comparten entre clientes.",
+        "Democratización de la IA: herramientas sin código y de poco código (Agent Platform AutoML, AppSheet, Apps Script, APIs prediseñadas) permiten innovar incluso a empresas sin un equipo grande de ciencia de datos."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Escenario",
+          "Opción recomendada",
+          "Razón clave para el examen"
+        ],
+        "rows": [
+          [
+            "Evitar vendor lock-in",
+            "Enfoque abierto (Model Garden + OSS + MCP/A2A)",
+            "Flexibilidad de cambiar o combinar modelos y frameworks"
+          ],
+          [
+            "Cirugía en vivo / app offline",
+            "Edge Computing (Gemini Nano + LiteRT)",
+            "Cero dependencia de internet, privacidad local y latencia mínima"
+          ],
+          [
+            "E-commerce millones de visitas",
+            "Nube de Google Cloud (TPU / GPU / Hypercomputer)",
+            "Escalabilidad masiva global y alta disponibilidad"
+          ],
+          [
+            "Equipo sin científicos de datos",
+            "APIs prediseñadas, AutoML o AppSheet",
+            "Democratiza el desarrollo con poco o ningún código"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "AI-first approach",
+          "es": "Enfoque centrado en la IA"
+        },
+        {
+          "en": "Open approach / Vendor lock-in",
+          "es": "Enfoque abierto / Dependencia de proveedor"
+        },
+        {
+          "en": "Low-code / No-code tools",
+          "es": "Herramientas de poco código y sin código"
+        },
+        {
+          "en": "Edge computing (LiteRT)",
+          "es": "Cómputo en el borde (Lite Runtime)"
+        }
+      ],
+      "realCases": [
+        "Grabadora Pixel / Call Notes: utiliza Gemini Nano en el dispositivo para transcribir y resumir llamadas localmente sin enviar audio sensible a la nube.",
+        "Empresa preocupada por quedar atada a un proveedor: elige Agent Platform por su enfoque abierto con soporte multimodelo (Llama, Claude, Gemini) y estándares abiertos."
+      ],
+      "examTraps": [
+        "Recomendar modelos grandes en la nube cuando el caso exige operación sin conexión a internet o latencia submilisegundo en el dispositivo (ahí va Edge + Gemini Nano + LiteRT).",
+        "Pensar que Google Cloud solo permite usar Gemini: su fortaleza oficial de examen es el enfoque abierto."
+      ]
+    },
+    {
+      "id": "2.2",
+      "sectionId": "S2",
+      "weightLabel": "Sección 2 (~35%)",
+      "title": "Ofertas Prediseñadas para el Trabajo: Gemini App, Workspace, Enterprise y Notebook",
+      "pretestQuestionId": "S8",
+      "feynmanSummary": "Para productividad inmediata Google ofrece cuatro niveles listos para usar: la app de Gemini (chat rápido), Gemini para Google Workspace (IA dentro de Gmail, Docs, Meet y Sheets), Gemini Notebook (analista anclado estrictamente a tus propios archivos) y Gemini Enterprise (el portal central de búsqueda y agentes internos de toda la compañía).",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ofertas prediseñadas para el trabajo en Google Cloud\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Ofertas Prediseñadas para el Trabajo y Productividad</text><rect x=\"18\" y=\"34\" width=\"138\" height=\"92\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"87.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Gemini App / Adv.</text><text x=\"87.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Rápida SIN config.</text><text x=\"87.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gems: Tareas/estilos</text><text x=\"87.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">en chats limpios</text><text x=\"87.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Saved Info: Global</text><rect x=\"168\" y=\"34\" width=\"144\" height=\"92\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"240.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Gemini Workspace</text><text x=\"240.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Panel lateral en apps</text><text x=\"240.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gmail, Docs, Slides</text><text x=\"240.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Meet: Subtítulos vivo</text><text x=\"240.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Vids y AppSheet</text><rect x=\"324\" y=\"34\" width=\"138\" height=\"92\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"393.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Gemini Enterprise</text><text x=\"393.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Antes Agentspace</text><text x=\"393.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Portal central interno</text><text x=\"393.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Drive, Jira, ServiceNow</text><text x=\"393.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Deep Research + IAM</text><rect x=\"474\" y=\"34\" width=\"128\" height=\"92\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"538.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Gemini Notebook</text><text x=\"538.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Antes NotebookLM</text><text x=\"538.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Anclado SOLO en</text><text x=\"538.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">fuentes subidas</text><text x=\"538.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Citas + Audio Overv.</text><rect x=\"18\" y=\"140\" width=\"584\" height=\"78\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"161\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">Los 7 Productos de Gemini for Google Cloud</text><text x=\"310.0\" y=\"179\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1. Code Assist (IDE +20 lenguajes)   2. Cloud Assist (arquitectura/costos)   3. Gemini in BigQuery (NL -&gt; SQL)</text><text x=\"310.0\" y=\"194\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">4. Colab Enterprise (Python)   5. Databases (SQL/flota)   6. Looker (BI)   7. Security (SCC/Mandiant)</text></svg>",
+      "keyPoints": [
+        "App de Gemini y Gemini Advanced: chatbot listo al instante para lluvia de ideas, borradores y resúmenes SIN configuración adicional. Gemini Advanced suma protecciones empresariales, Gems (asistentes personalizados cuya conversación inicia limpia con un rol/estilo fijo) y Saved info (preferencias globales que aplican a TODAS tus conversaciones).",
+        "Gemini para Google Workspace: integrado en el Panel lateral (resume Drive/Gmail sin cambiar de pestaña), Gmail (redacta respuestas), Docs ('Help me write', ajusta tono), Slides (genera imágenes), Sheets (crea fórmulas y organiza tablas), Meet (subtítulos traducidos en vivo identificando al hablante y actas automáticas), Google Vids (borradores de video) y AppSheet (apps sin código).",
+        "Gemini Enterprise (antes Google Agentspace): portal centralizado para que los empleados busquen información multimodal y usen agentes personalizados conectados a todos los sistemas internos dispersos (Drive, Jira, ServiceNow, Confluence, ventas, inventario), incluyendo Deep Research.",
+        "Gemini Notebook / API de Gemini Notebook (antes NotebookLM / Enterprise): asistente de investigación anclado EXCLUSIVAMENTE en los documentos subidos por el usuario (no busca en internet abierto); genera resúmenes con citas en línea, guías, quizzes, mapas mentales y Audio Overviews (versión estándar: ~50 consultas/día y 3 resúmenes de audio/día; Enterprise añade IAM y cumplimiento).",
+        "Los 7 productos de Gemini for Google Cloud: 1) Gemini Code Assist (IDE +20 lenguajes), 2) Gemini Cloud Assist (diseño/operación/costos), 3) Gemini in BigQuery (lenguaje natural a SQL), 4) Gemini in Colab Enterprise (Python en notebooks), 5) Gemini in Databases, 6) Gemini in Looker (BI) y 7) Gemini in Security (SCC y Mandiant).",
+        "Seguridad empresarial en Workspace y Gemini for Google Cloud: tus documentos, prompts y código nunca se usan para entrenar los modelos base públicos de Google."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Producto",
+          "Cuándo elegirlo en el examen",
+          "Dato clave / Límite"
+        ],
+        "rows": [
+          [
+            "App de Gemini",
+            "Lluvia de ideas o eslóganes al instante SIN configuración previa",
+            "Sample Q25: más rápida que crear un Gem"
+          ],
+          [
+            "Gems vs. Saved Info",
+            "Gem = tarea repetitiva aislada; Saved Info = contexto en todos los chats",
+            "Cada chat de Gem arranca limpio"
+          ],
+          [
+            "Gemini Notebook",
+            "Analizar varios PDFs/reportes propios con citas exactas y Audio Overview",
+            "Anclado SOLO en las fuentes subidas"
+          ],
+          [
+            "Gemini Enterprise",
+            "Empleados buscan datos dispersos entre Drive, Jira, CRM, inventario",
+            "Antes llamado Google Agentspace"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Google Agentspace",
+          "es": "Gemini Enterprise"
+        },
+        {
+          "en": "NotebookLM / Enterprise",
+          "es": "Gemini Notebook / API de Gemini Notebook"
+        },
+        {
+          "en": "Gems & Saved info",
+          "es": "Gems e Información guardada"
+        },
+        {
+          "en": "Live translated captions",
+          "es": "Subtítulos traducidos en vivo (Meet)"
+        }
+      ],
+      "realCases": [
+        "Understood.org (ONG educativa): utiliza Gemini en Google Workspace para perfilar donantes y detectar tendencias, ahorrando ~10 horas por investigación y ~2 horas diarias en alianzas.",
+        "Cymbal Retail: usa Gemini en BigQuery con Function Calling para que el equipo de marketing consulte datos en lenguaje natural sin esperar a analistas SQL."
+      ],
+      "examTraps": [
+        "TRAMPA OFICIAL (Sample Q8 y Q15): Para buscar información interna dispersa en múltiples sistemas (ventas, inventario, Jira, Drive) elige Gemini Enterprise, NO Workspace (solo suite Office) ni Agent Platform (construir modelos).",
+        "TRAMPA OFICIAL (Sample Q25): Si el enunciado pide rapidez 'sin configuración adicional', elige Gemini app y NO Gems."
+      ]
+    },
+    {
+      "id": "2.3",
+      "sectionId": "S2",
+      "weightLabel": "Sección 2 (~35%)",
+      "title": "Experiencia del Cliente: Agent Search y Paquete de Interacción (CX)",
+      "pretestQuestionId": "S14",
+      "feynmanSummary": "Para atender a clientes externos, Google Cloud divide sus herramientas en dos grandes pilares: Agent Search potencia la búsqueda inteligente en tu sitio web o catálogo (incluso por fotografía), mientras el Paquete de interacción con los clientes (CX) unifica tu centro de contacto en la nube con bots híbridos, asistencia a humanos y analítica.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Experiencia del cliente con Agent Search y Paquete CX\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Experiencia del Cliente: Búsqueda Externa y Paquete CX</text><rect x=\"18\" y=\"34\" width=\"584\" height=\"60\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Búsqueda Externa: Agent Search (antes Vertex AI Search) + Búsqueda de Google</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">RAG prediseñada con Grounding • Búsqueda multimodal (foto de prenda) • Resúmenes y seguimiento</text><rect x=\"18\" y=\"108\" width=\"584\" height=\"108\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Paquete de Interacción con los Clientes de Google (Customer Engagement Suite)</text><text x=\"310.0\" y=\"147\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Base: Contact Center as a Service (CCaaS) — Omnicanal en la nube (voz, email, chat) + CRM</text><rect x=\"32\" y=\"152\" width=\"174\" height=\"54\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"119.0\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">CX Agent Studio</text><text x=\"119.0\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Chatbots híbridos:</text><text x=\"119.0\" y=\"206\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Determinista + Generativo</text><rect x=\"222\" y=\"152\" width=\"176\" height=\"54\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Agent Assist</text><text x=\"310.0\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Asiste a HUMANOS</text><text x=\"310.0\" y=\"206\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">en vivo + coaching</text><rect x=\"414\" y=\"152\" width=\"174\" height=\"54\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"501.0\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">Conversational Insights</text><text x=\"501.0\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Sentimiento, temas y</text><text x=\"501.0\" y=\"206\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Quality AI en llamadas</text></svg>",
+      "keyPoints": [
+        "Agent Search (en Gemini Enterprise Agent Platform, antes Vertex AI Search): motor de búsqueda externa y recomendaciones empresariales con RAG prediseñada y Grounding para mitigar alucinaciones, resúmenes de búsqueda, preguntas de seguimiento y verticales para comercio, medios, salud y documentos.",
+        "Búsqueda multimodal externa en Agent Search: permite buscar en catálogos no solo por texto, sino subiendo imágenes o por voz (ej. tienda de ropa online).",
+        "Fundamentación en la Búsqueda de Google: conecta experiencias externas o respuestas de IA directamente con información pública actualizada de Google Search.",
+        "Paquete de interacción con los clientes de Google (Google Customer Engagement Suite): construido sobre Centro de contacto como servicio (CCaaS), una solución nativa en la nube omnicanal (voz, email, chat web) integrada con CRM.",
+        "Los 3 módulos estrella del Paquete CX: 1) Agentes conversacionales (CX Agent Studio) con enfoque HÍBRIDO (combina flujos deterministas estrictos para pagos/políticas con fluidez generativa de LLM); 2) Agent Assist (apoya a agentes HUMANOS en vivo con respuestas sugeridas, coaching y resúmenes).",
+        "Conversational Insights (CX Insights) y Quality AI: analizan miles de conversaciones pasadas (de bots y operadores humanos) para descubrir sentimiento del cliente, temas recurrentes, causa raíz de contactos y oportunidades de coaching."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Necesidad del cliente externo",
+          "Solución oficial de Google Cloud",
+          "Valor principal"
+        ],
+        "rows": [
+          [
+            "Soporte fragmentado (voz, email, chat)",
+            "Centro de contacto como servicio (CCaaS)",
+            "Plataforma omnicanal unificada e integrada con CRM"
+          ],
+          [
+            "Chatbot seguro y natural a la vez",
+            "CX Agent Studio (Enfoque Híbrido)",
+            "Control determinista en reglas + fluidez LLM"
+          ],
+          [
+            "Aumentar productividad de operadores",
+            "Agent Assist",
+            "Sugerencias en tiempo real y resumen post-llamada"
+          ],
+          [
+            "Buscar en catálogo con foto o texto",
+            "Agent Search (Búsqueda multimodal)",
+            "RAG prediseñada con Grounding sin alucinaciones"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Customer Engagement Suite",
+          "es": "Paquete de interacción con los clientes de Google"
+        },
+        {
+          "en": "Contact Center as a Service (CCaaS)",
+          "es": "Centro de contacto como servicio de Google Cloud"
+        },
+        {
+          "en": "Vertex AI Search",
+          "es": "Agent Search"
+        },
+        {
+          "en": "Hybrid conversational agents",
+          "es": "Agentes conversacionales híbridos (determinista + generativo)"
+        }
+      ],
+      "realCases": [
+        "Cymbal Taxes: enfrentó picos masivos de consultas en temporada de impuestos con CX Agent Studio / CCaaS, logrando +15 puntos en NPS, -20% en llamadas telefónicas y -30% en correos de soporte.",
+        "Tienda de ropa online: implementó búsqueda multimodal por imagen con Agent Search para que compradores encuentren prendas subiendo una foto."
+      ],
+      "examTraps": [
+        "TRAMPA OFICIAL (Sample Q14): Cuando el problema es soporte fragmentado entre teléfono, correo y chat web buscando unificación omnicanal, elige CCaaS y NO Agent Platform ni Agent Search.",
+        "Confundir Agent Assist (aumentación para apoyar a un agente HUMANO en vivo) con CX Agent Studio (chatbot automatizado frente al cliente)."
+      ]
+    },
+    {
+      "id": "2.4",
+      "sectionId": "S2",
+      "weightLabel": "Sección 2 (~35%)",
+      "title": "Herramientas para Desarrolladores: Agent Platform, AutoML, RAG y MLOps",
+      "pretestQuestionId": "S9",
+      "feynmanSummary": "Cuando una empresa no quiere solo usar aplicaciones listas, sino construir, entrenar y operar sus propios modelos y agentes de IA en producción, su taller central es Gemini Enterprise Agent Platform (antes Vertex AI). Allí conviven un catálogo de +160 modelos, herramientas sin código (AutoML), RAG prediseñada o por APIs y todo el control MLOps.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ecosistema de desarrollo en Agent Platform\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Herramientas para Desarrolladores en Gemini Enterprise Agent Platform</text><rect x=\"18\" y=\"34\" width=\"184\" height=\"88\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Model Garden (+160)</text><text x=\"110.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Propios: Gemini, Veo, Imagen</text><text x=\"110.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Abiertos: Gemma, Llama</text><text x=\"110.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Terceros: Claude Anthropic</text><rect x=\"218\" y=\"34\" width=\"184\" height=\"88\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Model Builder</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Agent Platform AutoML:</text><text x=\"310.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Sin código (tabular/img/vid)</text><text x=\"310.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Custom Training: Control total</text><rect x=\"418\" y=\"34\" width=\"184\" height=\"88\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"510.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">RAG y Búsqueda</text><text x=\"510.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">RAG prediseñada: Agent Search</text><text x=\"510.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">APIs de RAG: Arquitectura</text><text x=\"510.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">modular personalizada</text><rect x=\"18\" y=\"136\" width=\"286\" height=\"82\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"161.0\" y=\"157\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Agentes Personalizados e Interoperabilidad</text><text x=\"161.0\" y=\"175\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">ADK (Agent Development Kit), LangGraph, CrewAI</text><text x=\"161.0\" y=\"190\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Protocolos abiertos: MCP (contexto) y A2A (agente-agente)</text><text x=\"161.0\" y=\"205\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Despliegue: Agent Runtime o Cloud Run</text><rect x=\"316\" y=\"136\" width=\"286\" height=\"82\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"459.0\" y=\"157\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">MLOps en Agent Platform</text><text x=\"459.0\" y=\"175\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Model Registry (versiones) • Feature Store (variables)</text><text x=\"459.0\" y=\"190\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Pipelines (orquestación) • Model Evaluation</text><text x=\"459.0\" y=\"205\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Model Monitoring (detección de desviaciones / drift)</text></svg>",
+      "keyPoints": [
+        "Gemini Enterprise Agent Platform / Agent Platform (antes Vertex AI): plataforma unificada de ML e IA generativa para unificar equipos dispersos y gestionar todo el ciclo desde datos hasta monitoreo en producción.",
+        "Model Garden: catálogo central con +160 modelos listos para descubrir y desplegar: propios de Google (Gemini, Imagen, Veo, Chirp), APIs preentrenadas, modelos abiertos (Gemma, Llama, Mistral) y de terceros (Claude de Anthropic).",
+        "Model Builder — Agent Platform AutoML vs. Custom Training: AutoML permite a equipos con poca experiencia en ML entrenar modelos personalizados (imágenes, video, tabular) con mínimo código; Custom Training da control total de arquitectura a investigadores expertos (ej. plegamiento de proteínas).",
+        "Las 2 ofertas de RAG para desarrolladores: 1) RAG prediseñada con Agent Search (rápida, con búsqueda, resúmenes y anclaje listo); 2) APIs de RAG (para construir arquitecturas de recuperación personalizadas con control granular).",
+        "Creación e interoperabilidad de agentes personalizados: desarrollo con código mediante ADK (Agent Development Kit) y frameworks abiertos (LangGraph, AG2, CrewAI), protocolos abiertos MCP (Model Context Protocol, conecta herramientas/contexto) y A2A (Agent2Agent, colaboración entre agentes en sistemas multiagente), desplegables en Agent Runtime o Cloud Run.",
+        "Herramientas MLOps de Agent Platform: Model Registry (versionado y experimentos), Feature Store (reutilización de variables), Pipelines / Workflow orchestration (automatización del flujo), Model Evaluation y Model Monitoring (alertas de caída y drift)."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Componente de Agent Platform",
+          "Perfil de usuario / Necesidad",
+          "Alternativa a evitar"
+        ],
+        "rows": [
+          [
+            "Agent Platform AutoML",
+            "Equipo con poca experiencia ML, datos propios tabulares/imagen",
+            "Custom Training (exige código experto)"
+          ],
+          [
+            "Custom Model Training",
+            "Investigador IA que requiere control total de arquitectura",
+            "AutoML (demasiado abstracto para I+D de frontera)"
+          ],
+          [
+            "Model Garden",
+            "Elegir entre +160 modelos propios, OSS y de terceros",
+            "Entrenar desde cero cuando ya existe modelo listo"
+          ],
+          [
+            "Agent Search vs. APIs de RAG",
+            "RAG llave en mano vs. pipeline RAG personalizado por API",
+            "Reentrenamiento completo solo por datos cambiantes"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Vertex AI",
+          "es": "Gemini Enterprise Agent Platform / Agent Platform"
+        },
+        {
+          "en": "Vertex AI AutoML",
+          "es": "Agent Platform AutoML"
+        },
+        {
+          "en": "Turnkey RAG with Vertex AI Search",
+          "es": "RAG prediseñada con Agent Search"
+        },
+        {
+          "en": "MCP & A2A protocols",
+          "es": "Protocolo de contexto de modelo (MCP) y Agente a Agente (A2A)"
+        }
+      ],
+      "realCases": [
+        "Empresa tecnológica con equipos aislados duplicando scripts y herramientas: consolida todo su flujo de desarrollo, despliegue y monitoreo bajo Gemini Enterprise Agent Platform.",
+        "E-commerce con catálogo cambiante y documentación extensa: combina Agent Search para RAG prediseñada y Agent Platform Model Registry para versionar sus despliegues."
+      ],
+      "examTraps": [
+        "TRAMPA OFICIAL (Sample Q9): Confundir Gemini Enterprise (portal de productividad/búsqueda para empleados) con Gemini Enterprise Agent Platform (plataforma para que equipos técnicos desarrollen y desplieguen modelos).",
+        "Elegir Custom Training cuando el escenario aclara explícitamente que el equipo tiene poca experiencia en programación o ML (ahí siempre gana AutoML)."
+      ]
+    },
+    {
+      "id": "2.5",
+      "sectionId": "S2",
+      "weightLabel": "Sección 2 (~35%)",
+      "title": "Herramientas de Agentes, APIs Prediseñadas y Agent Studio vs. AI Studio",
+      "pretestQuestionId": "C77",
+      "feynmanSummary": "Un modelo de lenguaje aislado solo genera texto; se convierte en agente cuando le das un bucle de razonamiento y herramientas para tocar el mundo real (Extensiones, Funciones, Almacenes de datos y Complementos). Además, debes saber cuándo experimentar rápido en Google AI Studio y cuándo pasar a producción segura en Agent Studio.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Herramientas de agentes y Google AI Studio vs Agent Studio\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Herramientas para Agentes, APIs Prediseñadas y Estudio Correcto</text><rect x=\"18\" y=\"32\" width=\"136\" height=\"86\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"86.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">1. Extensiones</text><text x=\"86.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Conectan vía APIs</text><text x=\"86.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">a servicios externos</text><text x=\"86.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">(vuelos, clima, CRM)</text><rect x=\"166\" y=\"32\" width=\"136\" height=\"86\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"234.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">2. Funciones</text><text x=\"234.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Acciones específicas</text><text x=\"234.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">reutilizables</text><text x=\"234.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">(ej. calcular_impuesto)</text><rect x=\"314\" y=\"32\" width=\"142\" height=\"86\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"385.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">3. Almacenes datos</text><text x=\"385.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Data stores para RAG</text><text x=\"385.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">El LLM los CONSULTA,</text><text x=\"385.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">no cambia parámetros</text><rect x=\"468\" y=\"32\" width=\"134\" height=\"86\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"535.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">4. Complementos</text><text x=\"535.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Plugins que agregan</text><text x=\"535.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">nuevas habilidades</text><text x=\"535.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">e integraciones</text><rect x=\"18\" y=\"130\" width=\"286\" height=\"86\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"161.0\" y=\"151\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">APIs Prediseñadas y Servicios GCP</text><text x=\"161.0\" y=\"169\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Speech-to-Text / Text-to-Speech / Translation</text><text x=\"161.0\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Document Translation (conserva formato) / Document AI</text><text x=\"161.0\" y=\"199\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Cloud Vision / Video Intelligence / Natural Language</text><text x=\"161.0\" y=\"214\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Storage, Cloud Functions/Run, Apps Script, AppSheet</text><rect x=\"316\" y=\"130\" width=\"286\" height=\"86\" rx=\"10\" fill=\"rgba(234,67,53,0.14)\" stroke=\"#ea4335\" stroke-width=\"1.6\"/><text x=\"459.0\" y=\"151\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ea4335\">Google AI Studio vs. Agent Studio</text><text x=\"459.0\" y=\"169\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Google AI Studio: Gratuito, API key, prototipado rápido</text><text x=\"459.0\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Agent Studio (en Agent Platform): Producción a escala</text><text x=\"459.0\" y=\"199\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">empresarial con IAM, VPC-SC y claves CMEK</text></svg>",
+      "keyPoints": [
+        "Los 3 componentes de un agente: 1) Modelo (cerebro), 2) Bucle de razonamiento (observa, interpreta, razona, actúa) y 3) Herramientas (interacción con el entorno).",
+        "Las 4 herramientas oficiales para agentes: 1) Extensiones (conectan con servicios externos vía APIs, ej. consultar vuelos o clima); 2) Funciones (definen acciones o tareas específicas reutilizables / function calling); 3) Almacenes de datos / Data stores (acceso a información estructurada/no estructurada para RAG); 4) Complementos / Plugins (agregan nuevas habilidades e integraciones).",
+        "Regla de oro sobre Data stores en RAG: el LLM CONSULTA los almacenes de datos en tiempo de respuesta para enriquecer el contexto, NUNCA para modificar ni expandir permanentemente sus parámetros.",
+        "APIs de IA prediseñadas de Google Cloud (sin entrenar modelos): Speech-to-Text (audio/video a texto), Text-to-Speech (voz natural), Translation (texto/web/audio), Document Translation (traduce conservando el diseño original), Document AI (extrae datos y resume formularios/facturas), Cloud Vision (objetos, OCR, rostros, moderación), Video Intelligence (analiza escenas en video) y Natural Language (sentimiento, entidades y clasificación).",
+        "Servicios de soporte y bajo código para construir desde agentes: Cloud Storage, bases de datos (Cloud SQL/Spanner), Cloud Functions / Cloud Run (ejecución serverless), Apps Script y AppSheet (sin/poco código).",
+        "Google AI Studio vs. Agent Studio (antes Vertex AI Studio): Google AI Studio es gratuito con cuenta Google y API key, ideal para principiantes y prototipado rápido; Agent Studio pertenece a Agent Platform y es para profesionales y producción empresarial a escala con IAM, VPC Service Controls y claves CMEK."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Herramienta / Estudio",
+          "Función exacta",
+          "Ejemplo práctico"
+        ],
+        "rows": [
+          [
+            "Extensiones vs. Funciones",
+            "Conectar APIs externas vs. definir acciones específicas",
+            "API de aerolínea vs. función calculate_tax()"
+          ],
+          [
+            "Almacenes de datos vs. Complementos",
+            "Acceso a conocimiento vs. nuevas habilidades/integraciones",
+            "Manual PDF en RAG vs. plugin de pagos/calendario"
+          ],
+          [
+            "Document AI vs. Document Translation",
+            "Extraer datos/resumir vs. traducir manteniendo maquetación",
+            "Procesar facturas vs. traducir contrato preservando tablas"
+          ],
+          [
+            "Google AI Studio vs. Agent Studio",
+            "Prototipado rápido gratuito vs. producción empresarial IAM",
+            "Aficionado probando prompts vs. app corporativa escalable"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Vertex AI Studio",
+          "es": "Agent Studio"
+        },
+        {
+          "en": "Data stores / Plugins",
+          "es": "Almacenes de datos / Complementos"
+        },
+        {
+          "en": "Pre-trained AI APIs",
+          "es": "APIs de IA prediseñadas"
+        },
+        {
+          "en": "Reasoning loop",
+          "es": "Bucle de razonamiento"
+        }
+      ],
+      "realCases": [
+        "Agente de calendario corporativo: usa Data stores para consultar disponibilidad/políticas, Extensiones para conectar con el calendario externo y Funciones para crear la invitación.",
+        "Aficionado creando un prototipo en navegador vs. equipo corporativo desplegando con IAM y auditoría: el primero usa Google AI Studio; el segundo, Agent Studio."
+      ],
+      "examTraps": [
+        "Confundir qué hace un LLM con los Data stores en RAG: siempre los consulta dinámicamente, jamás expande sus pesos internos.",
+        "Elegir Document Translation cuando necesitan extraer campos estructurados de facturas/PDFs (eso es Document AI), o viceversa."
+      ]
+    },
+    {
+      "id": "3.1",
+      "sectionId": "S3",
+      "weightLabel": "Sección 3 (~20%)",
+      "title": "Superar Limitaciones de Modelos de Base y Supervisión Continua",
+      "pretestQuestionId": "S11",
+      "feynmanSummary": "Incluso el mejor modelo de base tiene puntos ciegos: su conocimiento se congela en una fecha límite, puede inventar datos con total seguridad (alucinaciones) y falla en casos raros. Por eso combinamos fundamentación, RAG, instrucciones, ajuste fino y revisión humana (HITL), vigilando continuamente el rendimiento en producción.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Limitaciones, mitigaciones y supervisión continua\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Superar Limitaciones de Modelos de Base y Supervisión Continua</text><rect x=\"18\" y=\"34\" width=\"184\" height=\"114\" rx=\"10\" fill=\"rgba(234,67,53,0.14)\" stroke=\"#ea4335\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ea4335\">6 Limitaciones</text><text x=\"110.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1. Dependencia de datos</text><text x=\"110.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">2. Fecha límite conocimiento</text><text x=\"110.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">3. Sesgo (Bias)</text><text x=\"110.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">4. Equidad (Fairness)</text><text x=\"110.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">5. Alucinaciones</text><text x=\"110.0\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">6. Casos extremos (Edge)</text><line x1=\"204\" y1=\"91\" x2=\"224\" y2=\"91\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><rect x=\"226\" y=\"34\" width=\"184\" height=\"114\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"318.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">5 Mitigaciones Clave</text><text x=\"318.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Fundamentación (Grounding)</text><text x=\"318.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• RAG (sin reentrenar)</text><text x=\"318.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Ingeniería de instrucciones</text><text x=\"318.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Ajuste fino (Fine-tuning)</text><text x=\"318.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Interacción humana (HITL):</text><text x=\"318.0\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">  pre/post, moderación, riesgo</text><line x1=\"412\" y1=\"91\" x2=\"432\" y2=\"91\" stroke=\"currentColor\" stroke-opacity=\"0.7\" stroke-width=\"1.8\" marker-end=\"url(#arr)\"/><rect x=\"434\" y=\"34\" width=\"168\" height=\"114\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"518.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Supervisión MLOps</text><text x=\"518.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Model Registry (versiones)</text><text x=\"518.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Seguimiento KPIs</text><text x=\"518.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Parches de seguridad</text><text x=\"518.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Monitoreo desviaciones</text><text x=\"518.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">  (Model Monitoring)</text><text x=\"518.0\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Feature Store &amp; Pipelines</text><rect x=\"18\" y=\"162\" width=\"584\" height=\"52\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"183\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Distinción Clave de Examen</text><text x=\"310.0\" y=\"201\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Fecha límite = no conoce eventos recientes  |  Alucinación = inventa datos falsos con total seguridad</text><text x=\"310.0\" y=\"216\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Fine-tuning = cuando el prompting no basta para formato/dominio específico (no para hechos cambiantes)</text></svg>",
+      "keyPoints": [
+        "Las 6 limitaciones comunes de los modelos de base: 1) Dependencia de datos (si el entrenamiento es pobre o sesgado, la salida también), 2) Fecha límite de conocimiento (knowledge cutoff: desconoce hechos posteriores al entrenamiento), 3) Sesgo (amplifica prejuicios del dataset), 4) Equidad, 5) Alucinaciones (inventa cifras o citas falsas plausibles) y 6) Casos extremos (edge cases atípicos).",
+        "Las 5 prácticas recomendadas para mitigar limitaciones: 1) Fundamentación (conectar a fuentes verificables), 2) RAG (recuperar datos sin reentrenar), 3) Ingeniería de instrucciones (la más rápida sin tocar pesos), 4) Ajuste fino / Fine-tuning (reentrenar sobre dataset propio cuando el prompting no basta para un formato/dominio específico) y 5) Interacción humana (HITL).",
+        "Los 5 usos clave de Interacción humana (HITL): moderación contextual de contenido, aplicaciones sensibles (salud/finanzas), revisión pre-generación (antes de lanzar), revisión post-generación (retroalimentación continua) y decisiones de alto riesgo.",
+        "Supervisión y evaluación continua en Google Cloud: actualizaciones automáticas de modelos, seguimiento de indicadores clave de rendimiento (KPIs), parches y actualizaciones de seguridad, control de versiones con Model Registry y automatización con Agent Platform Pipelines.",
+        "Monitoreo de las desviaciones (Drift monitoring): Model Monitoring detecta cuando la precisión del modelo en producción cae porque los datos reales cambiaron frente a los de entrenamiento.",
+        "Agent Platform Feature Store: almacén centralizado que gestiona, comparte y mantiene consistentes las variables (features) usadas entre entrenamiento y predicción."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Limitación / Riesgo",
+          "Síntoma típico en el examen",
+          "Remedio principal recomendado"
+        ],
+        "rows": [
+          [
+            "Fecha límite de conocimiento",
+            "No conoce un producto lanzado la semana pasada",
+            "RAG / Fundamentación con fuentes actualizadas"
+          ],
+          [
+            "Alucinación",
+            "Inventa ingresos trimestrales o comunicados inexistentes",
+            "Fundamentación + citas verificables + temperatura baja"
+          ],
+          [
+            "Formato o jerga muy específica",
+            "El prompting no logra consistencia en dominio médico/legal",
+            "Ajuste fino (Fine-tuning) con ejemplos propios"
+          ],
+          [
+            "Caída de precisión con el tiempo",
+            "El modelo funcionaba bien hace 6 meses y hoy falla más",
+            "Model Monitoring (Monitoreo de las desviaciones)"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Knowledge cutoff / Edge cases",
+          "es": "Fecha límite de conocimiento / Casos extremos"
+        },
+        {
+          "en": "Human-in-the-loop (HITL)",
+          "es": "Interacción humana (HITL)"
+        },
+        {
+          "en": "Drift monitoring",
+          "es": "Monitoreo de las desviaciones"
+        },
+        {
+          "en": "Fine-tuning",
+          "es": "Ajuste fino"
+        }
+      ],
+      "realCases": [
+        "Warner Bros. Discovery ('Caption AI'): combinó Vertex AI con revisión humana (HITL) para subtitular programas, reduciendo 50% en costos y 80% en tiempo (de ~4 horas a menos de 1 hora).",
+        "Analista financiero consulta ingresos del trimestre recién cerrado y el LLM inventa cifras convincentes: caso clásico de alucinación mitigado con Fundamentación/RAG."
+      ],
+      "examTraps": [
+        "Confundir 'Fecha límite de conocimiento' (el modelo no sabe algo nuevo porque ocurrió tras su entrenamiento) con 'Alucinación' (el modelo inventa un dato falso con total confianza).",
+        "Recomendar Fine-tuning para inyectar datos que cambian a diario (precios, inventario, noticias): para conocimiento dinámico siempre se usa RAG / Fundamentación, NO ajuste fino."
+      ]
+    },
+    {
+      "id": "3.2",
+      "sectionId": "S3",
+      "weightLabel": "Sección 3 (~20%)",
+      "title": "Ingeniería de Instrucciones: Técnicas Base, Cadena de Pensamientos y ReAct",
+      "pretestQuestionId": "M38",
+      "feynmanSummary": "La ingeniería de instrucciones es el arte de hablarle con precisión a un modelo de lenguaje para obtener el resultado exacto sin modificar el modelo. Puedes pedirle algo directo (sin ejemplos), darle muestras (uno o varios ejemplos), asignarle un rol profesional o enseñarle a razonar paso a paso y usar herramientas antes de responder.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Técnicas de ingeniería de instrucciones y razonamiento\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Ingeniería de Instrucciones (Prompt Engineering) y Razonamiento</text><rect x=\"18\" y=\"34\" width=\"282\" height=\"102\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"159.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Técnicas Base de Instrucción</text><text x=\"159.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Sin ejemplos (Zero-shot): Solo conocimiento previo</text><text x=\"159.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Con un solo ejemplo (One-shot): 1 muestra</text><text x=\"159.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Con varios ejemplos (Few-shot): 2+ muestras</text><text x=\"159.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Basadas en funciones (Role): Estilo, tono, enfoque</text><text x=\"159.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Encadenamiento (Chaining): Pasos en el mismo chat</text><rect x=\"318\" y=\"34\" width=\"284\" height=\"102\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"460.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Técnicas Avanzadas y Razonamiento</text><text x=\"460.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Cadena de pensamientos (CoT): Razonamiento paso</text><text x=\"460.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">  a paso (Self-consistency, Multimodal CoT)</text><text x=\"460.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">ReAct (Reason + Act): Pensar -&gt; Actuar con tool</text><text x=\"460.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">  -&gt; Observar -&gt; Responder</text><text x=\"460.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Metaprompting: IA que redacta o mejora instrucciones</text><rect x=\"18\" y=\"150\" width=\"584\" height=\"66\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Flujos Reutilizables en Gemini</text><text x=\"310.0\" y=\"189\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Plantillas reutilizables  •  Prompt chaining (misma sesión)  •  Saved info (preferencias globales en TODOS los chats)</text><text x=\"310.0\" y=\"204\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Gems (expertos aislados para tareas repetitivas; cada chat inicia limpio sin contaminarse)</text></svg>",
+      "keyPoints": [
+        "Ingeniería de instrucciones (Prompt engineering): técnica de menor esfuerzo para optimizar respuestas de LLM diseñando contexto, formato y restricciones claras.",
+        "Sin ejemplos (Zero-shot): pedir la tarea directamente confiando solo en el conocimiento previo del modelo. Con un solo ejemplo (One-shot): incluir 1 muestra de entrada/salida. Con varios ejemplos (Few-shot): dar múltiples ejemplos para fijar patrón o formato complejo.",
+        "Instrucciones basadas en funciones (Role prompting): asignar una persona o rol experto ('Actúa como asesor financiero...') para moldear específicamente el estilo, el tono y el enfoque de la respuesta.",
+        "Encadenamiento de instrucciones (Prompt chaining): dividir una tarea compleja en pasos secuenciales dentro de la misma conversación manteniendo el contexto acumulado.",
+        "Cadena de pensamientos (Chain-of-Thought / CoT): guiar al modelo mediante ejemplos con pasos intermedios de razonamiento lógico antes de dar la respuesta final (variantes: Self-consistency, Active prompting, Multimodal CoT).",
+        "Escritura de instrucciones ReAct (Reason + Act): permite al LLM razonar en voz alta y ejecutar acciones reales con herramientas externas en un bucle Pensar -> Actuar -> Observar -> Responder.",
+        "Metaprompting y flujos productivos: usar el modelo para generar o mejorar otras instrucciones; reutilizar plantillas, usar Saved info (preferencias globales en todos los chats) o Gems (instrucciones aisladas por tarea/estilo)."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Técnica (Spanish-Modern)",
+          "Qué incluyes en la instrucción",
+          "Cuándo conviene usarla"
+        ],
+        "rows": [
+          [
+            "Sin ejemplos / Con varios ejemplos",
+            "0 ejemplos vs. 2-5 ejemplos modelo",
+            "Tareas simples rápidas vs. formato/tono estricto"
+          ],
+          [
+            "Instrucciones basadas en funciones",
+            "Persona o rol ('Actúa como tutor...')",
+            "Controlar estilo, tono y enfoque de respuesta"
+          ],
+          [
+            "Encadenamiento de instrucciones",
+            "Subtareas secuenciales en el mismo chat",
+            "Construir un plan por fases refinando el contexto"
+          ],
+          [
+            "Cadena de pensamientos vs. ReAct",
+            "Pasos lógicos internos vs. razonar + usar APIs",
+            "Matemática/lógica pura vs. consultar datos externos"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Prompt engineering",
+          "es": "Ingeniería de instrucciones"
+        },
+        {
+          "en": "Zero-shot / One-shot / Few-shot",
+          "es": "Sin ejemplos / Con un solo ejemplo / Con varios ejemplos"
+        },
+        {
+          "en": "Role prompting",
+          "es": "Instrucciones basadas en funciones"
+        },
+        {
+          "en": "Chain-of-Thought (CoT) / ReAct",
+          "es": "Cadena de pensamientos / Escritura de instrucciones ReAct"
+        }
+      ],
+      "realCases": [
+        "App de aprendizaje de idiomas con tutor amigable: aplica instrucciones basadas en funciones (Role prompting) para mantener un tono paciente y pedagógico.",
+        "Agente de soporte que revisa el pedido del cliente en el CRM y decide si procede reembolso: utiliza ReAct (razona qué consultar, llama la API del pedido, observa el estado y responde)."
+      ],
+      "examTraps": [
+        "¡ALERTA SPANISH-MODERN! En el examen en español, 'Role prompting' NO aparece como 'prompting por rol', sino como 'Instrucciones basadas en funciones'.",
+        "Confundir Cadena de pensamientos (razonamiento interno paso a paso) con ReAct (razonar Y ejecutar acciones en el entorno externo con herramientas)."
+      ]
+    },
+    {
+      "id": "3.3",
+      "sectionId": "S3",
+      "weightLabel": "Sección 3 (~20%)",
+      "title": "Fundamentación, RAG en Google Cloud y Parámetros de Muestreo",
+      "pretestQuestionId": "S10",
+      "feynmanSummary": "La fundamentación consiste en atar las respuestas del modelo a hechos reales y verificables para frenar las alucinaciones, y RAG es la técnica estrella para lograrlo consultando documentos al vuelo sin reentrenar. Además, con los parámetros de muestreo (temperatura, Top-P, longitud y seguridad) ajustas qué tan creativo o estricto responde el modelo.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fundamentación RAG y parámetros de muestreo\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Fundamentación (RAG), 3 Tipos de Datos y Parámetros de Muestreo</text><rect x=\"18\" y=\"32\" width=\"340\" height=\"82\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"188.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Flujo RAG (3+1 Etapas sin Reentrenar)</text><text x=\"188.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1. Recuperar (Data stores) -&gt; 2. Aumentar (Prompt)</text><text x=\"188.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">-&gt; 3. Generar (Respuesta) -&gt; 4. Iterar si falta contexto</text><text x=\"188.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Datos: Empresariales de origen • Terceros • Mundiales</text><rect x=\"370\" y=\"32\" width=\"232\" height=\"82\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"486.0\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">3 Ofertas Oficiales en GCP</text><text x=\"486.0\" y=\"71\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">a) RAG prediseñada con Agent Search</text><text x=\"486.0\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">b) APIs de RAG (personalizada)</text><text x=\"486.0\" y=\"101\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">c) Fundamentación en Búsqueda Google</text><rect x=\"18\" y=\"128\" width=\"140\" height=\"88\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"88.0\" y=\"149\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">Tokens &amp; Longitud</text><text x=\"88.0\" y=\"167\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1 token ~ 4 chars</text><text x=\"88.0\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">100 tok ~ 60-80 pal.</text><text x=\"88.0\" y=\"197\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Output length: máx.</text><text x=\"88.0\" y=\"212\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">tokens generados</text><rect x=\"168\" y=\"128\" width=\"144\" height=\"88\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"240.0\" y=\"149\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Temperatura</text><text x=\"240.0\" y=\"167\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Controla aleatoriedad</text><text x=\"240.0\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Baja (0-0.2): Exacto,</text><text x=\"240.0\" y=\"197\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Q&amp;A, datos reales</text><text x=\"240.0\" y=\"212\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Alta: Lluvia de ideas</text><rect x=\"322\" y=\"128\" width=\"144\" height=\"88\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"394.0\" y=\"149\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Top-P (Núcleo)</text><text x=\"394.0\" y=\"167\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Muestreo de núcleo:</text><text x=\"394.0\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">probabilidad acumulada</text><text x=\"394.0\" y=\"197\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">de tokens candidatos</text><text x=\"394.0\" y=\"212\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">(Top-K: K más prob.)</text><rect x=\"476\" y=\"128\" width=\"126\" height=\"88\" rx=\"10\" fill=\"rgba(234,67,53,0.14)\" stroke=\"#ea4335\" stroke-width=\"1.6\"/><text x=\"539.0\" y=\"149\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ea4335\">Seguridad</text><text x=\"539.0\" y=\"167\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Safety settings:</text><text x=\"539.0\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Filtra contenido</text><text x=\"539.0\" y=\"197\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">dañino o impropio</text><text x=\"539.0\" y=\"212\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">en la salida</text></svg>",
+      "keyPoints": [
+        "Fundamentación (Grounding) vs. RAG: Grounding es el objetivo de conectar la salida a fuentes verificables; RAG (Generación mejorada por recuperación) es el método de 3+1 etapas: 1) Recuperar documentos desde almacenes de datos, 2) Aumentar la instrucción con ese contexto, 3) Generar la respuesta y 4) Iterar si hace falta.",
+        "3 tipos de datos de fundamentación en la Sección 3.3: Datos empresariales de origen (first-party data: políticas, catálogos y bases internas), Datos de terceros (third-party data: proveedores/licencias externas) y Datos mundiales (world data: información pública en la web).",
+        "Las 3 ofertas oficiales de fundamentación en Google Cloud: a) RAG prediseñada con Agent Search (llave en mano), b) APIs de RAG (arquitectura flexible a medida) y c) Fundamentación en la Búsqueda de Google (datos web actualizados).",
+        "Recuento de tokens y Longitud del resultado: 1 token equivale a ~4 caracteres (100 tokens ≈ 60-80 palabras); la longitud del resultado fija el límite máximo de tokens generados.",
+        "Temperatura: controla el grado de aleatoriedad o 'creatividad' al elegir la siguiente palabra (baja para datos exactos, Q&A y SQL; alta para lluvia de ideas y redacción creativa).",
+        "Top-P (muestreo de núcleo) y Top-K: Top-P restringe la selección a los tokens más probables cuya probabilidad acumulada alcance el umbral P; junto con Temperatura controla diversidad vs. precisión.",
+        "Parámetros de configuración de seguridad (Safety settings): filtros ajustables para bloquear contenido dañino, discurso de odio o respuestas inapropiadas en la salida."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Concepto / Parámetro",
+          "Qué controla exactamente",
+          "Configuración recomendada"
+        ],
+        "rows": [
+          [
+            "Datos origen vs. terceros vs. mundiales",
+            "Fuente con la que anclas al LLM",
+            "Internos (políticas) vs. proveedor vs. web pública"
+          ],
+          [
+            "Temperatura",
+            "Aleatoriedad / creatividad de palabras",
+            "Baja (0–0.2) en soporte/SQL; alta en brainstorming"
+          ],
+          [
+            "Top-P (muestreo de núcleo)",
+            "Masa de probabilidad acumulada de tokens",
+            "Ajustar junto a temperatura para acotar diversidad"
+          ],
+          [
+            "Configuración de seguridad",
+            "Umbrales de filtrado de contenido nocivo",
+            "Activar estricta en apps públicas y atención al cliente"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Grounding / RAG",
+          "es": "Fundamentación / Generación mejorada por recuperación (RAG)"
+        },
+        {
+          "en": "First-party / Third-party / World data",
+          "es": "Datos empresariales de origen / Datos de terceros / Datos mundiales"
+        },
+        {
+          "en": "Top-P (nucleus sampling)",
+          "es": "Top-P (muestreo de núcleo)"
+        },
+        {
+          "en": "Safety settings / Token count",
+          "es": "Parámetros de configuración de seguridad / Recuento de tokens"
+        }
+      ],
+      "realCases": [
+        "Chatbot de empresa de software que desconoce funciones lanzadas la semana pasada: se resuelve con RAG sobre la documentación oficial más reciente, sin costo ni demora de reentrenamiento.",
+        "Asistente legal de políticas internas: usa Temperatura baja (~0.1), Fundamentación con datos empresariales de origen en Agent Search y citas verificables."
+      ],
+      "examTraps": [
+        "TRAMPA OFICIAL (Sample Q10 y Q12): Cuando piden actualizar conocimiento sin reentrenar o responder políticas internas oficiales, elige RAG / Fundamentación, nunca reentrenamiento ni subida de temperatura.",
+        "Subir la temperatura esperando mayor exactitud factual: subir la temperatura aumenta la creatividad y el riesgo de alucinaciones; para exactitud debes BAJAR la temperatura."
+      ]
+    },
+    {
+      "id": "4.1",
+      "sectionId": "S4",
+      "weightLabel": "Sección 4 (~15%)",
+      "title": "Estrategias Comerciales, Integración Organizacional, Costos y ROI",
+      "pretestQuestionId": "C6",
+      "feynmanSummary": "Adoptar IA generativa con éxito exige empezar por el problema de negocio y no por la moda tecnológica. La estrategia ganadora combina dirección ejecutiva (Top-Down) con ideas reales de los equipos diarios (Bottom-Up), priorizando casos de alto impacto y bajo riesgo y midiendo resultados desde el primer día.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Estrategia organizacional y medición de impacto\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">Implementación Estratégica, Matriz Creativa y Medición de Impacto</text><rect x=\"18\" y=\"34\" width=\"184\" height=\"96\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Top-Down + Bottom-Up</text><text x=\"110.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Directivos (Top-Down):</text><text x=\"110.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Visión, ética y presupuesto</text><text x=\"110.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Equipos (Bottom-Up):</text><text x=\"110.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Casos reales de impacto</text><rect x=\"218\" y=\"34\" width=\"184\" height=\"96\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Factores Clave</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Escala • Personalización</text><text x=\"310.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Privacidad • Latencia</text><text x=\"310.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Conectividad • Interacción</text><text x=\"310.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Personas • Costo • Tiempo</text><rect x=\"418\" y=\"34\" width=\"184\" height=\"96\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"510.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Matriz Creativa &amp; Costos</text><text x=\"510.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Priorizar: Factibilidad x Impacto</text><text x=\"510.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Costo principal al construir:</text><text x=\"510.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Entrenamiento del modelo</text><text x=\"510.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Precios: Uso, susc., lic., gratis</text><rect x=\"18\" y=\"144\" width=\"348\" height=\"74\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"192.0\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">6 Pasos para Integrar Gen AI</text><text x=\"192.0\" y=\"183\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1. Visión clara (Champion)  2. Casos alto impacto/bajo riesgo</text><text x=\"192.0\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">3. Invertir en capacidades/datos  4. Gestionar el cambio</text><text x=\"192.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">5. Medir valor   6. Liderar con IA responsable</text><rect x=\"378\" y=\"144\" width=\"224\" height=\"74\" rx=\"10\" fill=\"rgba(20,184,166,0.14)\" stroke=\"#0d9488\" stroke-width=\"1.6\"/><text x=\"490.0\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">3 Pasos Medición de Impacto</text><text x=\"490.0\" y=\"183\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1. Definir métricas clave (KPIs)</text><text x=\"490.0\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">2. Recolectar y analizar datos</text><text x=\"490.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">3. Iterar y mejorar continuo</text></svg>",
+      "keyPoints": [
+        "Factores clave al iniciar un proyecto: requisitos comerciales y restricciones técnicas (escala de usuarios, personalización, interacción, privacidad de datos, latencia, conectividad) y recursos (personas con experiencia IA, presupuesto y tiempo).",
+        "Estrategia Top-Down + Bottom-Up: la alta dirección (Top-Down) define la visión, gobernanza ética y asignación de recursos; los mandos medios y colaboradores individuales (Bottom-Up) aportan retroalimentación práctica desde los flujos diarios para hallar los mejores casos de uso.",
+        "Las 6 dimensiones estratégicas y Matriz Creativa: Enfoque estratégico (empezar en área de bajo riesgo y alto impacto), Exploración (hackathons), IA responsable, Recursos (estrategia de datos y talento), Impacto y Mejora continua. La Matriz Creativa prioriza ideas por Factibilidad x Impacto.",
+        "Los 6 pasos oficiales para integrar Gen AI en la organización: 1) Establecer visión clara (con un sponsor/champion), 2) Priorizar casos de uso, 3) Invertir en capacidades y datos, 4) Gestionar el cambio cultural, 5) Medir el valor generado y 6) Impulsar la IA responsable.",
+        "Los 3 pasos para medir el impacto de las iniciativas: 1) Definir métricas clave alineadas al negocio (KPIs), 2) Recolectar y analizar datos de desempeño, y 3) Iterar y mejorar continuamente.",
+        "Costos y modelos de precios: el costo principal al construir soluciones personalizadas es el entrenamiento del modelo (además de endpoints y predicciones; ventanas de contexto más amplias y modelos más grandes cuestan más). Modelos de precio: basado en uso, suscripción, licencias y niveles gratuitos; métricas: tokens, caracteres, solicitudes y tiempo de cómputo."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Dimensión estratégica",
+          "Qué significa en la práctica",
+          "Error a evitar"
+        ],
+        "rows": [
+          [
+            "Top-Down + Bottom-Up",
+            "Visión ejecutiva unida a casos prácticos del día a día",
+            "Imponer proyectos sin escuchar a usuarios operativos"
+          ],
+          [
+            "Matriz Creativa",
+            "Calificar casos de uso por Factibilidad x Impacto",
+            "Empezar por un caso de altísimo riesgo y bajo retorno"
+          ],
+          [
+            "Medición de impacto",
+            "Definir KPIs -> Recolectar datos -> Iterar y mejorar",
+            "Desplegar IA sin métricas de negocio ni ROI"
+          ],
+          [
+            "Costo de construcción",
+            "Entrenamiento de modelo = principal generador de costo",
+            "Usar el modelo más gigante cuando Flash basta"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Top-down & Bottom-up approach",
+          "es": "Enfoque descendente y ascendente (Top-Down + Bottom-Up)"
+        },
+        {
+          "en": "Key performance indicators (KPIs)",
+          "es": "Indicadores clave de rendimiento"
+        },
+        {
+          "en": "Model training cost",
+          "es": "Costo de entrenamiento del modelo"
+        },
+        {
+          "en": "Feasibility vs. Impact",
+          "es": "Factibilidad frente a Impacto"
+        }
+      ],
+      "realCases": [
+        "Cymbal Taxes: definió métricas claras (NPS, volumen de llamadas y correos) al desplegar CX Agent Studio, logrando +15 NPS, -20% llamadas y -30% correos.",
+        "Organización que adopta IA con hackathons internos (exploración Bottom-Up) guiados por un champion ejecutivo y criterios de factibilidad/impacto."
+      ],
+      "examTraps": [
+        "Invertir la prioridad: nunca se empieza por 'elegir la tecnología más nueva' ni 'ser AI-first por obligación'; se parte del objetivo comercial y el valor medible.",
+        "Creer que los mandos medios no importan en la adopción: el examen evalúa explícitamente por qué son vitales para descubrir oportunidades prácticas y retroalimentación."
+      ]
+    },
+    {
+      "id": "4.2",
+      "sectionId": "S4",
+      "weightLabel": "Sección 4 (~15%)",
+      "title": "IA Segura: Seguridad en el Ciclo de Vida, SAIF, IAM y SCC",
+      "pretestQuestionId": "C29",
+      "feynmanSummary": "Mientras la IA responsable evita errores éticos y sesgos, la IA segura protege a tus sistemas de IA contra atacantes maliciosos que buscan robar datos o manipular el modelo. Para lograrlo, Google creó el marco SAIF y lo respalda con infraestructura segura por diseño, controles IAM y monitoreo en Security Command Center.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IA Segura y Marco SAIF en Google Cloud\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">IA Segura (Secure AI): SAIF, Ciclo de Vida y Herramientas GCP</text><rect x=\"18\" y=\"34\" width=\"188\" height=\"96\" rx=\"10\" fill=\"rgba(234,67,53,0.14)\" stroke=\"#ea4335\" stroke-width=\"1.6\"/><text x=\"112.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ea4335\">Amenazas a Sistemas IA</text><text x=\"112.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Inyección de instrucciones</text><text x=\"112.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Envenenamiento de datos</text><text x=\"112.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Robo o extracción de modelo</text><text x=\"112.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Exposición de datos</text><text x=\"112.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Integridad del modelo</text><rect x=\"220\" y=\"34\" width=\"192\" height=\"96\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"316.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">SAIF (6 Elementos)</text><text x=\"316.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Secure AI Framework de Google</text><text x=\"316.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Estándar transversal al ciclo AA</text><text x=\"316.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Apoyado en inteligencia de</text><text x=\"316.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">amenazas: GTIG y Mandiant</text><text x=\"316.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Seguridad por diseño en nube</text><rect x=\"426\" y=\"34\" width=\"176\" height=\"96\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"514.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Controles en Google Cloud</text><text x=\"514.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• IAM (5 funciones acceso)</text><text x=\"514.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Security Command Center</text><text x=\"514.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">  (visibilidad de postura)</text><text x=\"514.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• Supervisión de cargas</text><text x=\"514.0\" y=\"133\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">• VPC-SC y cifrado CMEK</text><rect x=\"18\" y=\"144\" width=\"584\" height=\"72\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Regla de Oro en Fase de Entrenamiento</text><text x=\"310.0\" y=\"183\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Proteger los datos de entrenamiento y los parámetros del modelo contra acceso no autorizado</text><text x=\"310.0\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">y anonimizar/seudonimizar datos personales en preparación (SAIF ≠ IA Responsable: SAIF = ataques maliciosos)</text></svg>",
+      "keyPoints": [
+        "Propósito de la IA segura (Secure AI): proteger los sistemas, datos y modelos de IA contra ataques maliciosos y uso inadecuado (daño intencional) a lo largo de todo el ciclo de vida del AA.",
+        "Amenazas específicas de IA: inyección de instrucciones (prompt injection), envenenamiento de datos de entrenamiento (data poisoning), robo o extracción de modelos (model theft), exposición de datos sensibles y compromiso de la integridad del modelo.",
+        "Aspecto crítico en la fase de entrenamiento: proteger los datos de entrenamiento y los parámetros del modelo contra acceso no autorizado, además de anonimizar datos sensibles durante la preparación.",
+        "Google Secure AI Framework (SAIF): marco conceptual de 6 elementos clave diseñado para ayudar a las organizaciones a gestionar riesgos y aplicar estándares consistentes de seguridad al construir y desplegar IA, apoyado en la inteligencia de amenazas de GTIG y Mandiant.",
+        "Infraestructura con diseño centrado en la seguridad + IAM: controles granulares mediante Identity and Access Management (IAM) con 5 funciones centrales (asignar roles, otorgar/revocar permisos, administrar cuentas, auditar actividad y monitorear postura de acceso).",
+        "Security Command Center (SCC) y supervisión de cargas de trabajo: brinda visibilidad centralizada de vulnerabilidades, configuraciones erróneas y postura de seguridad en entornos de IA y nube."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Herramienta / Marco",
+          "Propósito exacto",
+          "Cuándo seleccionarlo"
+        ],
+        "rows": [
+          [
+            "Secure AI Framework (SAIF)",
+            "Marco de 6 pasos para asegurar sistemas IA end-to-end",
+            "Cuando preguntan cómo gestionar riesgos de seguridad en IA"
+          ],
+          [
+            "Identity and Access Management (IAM)",
+            "Controlar quién accede a qué recursos y auditar permisos",
+            "Restringir acceso a datasets, modelos o Agent Studio"
+          ],
+          [
+            "Security Command Center (SCC)",
+            "Visibilidad centralizada de postura y vulnerabilidades",
+            "Detectar riesgos, amenazas y malas configuraciones cloud"
+          ],
+          [
+            "Seguridad en entrenamiento",
+            "Proteger dataset de entrenamiento y pesos del modelo",
+            "Prevenir envenenamiento de datos y robo de parámetros"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Secure AI Framework (SAIF)",
+          "es": "Marco de IA Segura de Google (SAIF)"
+        },
+        {
+          "en": "Secure-by-design infrastructure",
+          "es": "Infraestructura con diseño centrado en la seguridad"
+        },
+        {
+          "en": "Security Command Center",
+          "es": "Centro de comandos de seguridad (SCC)"
+        },
+        {
+          "en": "Workload monitoring tools",
+          "es": "Herramientas de supervisión de cargas de trabajo"
+        }
+      ],
+      "realCases": [
+        "Organización que despliega un agente interno conectado a BigQuery y Cloud Storage: aplica IAM de mínimo privilegio para que el agente solo lea las tablas autorizadas y monitorea la postura en Security Command Center.",
+        "Protección de pipeline de entrenamiento financiero: cifra y restringe el acceso al bucket de entrenamiento para evitar data poisoning."
+      ],
+      "examTraps": [
+        "Confundir SAIF (seguridad frente a ataques maliciosos, robo de modelos o inyección de prompts) con IA Responsable / Explainable AI (equidad, sesgo, privacidad y transparencia ética).",
+        "Elegir 'evaluaciones de equidad' cuando el escenario describe un ataque de acceso no autorizado a los pesos o datos de entrenamiento."
+      ]
+    },
+    {
+      "id": "4.3",
+      "sectionId": "S4",
+      "weightLabel": "Sección 4 (~15%)",
+      "title": "IA Responsable: Privacidad, Sesgo, Equidad y Explicabilidad",
+      "pretestQuestionId": "S1",
+      "feynmanSummary": "La IA responsable garantiza que la tecnología beneficie a las personas sin causar daños intencionales ni accidentales. Esto significa proteger la privacidad anonimizando datos personales, auditar los datos para eliminar sesgos injustos, poder explicar por qué la IA tomó una decisión y mantener siempre la rendición de cuentas humana.",
+      "visualDiagramSvg": "<svg viewBox=\"0 0 620 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pilares de la IA Responsable en Google Cloud\" style=\"width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\" opacity=\"0.75\"/></marker></defs><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\" opacity=\"0.95\">IA Responsable: Privacidad, Equidad, Explicabilidad y Cumplimiento</text><rect x=\"18\" y=\"34\" width=\"184\" height=\"96\" rx=\"10\" fill=\"rgba(66,133,244,0.14)\" stroke=\"#4285f4\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#4285f4\">Privacidad de Datos</text><text x=\"110.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Anonimización: Irreversible</text><text x=\"110.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">(elimina vínculo PII)</text><text x=\"110.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Seudonimización: Reversible</text><text x=\"110.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">(sustituye por seudónimo)</text><rect x=\"218\" y=\"34\" width=\"184\" height=\"96\" rx=\"10\" fill=\"rgba(52,168,83,0.14)\" stroke=\"#34a853\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#34a853\">Sesgo y Equidad</text><text x=\"310.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Mitigar sesgo histórico:</text><text x=\"310.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">1) Entrenar con datos diversos</text><text x=\"310.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">2) Auditar modelo con frecuencia</text><text x=\"310.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">3) Evaluaciones de equidad</text><rect x=\"418\" y=\"34\" width=\"184\" height=\"96\" rx=\"10\" fill=\"rgba(168,85,247,0.14)\" stroke=\"#9333ea\" stroke-width=\"1.6\"/><text x=\"510.0\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#9333ea\">Explicabilidad y HITL</text><text x=\"510.0\" y=\"73\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Explainable AI: Explica cada</text><text x=\"510.0\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">decisión (RR.HH. / préstamos)</text><text x=\"510.0\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Rendición de cuentas (humano)</text><text x=\"510.0\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Transparencia al usuario</text><rect x=\"18\" y=\"144\" width=\"584\" height=\"72\" rx=\"10\" fill=\"rgba(251,188,4,0.16)\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Objetivo Central y 4 Áreas Legales Clave</text><text x=\"310.0\" y=\"183\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">Meta de IA Responsable: Evitar daño intencional y no intencional y garantizar uso ético en todo el ciclo</text><text x=\"310.0\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.9\">4 Áreas Legales: 1. Privacidad  •  2. No discriminación  •  3. Propiedad intelectual/licencias  •  4. Responsabilidad producto</text></svg>",
+      "keyPoints": [
+        "Objetivo principal de la IA responsable: asegurar que las aplicaciones de IA se diseñen y utilicen de forma ética, transparente y sin causar daño (ni intencional ni accidental) en todas las etapas del ciclo de vida.",
+        "Privacidad de datos — Anonimización vs. Seudonimización: en encuestas o datasets con información de identificación personal (PII), la anonimización elimina irreversiblemente el vínculo con la persona, mientras la seudonimización reemplaza identificadores por alias reversibles bajo clave segura.",
+        "Calidad, sesgo y equidad de los datos: los modelos pueden amplificar sesgos históricos (ej. rechazo injusto en préstamos o contratación). Mitigación clave de examen: entrenar con conjuntos de datos diversos/representativos y auditar el modelo regularmente.",
+        "Explicabilidad y transparencia (Explainable AI): permite comprender qué factores llevaron a una predicción o clasificación individual (crítico cuando un sistema descarta candidatos o créditos sin dar razones).",
+        "Rendición de cuentas (Accountability) e Interacción humana (HITL): las organizaciones y personas siguen siendo responsables finales por las decisiones de la IA, integrando supervisión humana en casos sensibles.",
+        "Las 4 áreas legales clave en desarrollo y despliegue de IA: 1) Privacidad de datos, 2) No discriminación, 3) Propiedad intelectual y licencias de modelos/datos, y 4) Responsabilidad por el producto."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Problema ético / legal",
+          "Solución oficial de examen",
+          "Por qué las otras fallan"
+        ],
+        "rows": [
+          [
+            "Modelo rechaza candidatos sin explicar por qué",
+            "Políticas de IA explicable (Explainable AI)",
+            "Más datos o equidad no explican cada decisión puntual"
+          ],
+          [
+            "Sesgo en aprobación de préstamos",
+            "Datos diversos + auditorías regulares del modelo",
+            "Ignorar el sesgo perpetúa discriminación histórica"
+          ],
+          [
+            "Encuestas con datos personales (PII)",
+            "Anonimización o seudonimización de datos",
+            "Guardar PII en claro viola privacidad y regulación"
+          ],
+          [
+            "Decisión médica o financiera crítica",
+            "Rendición de cuentas + HITL",
+            "La IA nunca asume responsabilidad legal por sí sola"
+          ]
+        ]
+      },
+      "spanishModernTerms": [
+        {
+          "en": "Anonymization & Pseudonymization",
+          "es": "Anonimización y seudonimización de datos"
+        },
+        {
+          "en": "Bias & Fairness",
+          "es": "Sesgo y equidad"
+        },
+        {
+          "en": "Accountability & Explainability",
+          "es": "Rendición de cuentas y explicabilidad"
+        },
+        {
+          "en": "Explainable Gen AI policies",
+          "es": "Políticas de IA generativa explicable"
+        }
+      ],
+      "realCases": [
+        "Departamento de RR. HH. (Sample Q1): el modelo filtra hojas de vida y descarta postulantes calificados sin dar explicaciones -> la solución exacta es implementar políticas de IA explicable.",
+        "Financiera automatizando revisión de préstamos (Mentoría 3): recibe quejas de discriminación -> debe entrenar con datos más diversos y realizar auditorías periódicas de equidad."
+      ],
+      "examTraps": [
+        "TRAMPA OFICIAL (Sample Q1): Ante falta de transparencia ('no da ninguna explicación de sus clasificaciones'), NO elijas 'más datos diversos' ni 'fine-tuning' ni 'evaluaciones de equidad'; elige políticas de IA explicable (Explainable AI).",
+        "Confundir anonimización (eliminación irreversible de identidad) con seudonimización (sustitución reversible mediante seudónimo/token)."
+      ]
+    }
+  ]
+}

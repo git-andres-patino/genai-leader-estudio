@@ -11,10 +11,10 @@ actualizado: 2026-12-08
 | Tarea | Módulo / Entregable | Estado | Último Detalle / Qué Falta |
 |---|---|---|---|
 | **Tarea 0** | Brain (`docs/brain/` + `AGENTS.md`), respaldo `data-sources/`, Spec, Plan Maestro y repo remoto en `git-andres-patino` | `[x] COMPLETADA` | Estructura base versionada en cuenta personal `git-andres-patino/genai-leader-estudio`. |
-| **Tarea 1** | `pwa-estudio/data/questions.json` + test de cobertura de las 172 preguntas en español (`sectionId` `S1`–`S4`, `subtopicId` `1.1`–`4.3`, `confusionPairId`, `triggerClue`, `mentalRule`) | `[ ] PENDIENTE` | **SIGUIENTE PASO INMEDIATO:** Ejecutar Tarea 1 del plan. |
-| **Tarea 2** | `pwa-estudio/data/library.json` (16 Fichas Profundas `0.0` y `1.1`–`4.3` con diagramas SVG de Codificación Dual, tablas comparativas, términos `Spanish-Modern` y Pre-Test IDs) | `[ ] PENDIENTE` | Depende solo del contrato JSON del Spec (puede correr independiente de Tarea 3). |
+| **Tarea 1** | `pwa-estudio/data/questions.json` + test de cobertura de las 172 preguntas en español (`sectionId` `S1`–`S4`, `subtopicId` `1.1`–`4.3`, `confusionPairId`, `triggerClue`, `mentalRule`) | `[x] COMPLETADA` | `172/172` preguntas validadas en los 15 subtemas oficiales (`108` en pares confusos). |
+| **Tarea 2** | `pwa-estudio/data/library.json` (16 Fichas Profundas `0.0` y `1.1`–`4.3` con diagramas SVG de Codificación Dual, tablas comparativas, términos `Spanish-Modern` y Pre-Test IDs) | `[x] COMPLETADA` | `16/16` fichas profundas + diagramas SVG XML válidos + 29 reglas X→Y. |
 | **Tarea 3** | `pwa-estudio/js/neuro-engine.js` y `pwa-estudio/js/sync-engine.js` (Hipercorrección 4 cuadrantes, curva espaciada 1/3/7/14d, Radar Google, Shuffling seguro y Sync iPhone ↔ Mac vía Gist) | `[x] COMPLETADA` | Verificado con `node pwa-estudio/tests/test_engines.mjs` (`PASS`). |
-| **Tarea 4** | `pwa-estudio/index.html`, `css/app.css`, `js/ui-app.js`, `manifest.webmanifest`, `sw.js`, íconos Apple Touch y suite `tests/verify_all.py` | `[ ] PENDIENTE` | Conecta `questions.json` + `library.json` + motores en UI nativa iPhone/Mac. |
+| **Tarea 4** | `pwa-estudio/index.html`, `css/app.css`, `js/ui-app.js`, `manifest.webmanifest`, `sw.js`, íconos Apple Touch y suite `tests/verify_all.py` | `[~] EN CURSO` | **SIGUIENTE PASO INMEDIATO:** Construir UI iOS PWA conectada a `questions.json`, `library.json`, `NeuroEngine` y `SyncEngine`. |
 | **Tarea 5** | Publicación HTTPS en GitHub Pages (`git-andres-patino/genai-leader-estudio`), generación local de QR de Sync iPhone (`sync-qr-local.html` en `.gitignore`) y cierre de verificación | `[ ] PENDIENTE` | Verificar `200 OK` en la URL pública y entregar instrucciones de 1 toque para iPhone. |
 
 ## Decisiones sin cerrar
