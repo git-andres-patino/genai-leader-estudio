@@ -1,0 +1,29 @@
+---
+tipo: abierto
+actualizado: 2026-12-08
+---
+# Abierto — Checkpoint en Vivo ("Dónde Quedamos") y Pendientes
+
+> Foto actualizada en vivo al `2026-12-08`. **Instrucción para cualquier IA que retome el proyecto:** revisa la tabla **Checkpoint de Ejecución del Plan** abajo, verifica `git log -n 5` y continúa exactamente en la primera tarea marcada como `[ ] PENDIENTE` o `[~] EN CURSO`. Al terminar cada tarea, haz commit en `git-andres-patino`, push y actualiza esta tabla.
+
+## 📍 Checkpoint de Ejecución del Plan (`docs/superpowers/plans/2026-12-08-neuro-pwa-genai-leader-plan.md`)
+
+| Tarea | Módulo / Entregable | Estado | Último Detalle / Qué Falta |
+|---|---|---|---|
+| **Tarea 0** | Brain (`docs/brain/` + `AGENTS.md`), respaldo `data-sources/`, Spec, Plan Maestro y repo remoto en `git-andres-patino` | `[x] COMPLETADA` | Estructura base versionada en cuenta personal `git-andres-patino/genai-leader-estudio`. |
+| **Tarea 1** | `pwa-estudio/data/questions.json` + test de cobertura de las 172 preguntas en español (`sectionId` `S1`–`S4`, `subtopicId` `1.1`–`4.3`, `confusionPairId`, `triggerClue`, `mentalRule`) | `[ ] PENDIENTE` | **SIGUIENTE PASO INMEDIATO:** Ejecutar Tarea 1 del plan. |
+| **Tarea 2** | `pwa-estudio/data/library.json` (16 Fichas Profundas `0.0` y `1.1`–`4.3` con diagramas SVG de Codificación Dual, tablas comparativas, términos `Spanish-Modern` y Pre-Test IDs) | `[ ] PENDIENTE` | Depende solo del contrato JSON del Spec (puede correr independiente de Tarea 3). |
+| **Tarea 3** | `pwa-estudio/js/neuro-engine.js` y `pwa-estudio/js/sync-engine.js` (Hipercorrección 4 cuadrantes, curva espaciada 1/3/7/14d, Radar Google, Shuffling seguro y Sync iPhone ↔ Mac vía Gist) | `[ ] PENDIENTE` | Lógica pura con pruebas automatizadas Node/Python. |
+| **Tarea 4** | `pwa-estudio/index.html`, `css/app.css`, `js/ui-app.js`, `manifest.webmanifest`, `sw.js`, íconos Apple Touch y suite `tests/verify_all.py` | `[ ] PENDIENTE` | Conecta `questions.json` + `library.json` + motores en UI nativa iPhone/Mac. |
+| **Tarea 5** | Publicación HTTPS en GitHub Pages (`git-andres-patino/genai-leader-estudio`), generación local de QR de Sync iPhone (`sync-qr-local.html` en `.gitignore`) y cierre de verificación | `[ ] PENDIENTE` | Verificar `200 OK` en la URL pública y entregar instrucciones de 1 toque para iPhone. |
+
+## Decisiones sin cerrar
+- Ninguna decisión bloqueante abierta. Todas las decisiones de arquitectura, idioma `Spanish-Modern`, cuenta `git-andres-patino` y mecánicas de neurociencia fueron aprobadas por Andrés el `2026-12-08`.
+
+## Pendientes de trabajo
+- Completar **Tareas 1 a 5** del plan en `docs/superpowers/plans/2026-12-08-neuro-pwa-genai-leader-plan.md` usando subagentes pequeños y actualizando este archivo tras cada commit. Fuente: [[2026-12-08-arquitectura-neuro-pwa-iphone]], [[2026-12-08-seis-hacks-neurociencia-aprendizaje]].
+
+## Resuelto
+- `2026-12-08` Descargados PDFs oficiales de Google Cloud (`Guia_Oficial_Examen_GenAI_Leader_Espanol.pdf` y `Student Workbook`) e identificadas las traducciones exactas de `Spanish-Modern` y nuevos nombres de marca (`Agent Platform`, `Agent Studio`, `Agent Search`, `Gemini Enterprise`, `Gemini Notebook`, `Instrucciones basadas en funciones`).
+- `2026-12-08` Configurada identidad local de Git exclusivamente en `git-andres-patino` (`45313826+git-andres-patino@users.noreply.github.com`) para no mezclar jamás con `andres-innovbo`.
+- `2026-12-08` Creado Plano Maestro (`docs/superpowers/specs/2026-12-08-neuro-pwa-genai-leader-design.md`) con los 6 Brain Hacks de neurociencia aprobados por Andrés.
