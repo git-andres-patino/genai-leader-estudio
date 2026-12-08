@@ -1,0 +1,11 @@
+# Ignore heavy local reference binaries & personal exports
+official_materials/
+guias_oficiales_google/*.pdf
+*.pdf
+*.docx
+*.jpg
+*.jpeg
+.DS_Store
+# Never commit local sync credentials or QR payloads with tokens
+*.secret*
+sync-qr-local.html
