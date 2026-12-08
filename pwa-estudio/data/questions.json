@@ -233,7 +233,7 @@
       ],
       [
         "B",
-        "Gemini app",
+        "App de Gemini (Gemini app)",
         false
       ],
       [
@@ -243,7 +243,7 @@
       ],
       [
         "D",
-        "Google Workspace with Gemini",
+        "Gemini para Google Workspace (Google Workspace with Gemini)",
         false
       ]
     ],
@@ -264,7 +264,7 @@
     "options": [
       [
         "A",
-        "Google Workspace with Gemini",
+        "Gemini para Google Workspace (Google Workspace with Gemini)",
         false
       ],
       [
@@ -279,13 +279,13 @@
       ],
       [
         "D",
-        "Conversational Agents",
+        "Agentes conversacionales (Conversational Agents)",
         false
       ]
     ],
     "triggerClue": "«datos repartidos en ventas, inventario y marketing» + «empleados»",
     "mentalRule": "Para dar a empleados acceso centralizado a múltiples sistemas internos de la empresa, la oferta es Gemini Enterprise.",
-    "exp": "Gemini Enterprise permite a los empleados encontrar y usar información de múltiples sistemas internos mediante agentes conectados a las fuentes de la empresa. Workspace se limita a Gmail/Docs/Sheets (A); Agent Search es para construir buscadores (C); Conversational Agents es para chatbots de atención al cliente (D)."
+    "exp": "Gemini Enterprise permite a los empleados encontrar y usar información de múltiples sistemas internos mediante agentes conectados a las fuentes de la empresa. Gemini para Google Workspace se limita a Gmail/Docs/Sheets (A); Agent Search es para construir buscadores (C); Agentes conversacionales es para chatbots de atención al cliente externo (D)."
   },
   {
     "id": "S9",
@@ -336,22 +336,22 @@
     "options": [
       [
         "A",
-        "Fine-tuning (Ajuste fino)",
+        "Ajuste fino (Fine-tuning)",
         false
       ],
       [
         "B",
-        "Prompt engineering (Ingeniería de prompts)",
+        "Ingeniería de instrucciones (Prompt engineering)",
         false
       ],
       [
         "C",
-        "Retrieval-augmented generation (RAG)",
+        "Generación mejorada por recuperación (RAG)",
         true
       ],
       [
         "D",
-        "Human-in-the-loop (HITL)",
+        "Interacción humana (HITL, Human-in-the-loop)",
         false
       ]
     ],
@@ -418,7 +418,7 @@
       ],
       [
         "C",
-        "Implementar técnicas de anclaje (grounding).",
+        "Implementar técnicas de fundamentación o anclaje (grounding).",
         true
       ],
       [
@@ -429,7 +429,7 @@
     ],
     "triggerClue": "«respuestas confiables basadas en documentos oficiales recientes»",
     "mentalRule": "Anclar las salidas del modelo en fuentes verificables oficiales para evitar datos obsoletos se llama Fundamentación (Grounding).",
-    "exp": "El grounding conecta la salida del modelo con fuentes verificables y autorizadas (como los documentos oficiales de políticas internas). El conocimiento general no resuelve políticas internas (A); subir la temperatura aumenta la invención (B); reducir tokens solo corta la longitud de salida (D)."
+    "exp": "La fundamentación (grounding) conecta la salida del modelo con fuentes verificables y autorizadas (como los documentos oficiales de políticas internas). El conocimiento general no resuelve políticas internas (A); subir la temperatura aumenta la invención (B); reducir tokens solo corta la longitud de salida (D)."
   },
   {
     "id": "S13",
@@ -485,12 +485,12 @@
       ],
       [
         "B",
-        "Google Cloud Contact Center as a Service (CCaaS)",
+        "Centro de contacto como servicio de Google Cloud (Google Cloud Contact Center as a Service, CCaaS)",
         true
       ],
       [
         "C",
-        "Conversational AI",
+        "IA conversacional (Conversational AI)",
         false
       ],
       [
@@ -501,7 +501,7 @@
     ],
     "triggerClue": "«soporte fragmentado entre teléfono, correo y chat» + «nube»",
     "mentalRule": "Para unificar todos los canales de atención al cliente en la nube bajo una sola plataforma escalable, usa Google Cloud CCaaS.",
-    "exp": "Contact Center as a Service (CCaaS) es la solución completa de centro de contacto en la nube que unifica todos los canales (teléfono, chat, email), ofrece experiencia omnicanal, enruta llamadas y se integra con el CRM."
+    "exp": "El Centro de contacto como servicio de Google Cloud (CCaaS) es la solución completa en la nube que unifica todos los canales (teléfono, chat, correo), ofrece experiencia omnicanal, enruta llamadas y se integra con el CRM. Agent Platform es para construir y gestionar modelos de ML (A); la IA conversacional es la tecnología general de chatbots (C); Agent Search agrega búsqueda a aplicaciones (D)."
   },
   {
     "id": "S15",
@@ -861,7 +861,7 @@
     ],
     "triggerClue": "«carece de experiencia en ML» + «democratiza la IA»",
     "mentalRule": "Democratizar la IA significa bajar la barrera técnica con herramientas low-code/no-code, modelos preentrenados y APIs listas.",
-    "exp": "Google Cloud democratiza el acceso a la IA mediante herramientas sin código o de bajo código (como AutoML y Agent Builder), modelos preentrenados en Model Garden y APIs listas para usar."
+    "exp": "Google Cloud democratiza el acceso a la IA mediante herramientas sin código o de poco código (como Agent Platform AutoML y Agent Studio), modelos preentrenados en Model Garden y APIs listas para usar."
   },
   {
     "id": "S25",
@@ -881,12 +881,12 @@
       ],
       [
         "B",
-        "Usar Gemini for Google Workspace dentro de Google Slides para preparar una presentación con la estrategia.",
+        "Usar Gemini para Google Workspace dentro de Google Slides para preparar una presentación con la estrategia.",
         false
       ],
       [
         "C",
-        "Usar la aplicación Gemini (Gemini app) para crear eslóganes y borradores de publicaciones alineados con los objetivos de su campaña y audiencia.",
+        "Usar la app de Gemini (Gemini app) para crear eslóganes y borradores de publicaciones alineados con los objetivos de su campaña y audiencia.",
         true
       ],
       [
@@ -1873,7 +1873,7 @@
       ],
       [
         "C",
-        "Grounding (anclaje), ingeniería de prompts, fine-tuning y humanos en el ciclo (HITL).",
+        "Fundamentación (grounding), ingeniería de instrucciones (prompt engineering), ajuste fino (fine-tuning) e interacción humana (HITL).",
         true
       ],
       [
@@ -1884,7 +1884,7 @@
     ],
     "triggerClue": "«técnicas para superar limitaciones de rendimiento»",
     "mentalRule": "Las 4 palancas oficiales contra limitaciones de modelos base son: fundamentación, ingeniería de instrucciones, ajuste fino y HITL.",
-    "exp": "Las 4 técnicas centrales para superar alucinaciones, sesgos y fecha de corte son Grounding (incluyendo RAG), Prompt Engineering, Fine-tuning y HITL."
+    "exp": "Las 4 técnicas centrales recomendadas por Google Cloud para superar alucinaciones, sesgos y fecha límite de conocimiento son la fundamentación (grounding, incluyendo RAG), la ingeniería de instrucciones (prompt engineering), el ajuste fino (fine-tuning) y la interacción humana (HITL)."
   },
   {
     "id": "C28",
@@ -1997,7 +1997,7 @@
     ],
     "triggerClue": "«objetivo principal del desarrollo ético de la IA»",
     "mentalRule": "La IA ética busca ante todo garantizar un uso responsable que beneficie a las personas y evite daños o discriminación.",
-    "exp": "El propósito supremo del desarrollo ético de la IA es garantizar su uso responsable y evitar que cause daño a las personas o a la sociedad."
+    "exp": "Aunque el cumplimiento legal (A) y la transparencia y rendición de cuentas (C) son pilares importantes, el propósito supremo del desarrollo ético de la IA es garantizar su uso responsable y evitar que cause daño a las personas o a la sociedad (D)."
   },
   {
     "id": "C31",
@@ -2292,25 +2292,25 @@
     "num": 39,
     "source": "slides",
     "mod": "Módulo 3 (Slide 80)",
-    "sectionId": "S2",
-    "subtopicId": "2.4",
+    "sectionId": "S3",
+    "subtopicId": "3.1",
     "confusionPairId": null,
     "topic": "Herramientas MLOps: Model Registry",
     "q": "Necesitas rastrear experimentos, gestionar diferentes versiones de tu modelo y mantener un registro de los cambios. Elige la herramienta de Agent Platform que mejor se adapte a tus necesidades.",
     "options": [
       [
         "A",
-        "Model Monitoring",
+        "Monitoreo de modelos (Model Monitoring)",
         false
       ],
       [
         "B",
-        "Workflow orchestrations (Pipelines)",
+        "Orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines)",
         false
       ],
       [
         "C",
-        "Model Registry",
+        "Registro de modelos (Model Registry)",
         true
       ]
     ],
@@ -2331,17 +2331,17 @@
     "options": [
       [
         "A",
-        "Model Monitoring",
+        "Monitoreo de modelos (Model Monitoring)",
         true
       ],
       [
         "B",
-        "Workflow orchestrations (Pipelines)",
+        "Orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines)",
         false
       ],
       [
         "C",
-        "Agent Platform Feature Store",
+        "Almacén de atributos de Agent Platform (Agent Platform Feature Store)",
         false
       ]
     ],
@@ -2362,23 +2362,23 @@
     "options": [
       [
         "A",
-        "Model Evaluation",
+        "Evaluación de modelos (Model Evaluation)",
         false
       ],
       [
         "B",
-        "Workflow orchestrations (Agent Platform Pipelines)",
+        "Orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines)",
         true
       ],
       [
         "C",
-        "Model Registry",
+        "Registro de modelos (Model Registry)",
         false
       ]
     ],
     "triggerClue": "«automatizar todo tu pipeline de machine learning»",
-    "mentalRule": "Workflow orchestrations (Agent Platform Pipelines) automatiza de punta a punta desde el preprocesamiento hasta el despliegue.",
-    "exp": "Workflow orchestrations (Agent Platform Pipelines) automatiza y orquesta de extremo a extremo todas las etapas del flujo de trabajo de ML."
+    "mentalRule": "Las orquestaciones de flujos de trabajo (Agent Platform Pipelines) automatizan de punta a punta desde el preprocesamiento hasta el despliegue.",
+    "exp": "Las orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines) automatizan y orquestan de extremo a extremo todas las etapas del flujo de trabajo de ML."
   },
   {
     "id": "C42",
@@ -2789,13 +2789,13 @@
       ],
       [
         "D",
-        "Usar una aplicación impulsada por IA generativa ya construida, como Google Workspace with Gemini, para redactar las descripciones.",
+        "Usar una aplicación impulsada por IA generativa ya construida, como Gemini para Google Workspace, para redactar las descripciones.",
         true
       ]
     ],
     "triggerClue": "«generar rápidamente descripciones de productos» + «enfoque más eficiente»",
     "mentalRule": "Para tareas cotidianas de redacción empresarial rápida, la opción más eficiente es una app prediseñada como Gemini para Google Workspace.",
-    "exp": "Para necesidades inmediatas de productividad de un equipo de negocio, usar una aplicación lista como Google Workspace with Gemini es lo más rápido y eficiente."
+    "exp": "Para necesidades inmediatas de productividad de un equipo de negocio, usar una aplicación prediseñada como Gemini para Google Workspace es lo más rápido y eficiente."
   },
   {
     "id": "C54",
@@ -3104,32 +3104,32 @@
     "subtopicId": "3.2",
     "confusionPairId": null,
     "topic": "Técnicas de Prompting: Zero-Shot",
-    "q": "¿Qué técnica de prompting depende por completo del conocimiento preexistente del modelo fundacional, sin proporcionar ningún ejemplo?",
+    "q": "¿Qué técnica de ingeniería de instrucciones (prompting) depende por completo del conocimiento preexistente del modelo fundacional, sin proporcionar ningún ejemplo?",
     "options": [
       [
         "A",
-        "One-shot prompting",
+        "Instrucciones con un solo ejemplo (One-shot prompting)",
         false
       ],
       [
         "B",
-        "Zero-shot prompting",
+        "Instrucciones sin ejemplos (Zero-shot prompting)",
         true
       ],
       [
         "C",
-        "Few-shot prompting",
+        "Instrucciones con varios ejemplos (Few-shot prompting)",
         false
       ],
       [
         "D",
-        "Multi-shot prompting",
+        "Instrucciones con múltiples ejemplos (Multi-shot prompting)",
         false
       ]
     ],
     "triggerClue": "«sin proporcionar ningún ejemplo»",
-    "mentalRule": "Zero-shot prompting pide la tarea directamente sin ejemplos; One-shot da 1 ejemplo; Few-shot da varios.",
-    "exp": "Zero-shot prompting solicita la tarea directamente sin incluir ejemplos en el prompt."
+    "mentalRule": "Las instrucciones sin ejemplos (Zero-shot) piden la tarea directamente sin ejemplos; con un solo ejemplo (One-shot) dan 1; con varios ejemplos (Few-shot) dan varios.",
+    "exp": "Las instrucciones sin ejemplos (Zero-shot prompting) solicitan la tarea directamente confiando en el conocimiento preexistente del modelo sin incluir ejemplos previos."
   },
   {
     "id": "C63",
@@ -3140,7 +3140,7 @@
     "subtopicId": "3.2",
     "confusionPairId": null,
     "topic": "Diseño Efectivo de Role Prompting",
-    "q": "Estás diseñando una aplicación de aprendizaje de idiomas y quieres incorporar un tutor de IA que dé retroalimentación personalizada a los estudiantes que practican conversación. ¿Qué prompt de rol (role-prompt) sería el más efectivo para guiar las interacciones de la IA?",
+    "q": "Estás diseñando una aplicación de aprendizaje de idiomas y quieres incorporar un tutor de IA que dé retroalimentación personalizada a los estudiantes que practican conversación. ¿Qué instrucción basada en funciones (role prompt) sería la más efectiva para guiar las interacciones de la IA?",
     "options": [
       [
         "A",
@@ -3163,9 +3163,9 @@
         false
       ]
     ],
-    "triggerClue": "«prompt de rol (role-prompt) más efectivo para un tutor»",
-    "mentalRule": "Un buen role prompt asigna identidad humana clara, tono deseado y objetivo específico de la interacción.",
-    "exp": "Un buen Role Prompt asigna una persona clara ('tutor') junto con el tono y actitud deseados ('amable, motivador, retroalimentación constructiva')."
+    "triggerClue": "«instrucción basada en funciones (role prompt) más efectiva para un tutor»",
+    "mentalRule": "Una buena instrucción basada en funciones (role prompt) asigna identidad experta clara, tono deseado y objetivo específico de la interacción.",
+    "exp": "Una buena instrucción basada en funciones (Role Prompt) asigna una identidad clara ('tutor') junto con el tono y la actitud deseados ('amable, motivador, retroalimentación constructiva')."
   },
   {
     "id": "C64",
@@ -3397,7 +3397,7 @@
     "subtopicId": "3.2",
     "confusionPairId": null,
     "topic": "Ventaja Principal del Role Prompting",
-    "q": "¿Cuál es la ventaja principal de utilizar el prompting por rol (role prompting)?",
+    "q": "¿Cuál es la ventaja principal de utilizar las instrucciones basadas en funciones (role prompting)?",
     "options": [
       [
         "A",
@@ -3420,9 +3420,9 @@
         false
       ]
     ],
-    "triggerClue": "«ventaja principal de utilizar el prompting por rol»",
-    "mentalRule": "Asignar un rol específico moldea el estilo, vocabulario, tono y perspectiva profesional de la respuesta.",
-    "exp": "El Role Prompting moldea el estilo, tono y enfoque de la respuesta asignando una identidad o rol experto al modelo."
+    "triggerClue": "«ventaja principal de las instrucciones basadas en funciones (role prompting)»",
+    "mentalRule": "Las instrucciones basadas en funciones asignan un rol o identidad específica para moldear el estilo, vocabulario, tono y enfoque de la respuesta.",
+    "exp": "Las instrucciones basadas en funciones (Role Prompting) moldean el estilo, el tono y el enfoque de la respuesta asignando una identidad o rol experto al modelo."
   },
   {
     "id": "C71",
@@ -3468,22 +3468,22 @@
     "options": [
       [
         "A",
-        "Plugins",
+        "Complementos (Plugins)",
         false
       ],
       [
         "B",
-        "Functions (Funciones)",
+        "Funciones (Functions)",
         false
       ],
       [
         "C",
-        "Data stores (Almacenes de datos)",
+        "Almacenes de datos (Data stores)",
         false
       ],
       [
         "D",
-        "Extensions (Extensiones)",
+        "Extensiones (Extensions)",
         true
       ]
     ],
@@ -3504,22 +3504,22 @@
     "options": [
       [
         "A",
-        "Plugins",
+        "Complementos (Plugins)",
         false
       ],
       [
         "B",
-        "Functions (Funciones)",
+        "Funciones (Functions)",
         true
       ],
       [
         "C",
-        "Data stores (Almacenes de datos)",
+        "Almacenes de datos (Data stores)",
         false
       ],
       [
         "D",
-        "Extensions (Extensiones)",
+        "Extensiones (Extensions)",
         false
       ]
     ],
@@ -3540,22 +3540,22 @@
     "options": [
       [
         "A",
-        "Plugins",
+        "Complementos (Plugins)",
         false
       ],
       [
         "B",
-        "Functions (Funciones)",
+        "Funciones (Functions)",
         false
       ],
       [
         "C",
-        "Data stores (Almacenes de datos)",
+        "Almacenes de datos (Data stores)",
         true
       ],
       [
         "D",
-        "Extensions (Extensiones)",
+        "Extensiones (Extensions)",
         false
       ]
     ],
@@ -3576,28 +3576,28 @@
     "options": [
       [
         "A",
-        "Plugins",
+        "Complementos (Plugins)",
         true
       ],
       [
         "B",
-        "Functions (Funciones)",
+        "Funciones (Functions)",
         false
       ],
       [
         "C",
-        "Data stores (Almacenes de datos)",
+        "Almacenes de datos (Data stores)",
         false
       ],
       [
         "D",
-        "Extensions (Extensiones)",
+        "Extensiones (Extensions)",
         false
       ]
     ],
     "triggerClue": "«agregar nuevas habilidades e integraciones al agente»",
-    "mentalRule": "Los Plugins empaquetan integraciones y capacidades adicionales listas para ampliar lo que el agente puede hacer.",
-    "exp": "Los Plugins agregan nuevas habilidades e integraciones empaquetadas (como calendario o pasarelas de pago) al agente."
+    "mentalRule": "Los complementos (Plugins) empaquetan integraciones y habilidades adicionales listas para ampliar lo que el agente puede hacer.",
+    "exp": "Los complementos (Plugins) agregan nuevas habilidades e integraciones empaquetadas (como calendario o pasarelas de pago) al agente."
   },
   {
     "id": "C76",
@@ -3720,7 +3720,7 @@
     "options": [
       [
         "A",
-        "Extensiones y plugins (Extensions and plugins)",
+        "Extensiones y complementos (Extensions and plugins)",
         true
       ],
       [
@@ -3730,7 +3730,7 @@
       ],
       [
         "C",
-        "Plugins y almacenes de datos (Plugins and data stores)",
+        "Complementos y almacenes de datos (Plugins and data stores)",
         false
       ],
       [
@@ -3740,8 +3740,8 @@
       ]
     ],
     "triggerClue": "«acceder a calendarios y enviar invitaciones»",
-    "mentalRule": "Conectar con servicios externos como calendarios y mensajería requiere Extensions (APIs) y Plugins (habilidades/integraciones).",
-    "exp": "Para conectarse a servicios externos en vivo (APIs de calendario y correo) e integrar habilidades de agendamiento, la combinación esencial es Extensiones y Plugins."
+    "mentalRule": "Conectar con servicios externos como calendarios y mensajería requiere extensiones (APIs) y complementos (Plugins de habilidades/integraciones).",
+    "exp": "Para conectarse a servicios externos en vivo (APIs de calendario y correo) e integrar habilidades de agendamiento, la combinación esencial es extensiones (Extensions) y complementos (Plugins)."
   },
   {
     "id": "C80",
@@ -3900,13 +3900,13 @@
       ],
       [
         "D",
-        "Anclaje (Grounding)",
+        "Fundamentación (Grounding)",
         true
       ]
     ],
     "triggerClue": "«capacidad central de Agent Search que mitiga alucinaciones»",
     "mentalRule": "Agent Search reduce alucinaciones mediante Fundamentación (Grounding) en documentos empresariales verificables.",
-    "exp": "Grounding (el anclaje en datos verificables de la empresa) es la capacidad de Agent Search que reduce las alucinaciones."
+    "exp": "La fundamentación (Grounding) en datos empresariales verificables es la capacidad central de Agent Search que reduce las alucinaciones."
   },
   {
     "id": "C85",
@@ -4061,7 +4061,7 @@
     "subtopicId": "2.3",
     "confusionPairId": "cx-suite",
     "topic": "Enfoque Híbrido (Determinista + Generativo) en Agentes CX",
-    "q": "¿Cuál es una ventaja clave de usar un enfoque híbrido (combinando IA determinista e IA generativa) al construir agentes de atención al cliente (CX) con Gemini Enterprise for Customer Experience?",
+    "q": "¿Cuál es una ventaja clave de usar un enfoque híbrido (combinando IA determinista e IA generativa) al construir agentes de atención al cliente (CX) con el Paquete de interacción con los clientes de Google (Gemini Enterprise for Customer Experience)?",
     "options": [
       [
         "A",
@@ -4086,7 +4086,7 @@
     ],
     "triggerClue": "«enfoque híbrido (determinista + generativa) en agentes CX»",
     "mentalRule": "Combinar reglas deterministas en pasos críticos (pagos, políticas) con IA generativa da control estricto sin perder naturalidad.",
-    "exp": "El enfoque híbrido combina el control estricto de los flujos deterministas (reglas y cumplimiento) con la fluidez y flexibilidad conversacional de la IA generativa."
+    "exp": "En el Paquete de interacción con los clientes de Google (Gemini Enterprise for Customer Experience), el enfoque híbrido combina el control estricto de los flujos deterministas (reglas y cumplimiento) con la fluidez y flexibilidad conversacional de la IA generativa."
   },
   {
     "id": "C90",

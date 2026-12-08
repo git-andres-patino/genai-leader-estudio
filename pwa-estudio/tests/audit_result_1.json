@@ -1,0 +1,292 @@
+{
+  "batch": 1,
+  "audited_count": 60,
+  "passed_clean_count": 51,
+  "verified_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35"
+  ],
+  "issues_found": [
+    {
+      "id": "S7",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las opciones B ('Gemini app') y D ('Google Workspace with Gemini') quedaron en inglés sin traducir al español moderno de la Guía Oficial (§2.2: 'App de Gemini' y 'Gemini para Google Workspace').",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Gemini Notebook (NotebookLM)",
+            true
+          ],
+          [
+            "B",
+            "App de Gemini (Gemini app)",
+            false
+          ],
+          [
+            "C",
+            "Agent Search en Gemini Enterprise Agent Platform",
+            false
+          ],
+          [
+            "D",
+            "Gemini para Google Workspace (Google Workspace with Gemini)",
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "S8",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las opciones A ('Google Workspace with Gemini') y D ('Conversational Agents') quedaron en inglés en lugar de los nombres oficiales en español de la Guía del Examen (§2.2 'Gemini para Google Workspace' y §2.3 'Agentes conversacionales').",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Gemini para Google Workspace (Google Workspace with Gemini)",
+            false
+          ],
+          [
+            "B",
+            "Gemini Enterprise",
+            true
+          ],
+          [
+            "C",
+            "Agent Search en Gemini Enterprise Agent Platform",
+            false
+          ],
+          [
+            "D",
+            "Agentes conversacionales (Conversational Agents)",
+            false
+          ]
+        ],
+        "exp": "Gemini Enterprise permite a los empleados encontrar y usar información de múltiples sistemas internos mediante agentes conectados a las fuentes de la empresa. Gemini para Google Workspace se limita a Gmail/Docs/Sheets (A); Agent Search es para construir buscadores (C); Agentes conversacionales es para chatbots de atención al cliente externo (D)."
+      }
+    },
+    {
+      "id": "S10",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las opciones C ('Retrieval-augmented generation (RAG)') y D ('Human-in-the-loop (HITL)') quedaron 100 % en inglés y A/B encabezadas en inglés, en vez de usar primero la terminología oficial en español de la Guía del Examen (§3.1–3.3).",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Ajuste fino (Fine-tuning)",
+            false
+          ],
+          [
+            "B",
+            "Ingeniería de instrucciones (Prompt engineering)",
+            false
+          ],
+          [
+            "C",
+            "Generación mejorada por recuperación (RAG)",
+            true
+          ],
+          [
+            "D",
+            "Interacción humana (HITL, Human-in-the-loop)",
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "S12",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción C ('Implementar técnicas de anclaje (grounding).') y la explicación omiten el término oficial del examen en Spanish-Modern: 'fundamentación' (Guía Oficial §3.1 y §3.3).",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Hacer fine-tuning al modelo de lenguaje con un conjunto de datos más amplio de conocimiento general.",
+            false
+          ],
+          [
+            "B",
+            "Aumentar el parámetro de temperatura del modelo de lenguaje.",
+            false
+          ],
+          [
+            "C",
+            "Implementar técnicas de fundamentación o anclaje (grounding).",
+            true
+          ],
+          [
+            "D",
+            "Reducir el parámetro de conteo de tokens.",
+            false
+          ]
+        ],
+        "exp": "La fundamentación (grounding) conecta la salida del modelo con fuentes verificables y autorizadas (como los documentos oficiales de políticas internas). El conocimiento general no resuelve políticas internas (A); subir la temperatura aumenta la invención (B); reducir tokens solo corta la longitud de salida (D)."
+      }
+    },
+    {
+      "id": "S14",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las opciones B ('Google Cloud Contact Center as a Service (CCaaS)') y C ('Conversational AI') quedaron en inglés en lugar de la denominación oficial de la Guía del Examen en español (§2.3: 'Centro de contacto como servicio de Google Cloud').",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Gemini Enterprise Agent Platform",
+            false
+          ],
+          [
+            "B",
+            "Centro de contacto como servicio de Google Cloud (Google Cloud Contact Center as a Service, CCaaS)",
+            true
+          ],
+          [
+            "C",
+            "IA conversacional (Conversational AI)",
+            false
+          ],
+          [
+            "D",
+            "Agent Search en Gemini Enterprise Agent Platform",
+            false
+          ]
+        ],
+        "exp": "El Centro de contacto como servicio de Google Cloud (CCaaS) es la solución completa en la nube que unifica todos los canales (teléfono, chat, correo), ofrece experiencia omnicanal, enruta llamadas y se integra con el CRM. Agent Platform es para construir y gestionar modelos de ML (A); la IA conversacional es la tecnología general de chatbots (C); Agent Search agrega búsqueda a aplicaciones (D)."
+      }
+    },
+    {
+      "id": "S24",
+      "severity": "EXPLANATION_OR_RULE_FIX",
+      "reason": "La explicación menciona el nombre heredado 'Agent Builder' ('como AutoML y Agent Builder'), mientras que la Guía Oficial en español (§2.4/§2.5) utiliza la nomenclatura actualizada 'Agent Platform AutoML' y 'Agent Studio'.",
+      "proposed_fix": {
+        "exp": "Google Cloud democratiza el acceso a la IA mediante herramientas sin código o de poco código (como Agent Platform AutoML y Agent Studio), modelos preentrenados en Model Garden y APIs listas para usar."
+      }
+    },
+    {
+      "id": "S25",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción B dejó 'Gemini for Google Workspace' en inglés en lugar del nombre oficial en español 'Gemini para Google Workspace' (Guía Oficial §2.2).",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Usar Gemini Notebook para subir campañas exitosas pasadas y analizar sus elementos clave.",
+            false
+          ],
+          [
+            "B",
+            "Usar Gemini para Google Workspace dentro de Google Slides para preparar una presentación con la estrategia.",
+            false
+          ],
+          [
+            "C",
+            "Usar la app de Gemini (Gemini app) para crear eslóganes y borradores de publicaciones alineados con los objetivos de su campaña y audiencia.",
+            true
+          ],
+          [
+            "D",
+            "Crear un Gem personalizado en Gemini Advanced con guías de marca específicas y perfiles de audiencia.",
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C27",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción C omite los términos oficiales de la Guía del Examen en Spanish-Modern (§3.1: 'fundamentación', 'ingeniería de instrucciones', 'ajuste' e 'interacción humana [HITL]').",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Mayor potencia de procesamiento y hardware más rápido.",
+            false
+          ],
+          [
+            "B",
+            "Prevenir alucinaciones restringiendo el acceso del modelo de IA a fuentes de conocimiento externas.",
+            false
+          ],
+          [
+            "C",
+            "Fundamentación (grounding), ingeniería de instrucciones (prompt engineering), ajuste fino (fine-tuning) e interacción humana (HITL).",
+            true
+          ],
+          [
+            "D",
+            "Algoritmos avanzados y estructuras de datos.",
+            false
+          ]
+        ],
+        "exp": "Las 4 técnicas centrales recomendadas por Google Cloud para superar alucinaciones, sesgos y fecha límite de conocimiento son la fundamentación (grounding, incluyendo RAG), la ingeniería de instrucciones (prompt engineering), el ajuste fino (fine-tuning) y la interacción humana (HITL)."
+      }
+    },
+    {
+      "id": "C30",
+      "severity": "EXPLANATION_OR_RULE_FIX",
+      "reason": "La explicación actual omitió aclarar por qué los distractores A (cumplimiento legal) y C (transparencia y rendición de cuentas) son pilares secundarios frente al objetivo supremo D (uso responsable y no causar daño), matiz que sí estaba en el ground truth.",
+      "proposed_fix": {
+        "exp": "Aunque el cumplimiento legal (A) y la transparencia y rendición de cuentas (C) son pilares importantes, el propósito supremo del desarrollo ético de la IA es garantizar su uso responsable y evitar que cause daño a las personas o a la sociedad (D)."
+      }
+    }
+  ]
+}

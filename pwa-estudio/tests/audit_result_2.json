@@ -1,0 +1,363 @@
+{
+  "batch": 2,
+  "audited_count": 54,
+  "passed_clean_count": 40,
+  "verified_ids": [
+    "C36", "C37", "C38", "C39", "C40", "C41", "C42", "C43", "C44",
+    "C45", "C46", "C47", "C48", "C49", "C50", "C51", "C52", "C53",
+    "C54", "C55", "C56", "C57", "C58", "C59", "C60", "C61", "C62",
+    "C63", "C64", "C65", "C66", "C67", "C68", "C69", "C70", "C71",
+    "C72", "C73", "C74", "C75", "C76", "C77", "C78", "C79", "C80",
+    "C81", "C82", "C83", "C84", "C85", "C86", "C87", "C88", "C89"
+  ],
+  "issues_found": [
+    {
+      "id": "C39",
+      "severity": "TAXONOMY_FIX",
+      "reason": "La Guía Oficial en español (exam_guide_spanish.md 3.1) y el Student Workbook (Sección 3: Managing your model) ubican explícitamente el control de versiones (Model Registry) en el subtema 3.1 junto con el monitoreo de desviaciones (C40), no en 2.4. Además, las 3 opciones estaban 100 % en inglés sin traducción al español para Spanish-Modern.",
+      "proposed_fix": {
+        "sectionId": "S3",
+        "subtopicId": "3.1",
+        "options": [
+          [
+            "A",
+            "Monitoreo de modelos (Model Monitoring)",
+            false
+          ],
+          [
+            "B",
+            "Orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines)",
+            false
+          ],
+          [
+            "C",
+            "Registro de modelos (Model Registry)",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C40",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las tres opciones estaban 100 % en inglés (incluyendo el término genérico 'Workflow orchestrations'), incumpliendo la regla Spanish-Modern de incluir los términos en español junto con el nombre oficial de producto.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Monitoreo de modelos (Model Monitoring)",
+            true
+          ],
+          [
+            "B",
+            "Orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines)",
+            false
+          ],
+          [
+            "C",
+            "Almacén de atributos de Agent Platform (Agent Platform Feature Store)",
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C41",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las tres opciones estaban 100 % en inglés ('Model Evaluation', 'Workflow orchestrations', 'Model Registry') sin etiqueta en español para el examen Spanish-Modern.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Evaluación de modelos (Model Evaluation)",
+            false
+          ],
+          [
+            "B",
+            "Orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines)",
+            true
+          ],
+          [
+            "C",
+            "Registro de modelos (Model Registry)",
+            false
+          ]
+        ],
+        "mentalRule": "Las orquestaciones de flujos de trabajo (Agent Platform Pipelines) automatizan de punta a punta desde el preprocesamiento hasta el despliegue.",
+        "exp": "Las orquestaciones de flujos de trabajo (Workflow orchestrations / Agent Platform Pipelines) automatizan y orquestan de extremo a extremo todas las etapas del flujo de trabajo de ML."
+      }
+    },
+    {
+      "id": "C53",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción D (TRUE) y la explicación dejaron 'Google Workspace with Gemini' en inglés, mientras que exam_guide_spanish.md (2.2) denomina oficialmente la oferta en español 'Gemini para Google Workspace' (como ya lo hacía mentalRule).",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Construir un modelo personalizado desde cero para generar descripciones de productos.",
+            false
+          ],
+          [
+            "B",
+            "Hacer fine-tuning a un modelo de lenguaje preentrenado de Model Garden con datos de productos.",
+            false
+          ],
+          [
+            "C",
+            "Contratar a un equipo de redactores para escribir cada descripción manualmente.",
+            false
+          ],
+          [
+            "D",
+            "Usar una aplicación impulsada por IA generativa ya construida, como Gemini para Google Workspace, para redactar las descripciones.",
+            true
+          ]
+        ],
+        "exp": "Para necesidades inmediatas de productividad de un equipo de negocio, usar una aplicación prediseñada como Gemini para Google Workspace es lo más rápido y eficiente."
+      }
+    },
+    {
+      "id": "C62",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las 4 opciones estaban 100 % en inglés ('Zero-shot prompting', 'One-shot prompting', etc.), mientras que exam_guide_spanish.md (3.2) las traduce oficialmente en el examen Spanish-Modern como 'sin ejemplos', 'con un solo ejemplo' y 'con varios ejemplos'.",
+      "proposed_fix": {
+        "q": "¿Qué técnica de ingeniería de instrucciones (prompting) depende por completo del conocimiento preexistente del modelo fundacional, sin proporcionar ningún ejemplo?",
+        "options": [
+          [
+            "A",
+            "Instrucciones con un solo ejemplo (One-shot prompting)",
+            false
+          ],
+          [
+            "B",
+            "Instrucciones sin ejemplos (Zero-shot prompting)",
+            true
+          ],
+          [
+            "C",
+            "Instrucciones con varios ejemplos (Few-shot prompting)",
+            false
+          ],
+          [
+            "D",
+            "Instrucciones con múltiples ejemplos (Multi-shot prompting)",
+            false
+          ]
+        ],
+        "mentalRule": "Las instrucciones sin ejemplos (Zero-shot) piden la tarea directamente sin ejemplos; con un solo ejemplo (One-shot) dan 1; con varios ejemplos (Few-shot) dan varios.",
+        "exp": "Las instrucciones sin ejemplos (Zero-shot prompting) solicitan la tarea directamente confiando en el conocimiento preexistente del modelo sin incluir ejemplos previos."
+      }
+    },
+    {
+      "id": "C63",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Usa 'prompt de rol (role-prompt)' en lugar del término oficial del examen Spanish-Modern exigido en exam_guide_spanish.md (3.2) y el Glosario Crítico de 00-LEEME-IA.md: 'instrucciones basadas en funciones' (role prompting).",
+      "proposed_fix": {
+        "q": "Estás diseñando una aplicación de aprendizaje de idiomas y quieres incorporar un tutor de IA que dé retroalimentación personalizada a los estudiantes que practican conversación. ¿Qué instrucción basada en funciones (role prompt) sería la más efectiva para guiar las interacciones de la IA?",
+        "triggerClue": "«instrucción basada en funciones (role prompt) más efectiva para un tutor»",
+        "mentalRule": "Una buena instrucción basada en funciones (role prompt) asigna identidad experta clara, tono deseado y objetivo específico de la interacción.",
+        "exp": "Una buena instrucción basada en funciones (Role Prompt) asigna una identidad clara ('tutor') junto con el tono y la actitud deseados ('amable, motivador, retroalimentación constructiva')."
+      }
+    },
+    {
+      "id": "C70",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Usa 'prompting por rol (role prompting)' omitiendo la traducción oficial del examen Spanish-Modern ('instrucciones basadas en funciones') documentada en exam_guide_spanish.md (3.2) y 00-LEEME-IA.md.",
+      "proposed_fix": {
+        "q": "¿Cuál es la ventaja principal de utilizar las instrucciones basadas en funciones (role prompting)?",
+        "triggerClue": "«ventaja principal de las instrucciones basadas en funciones (role prompting)»",
+        "mentalRule": "Las instrucciones basadas en funciones asignan un rol o identidad específica para moldear el estilo, vocabulario, tono y enfoque de la respuesta.",
+        "exp": "Las instrucciones basadas en funciones (Role Prompting) moldean el estilo, el tono y el enfoque de la respuesta asignando una identidad o rol experto al modelo."
+      }
+    },
+    {
+      "id": "C72",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción A dejó 'Plugins' sin traducir (en exam_guide_spanish.md 2.5 se traduce oficialmente como 'complementos') y las opciones B-D pusieron el inglés antes que el español.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Complementos (Plugins)",
+            false
+          ],
+          [
+            "B",
+            "Funciones (Functions)",
+            false
+          ],
+          [
+            "C",
+            "Almacenes de datos (Data stores)",
+            false
+          ],
+          [
+            "D",
+            "Extensiones (Extensions)",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C73",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción A dejó 'Plugins' sin traducir al término oficial de exam_guide_spanish.md 2.5 ('Complementos') y las opciones B-D pusieron el inglés primero.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Complementos (Plugins)",
+            false
+          ],
+          [
+            "B",
+            "Funciones (Functions)",
+            true
+          ],
+          [
+            "C",
+            "Almacenes de datos (Data stores)",
+            false
+          ],
+          [
+            "D",
+            "Extensiones (Extensions)",
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C74",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción A dejó 'Plugins' sin traducir al término oficial de exam_guide_spanish.md 2.5 ('Complementos') y las opciones B-D pusieron el inglés primero.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Complementos (Plugins)",
+            false
+          ],
+          [
+            "B",
+            "Funciones (Functions)",
+            false
+          ],
+          [
+            "C",
+            "Almacenes de datos (Data stores)",
+            true
+          ],
+          [
+            "D",
+            "Extensiones (Extensions)",
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C75",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La respuesta correcta A estaba en inglés puro ('Plugins'), mientras que exam_guide_spanish.md (2.5) la denomina oficialmente 'complementos' ('las extensiones, las funciones, los almacenes de datos y los complementos').",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Complementos (Plugins)",
+            true
+          ],
+          [
+            "B",
+            "Funciones (Functions)",
+            false
+          ],
+          [
+            "C",
+            "Almacenes de datos (Data stores)",
+            false
+          ],
+          [
+            "D",
+            "Extensiones (Extensions)",
+            false
+          ]
+        ],
+        "mentalRule": "Los complementos (Plugins) empaquetan integraciones y habilidades adicionales listas para ampliar lo que el agente puede hacer.",
+        "exp": "Los complementos (Plugins) agregan nuevas habilidades e integraciones empaquetadas (como calendario o pasarelas de pago) al agente."
+      }
+    },
+    {
+      "id": "C79",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "Las opciones A (TRUE) y C usan 'plugins' en vez del término oficial de exam_guide_spanish.md (2.5) en español: 'complementos'.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Extensiones y complementos (Extensions and plugins)",
+            true
+          ],
+          [
+            "B",
+            "Almacenes de datos y funciones (Data stores and functions)",
+            false
+          ],
+          [
+            "C",
+            "Complementos y almacenes de datos (Plugins and data stores)",
+            false
+          ],
+          [
+            "D",
+            "Funciones y bases de datos (Functions and databases)",
+            false
+          ]
+        ],
+        "mentalRule": "Conectar con servicios externos como calendarios y mensajería requiere extensiones (APIs) y complementos (Plugins de habilidades/integraciones).",
+        "exp": "Para conectarse a servicios externos en vivo (APIs de calendario y correo) e integrar habilidades de agendamiento, la combinación esencial es extensiones (Extensions) y complementos (Plugins)."
+      }
+    },
+    {
+      "id": "C84",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "La opción correcta D usa 'Anclaje (Grounding)', mientras que exam_guide_spanish.md (3.1 y 3.3), el Glosario Crítico de 00-LEEME-IA.md y la propia mentalRule de la pregunta usan el término oficial del examen 'Fundamentación (Grounding)'.",
+      "proposed_fix": {
+        "options": [
+          [
+            "A",
+            "Búsqueda multimodal (Multimodal search)",
+            false
+          ],
+          [
+            "B",
+            "Controles de acceso granulares (Granular access controls)",
+            false
+          ],
+          [
+            "C",
+            "Analítica avanzada (Advanced analytics)",
+            false
+          ],
+          [
+            "D",
+            "Fundamentación (Grounding)",
+            true
+          ]
+        ],
+        "exp": "La fundamentación (Grounding) en datos empresariales verificables es la capacidad central de Agent Search que reduce las alucinaciones."
+      }
+    },
+    {
+      "id": "C89",
+      "severity": "TRANSLATION_NUANCE",
+      "reason": "El enunciado menciona únicamente 'Gemini Enterprise for Customer Experience' en inglés sin el nombre oficial en español de exam_guide_spanish.md (2.3) y 00-LEEME-IA.md: 'Paquete de interacción con los clientes de Google'.",
+      "proposed_fix": {
+        "q": "¿Cuál es una ventaja clave de usar un enfoque híbrido (combinando IA determinista e IA generativa) al construir agentes de atención al cliente (CX) con el Paquete de interacción con los clientes de Google (Gemini Enterprise for Customer Experience)?",
+        "exp": "En el Paquete de interacción con los clientes de Google (Gemini Enterprise for Customer Experience), el enfoque híbrido combina el control estricto de los flujos deterministas (reglas y cumplimiento) con la fluidez y flexibilidad conversacional de la IA generativa."
+      }
+    }
+  ]
+}
