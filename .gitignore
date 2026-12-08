@@ -9,3 +9,5 @@ guias_oficiales_google/*.pdf
 # Never commit local sync credentials or QR payloads with tokens
 *.secret*
 sync-qr-local.html
+pwa-estudio/tests/audit_packet_*.json
+

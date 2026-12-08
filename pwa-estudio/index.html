@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es-419">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GenAI Leader">
+  <meta name="theme-color" content="#1a73e8">
+  <meta name="description" content="Entrenador neurocognitivo oficial en Spanish-Modern para Google Cloud Generative AI Leader PR000309">
+  <link rel="apple-touch-icon" href="./assets/icon-180.png">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./css/app.css">
+  <title>GenAI Leader • NeuroEstudio PR000309</title>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-wrap">
+        <img src="./assets/icon-192.png" alt="GenAI Leader" class="brand-icon">
+        <div>
+          <div class="brand-title">GenAI Leader • PR000309</div>
+          <div class="brand-sub">Spanish-Modern • 19 Ene 2027</div>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <button type="button" class="nav-btn active" data-tab="home">🧭 Hoy &amp; Radar</button>
+        <button type="button" class="nav-btn" data-tab="library">📖 Biblioteca</button>
+        <button type="button" class="nav-btn" data-tab="matrix">🎯 Decisión X→Y</button>
+        <button type="button" class="nav-btn" data-tab="bank">📝 Banco (172)</button>
+        <button type="button" class="nav-btn" data-tab="plan">🗓️ 19 Ene &amp; Sync</button>
+      </nav>
+
+      <div class="header-pills">
+        <span id="header-readiness-pill" class="pill pill-primary">0% Listo</span>
+        <span id="header-sync-pill" class="pill" title="Estado de sincronización">📱 Local</span>
+        <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Cambiar tema claro u oscuro">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- TAB 1: HOY & RADAR -->
+    <section id="view-home" class="tab-view">
+      <div class="card hero-banner">
+        <div class="hero-top">
+          <div>
+            <div class="muted-on-hero">Examen Oficial • PR000309 • Spanish-Modern</div>
+            <div id="exam-countdown-text" class="hero-countdown">Calculando cuenta regresiva...</div>
+            <div class="muted-on-hero">Martes 19 Ene 2027 • Check-in 8:45 AM COT • 105 min (50–60 preg.)</div>
+          </div>
+          <div id="hero-sync-badge" class="pill" style="background: rgba(255,255,255,0.2); color: #fff; border-color: transparent;">
+            📱 Solo local
+          </div>
+        </div>
+        <div id="hero-stats-grid" class="hero-stats"></div>
+      </div>
+
+      <div id="session-arena-wrap" class="hidden"></div>
+
+      <div id="home-dashboard">
+        <div class="card">
+          <div class="section-heading">
+            <span>📡 Radar Oficial PR000309</span>
+            <span class="muted">Pesos: 30% / 35% / 20% / 15%</span>
+          </div>
+          <div id="radar-sections-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-heading">
+            <span>🩺 Dónde Tienes Más Dificultad</span>
+            <span id="blindspot-counter-pill" class="pill pill-red">🔴 0 Puntos Ciegos</span>
+          </div>
+          <p class="muted" style="margin-top: 0;">
+            Priorizado por efecto hipercorrección (🔴 fallos con seguridad), brechas (🟠), aciertos con duda (🟡) y repaso espaciado.
+          </p>
+          <div id="weak-subtopics-grid" class="grid-3"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-heading">
+            <span>🚀 6 Modos de Estudio (1 toque)</span>
+            <span id="due-today-pill" class="pill pill-amber">⏰ 0 por repasar hoy</span>
+          </div>
+          <div class="grid-3">
+            <button type="button" class="mode-card" data-mode="diagnostic">
+              <span class="mode-title">🧭 Diagnóstico Inicial</span>
+              <span class="mode-desc">20 preguntas calibradas 30/35/20/15% para mapear tu punto de partida real.</span>
+            </button>
+            <button type="button" class="mode-card" data-mode="weaknesses">
+              <span class="mode-title">🩺 Entrenar mis Puntos Débiles</span>
+              <span class="mode-desc">10 preguntas atacando tus 🔴 Puntos Ciegos, brechas y subtemas más débiles.</span>
+            </button>
+            <button type="button" class="mode-card" data-mode="confusion">
+              <span class="mode-title">⚔️ Duelo de Pares Confusos</span>
+              <span class="mode-desc">10 preguntas intercaladas entre conceptos que Google Cloud suele enfrentar.</span>
+            </button>
+            <button type="button" class="mode-card" data-mode="daily">
+              <span class="mode-title">⚡ Sprint Espaciado de Hoy</span>
+              <span class="mode-desc">10 preguntas combinando repasos vencidos (1-3-7-14 días) + material nuevo.</span>
+            </button>
+            <button type="button" class="mode-card" data-mode="sample25">
+              <span class="mode-title">🏆 Las 25 Sample Questions Oficiales</span>
+              <span class="mode-desc">Las 25 preguntas oficiales de muestra en Spanish-Modern tal como evalúa Google.</span>
+            </button>
+            <button type="button" class="mode-card" data-mode="exam55">
+              <span class="mode-title">⏱️ Simulacro Real Cronometrado</span>
+              <span class="mode-desc">55 preguntas proporcionales al examen real con reloj de 105:00 min y boletín S1–S4.</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: BIBLIOTECA -->
+    <section id="view-library" class="tab-view hidden">
+      <div class="card">
+        <div class="section-heading">
+          <span>📖 Biblioteca Profunda (16 Fichas • Mapas Dual-Coding)</span>
+        </div>
+        <input type="search" id="lib-search-input" placeholder="Buscar subtema, servicio (Agent Studio, Gemini Enterprise, SAIF)...">
+        <div class="toggle-row">
+          <div>
+            <div>⚡ Activar Reto Pre-Test antes de leer (UCLA)</div>
+            <div class="muted" style="font-size: 12px;">Intenta 1 pregunta clave antes de abrir la ficha para multiplicar la retención.</div>
+          </div>
+          <button type="button" id="pretest-toggle-btn" class="switch-btn on" role="switch" aria-checked="true" aria-label="Activar Reto Pre-Test"></button>
+        </div>
+        <div id="lib-section-filters" class="filter-row">
+          <button type="button" class="filter-pill active" data-lib-sec="ALL">Todas</button>
+          <button type="button" class="filter-pill" data-lib-sec="S0">S0 Estrategia</button>
+          <button type="button" class="filter-pill" data-lib-sec="S1">S1 30%</button>
+          <button type="button" class="filter-pill" data-lib-sec="S2">S2 35%</button>
+          <button type="button" class="filter-pill" data-lib-sec="S3">S3 20%</button>
+          <button type="button" class="filter-pill" data-lib-sec="S4">S4 15%</button>
+        </div>
+      </div>
+      <div id="library-cards-grid" class="grid-2"></div>
+    </section>
+
+    <!-- TAB 3: DECISIÓN X -> Y -->
+    <section id="view-matrix" class="tab-view hidden">
+      <div class="card">
+        <div class="section-heading">
+          <span>🎯 Matriz Decisión X→Y, Diccionario y Pares Confusos</span>
+        </div>
+        <input type="search" id="matrix-search-input" placeholder="Buscar palabra clave, producto antiguo, par confuso o caso...">
+        <div class="toggle-row">
+          <div>
+            <div>🙈 Ocultar respuestas para autoevaluar</div>
+            <div class="muted" style="font-size: 12px;">Toca cualquier tarjeta borrosa para revelar la respuesta correcta.</div>
+          </div>
+          <button type="button" id="blind-mode-btn" class="switch-btn" role="switch" aria-checked="false" aria-label="Ocultar respuestas para autoevaluar"></button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>🔄 Diccionario Oficial Spanish-Modern (14 Rebrandings)</span>
+        </div>
+        <div id="rebranding-grid" class="grid-2"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>🧭 Si el examen dice X → Elige Y (29 Reglas de Oro)</span>
+        </div>
+        <div id="decision-matrix-grid" class="grid-2"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>⚔️ 9 Duelos de Pares Confusos</span>
+        </div>
+        <div id="confusion-pairs-grid" class="grid-2"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>🏢 8 Casos de Éxito Oficiales de Google Cloud</span>
+        </div>
+        <div id="case-studies-grid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: BANCO (172) -->
+    <section id="view-bank" class="tab-view hidden">
+      <div class="card">
+        <div class="section-heading">
+          <span>📝 Banco Completo (172 Preguntas en Spanish-Modern)</span>
+          <span id="bank-count-pill" class="pill pill-primary">172 preguntas</span>
+        </div>
+        <div class="grid-2" style="margin-bottom: 10px;">
+          <input type="search" id="bank-search-input" placeholder="Buscar por enunciado, pista, regla o ID (ej. S1, C12)...">
+          <select id="bank-subtopic-select" aria-label="Filtrar por subtema">
+            <option value="ALL">Todos los subtemas (1.1 – 4.3)</option>
+          </select>
+        </div>
+        <div class="grid-2">
+          <select id="bank-section-select" aria-label="Filtrar por sección">
+            <option value="ALL">Todas las secciones (S1–S4)</option>
+            <option value="S1">S1: Aspectos básicos (30%)</option>
+            <option value="S2">S2: Oferta de Google Cloud (35%)</option>
+            <option value="S3">S3: Mejora de resultados (20%)</option>
+            <option value="S4">S4: Estrategias comerciales (15%)</option>
+          </select>
+          <select id="bank-source-select" aria-label="Filtrar por fuente">
+            <option value="ALL">Todas las fuentes</option>
+            <option value="sample">Sample Questions Oficiales (25)</option>
+            <option value="slides">Diapositivas Oficiales</option>
+            <option value="skills">Google Cloud Skills Boost</option>
+            <option value="mentor">Mentorías / Práctica</option>
+          </select>
+        </div>
+        <div id="bank-status-filters" class="filter-row">
+          <button type="button" class="filter-pill active" data-status="ALL">Todos</button>
+          <button type="button" class="filter-pill" data-status="blindspot">🔴 Punto Ciego</button>
+          <button type="button" class="filter-pill" data-status="gap">🟠 Fallada</button>
+          <button type="button" class="filter-pill" data-status="lucky">🟡 Con duda</button>
+          <button type="button" class="filter-pill" data-status="mastered">🟢 Dominada</button>
+          <button type="button" class="filter-pill" data-status="unanswered">⚪ Nueva</button>
+        </div>
+      </div>
+
+      <div id="bank-list"></div>
+      <div id="bank-more-wrap" class="hidden" style="text-align: center; margin-top: 12px;">
+        <button type="button" id="bank-load-more-btn" class="btn btn-outline">Cargar más preguntas</button>
+      </div>
+    </section>
+
+    <!-- TAB 5: 19 ENE & SYNC -->
+    <section id="view-plan" class="tab-view hidden">
+      <div class="card">
+        <div class="section-heading">
+          <span>📲 Instalar en iPhone (App Nativa Offline)</span>
+        </div>
+        <ol class="bullet-list">
+          <li>Abre esta URL en <strong>Safari</strong> de tu iPhone.</li>
+          <li>Toca el botón <strong>Compartir</strong> (cuadro con flecha hacia arriba) en la barra inferior.</li>
+          <li>Elige <strong>“Agregar a pantalla de inicio”</strong> y confirma <strong>“Agregar”</strong>.</li>
+        </ol>
+        <p class="muted" style="margin-bottom: 0;">
+          Una vez instalada, funciona 100% sin internet en modo pantalla completa y sincroniza tu progreso con tu Mac cuando vuelve la conexión.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>☁️ Sincronización iPhone ↔ Mac (GitHub Gist)</span>
+          <span id="sync-panel-badge" class="pill">📱 Local</span>
+        </div>
+        <p id="sync-status-detail" class="muted">Aún no conectado a Gist. Puedes estudiar offline sin límite o conectar un enlace mágico.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;">
+          <button type="button" id="sync-now-btn" class="btn btn-primary btn-sm">🔄 Sincronizar ahora</button>
+          <button type="button" id="sync-disconnect-btn" class="btn btn-danger btn-sm hidden">🔌 Desconectar Gist</button>
+        </div>
+
+        <div style="border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px;">
+          <div style="font-weight: 700; font-size: 14px; margin-bottom: 8px;">Conectar pegando enlace #sync=... o credenciales manuales</div>
+          <input type="text" id="sync-hash-input" placeholder="Pega aquí la URL con #sync=... o solo #sync=..." style="margin-bottom: 8px;">
+          <div class="grid-2" style="margin-bottom: 8px;">
+            <input type="text" id="sync-gist-id-input" placeholder="Gist ID (opcional si usas #sync=...)">
+            <input type="password" id="sync-token-input" placeholder="GitHub Token (scope gist)">
+          </div>
+          <button type="button" id="sync-connect-btn" class="btn btn-soft btn-sm">🔗 Guardar y conectar</button>
+        </div>
+
+        <div style="border-top: 1px solid var(--border); padding-top: 12px; margin-top: 14px;">
+          <div style="font-weight: 700; font-size: 14px; margin-bottom: 8px;">📋 Exportar / Importar Código de Respaldo</div>
+          <textarea id="backup-code-textarea" rows="3" placeholder="Toca 'Exportar respaldo' para generar tu código o pega uno aquí para restaurar..."></textarea>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px;">
+            <button type="button" id="export-backup-btn" class="btn btn-outline btn-sm">📤 Exportar respaldo</button>
+            <button type="button" id="import-backup-btn" class="btn btn-emerald btn-sm">📥 Importar respaldo</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>🗓️ Plan de Estudio de 6 Semanas (Hacia el 19 Ene 2027)</span>
+        </div>
+        <div id="study-plan-weeks"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-heading">
+          <span>✅ Checklist Oficial Guía del Examen (1.1 – 4.3)</span>
+        </div>
+        <div id="official-guide-checklist"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOBILE BOTTOM TAB BAR -->
+  <nav class="mobile-tabbar" aria-label="Navegación móvil">
+    <button type="button" class="tab-btn active" data-tab="home">
+      <span class="tab-ico">🧭</span>
+      <span>Hoy</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="library">
+      <span class="tab-ico">📖</span>
+      <span>Biblio</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="matrix">
+      <span class="tab-ico">🎯</span>
+      <span>X→Y</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="bank">
+      <span class="tab-ico">📝</span>
+      <span>Banco</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="plan">
+      <span class="tab-ico">🗓️</span>
+      <span>Sync</span>
+    </button>
+  </nav>
+
+  <!-- iOS BOTTOM-SHEET DRAWER -->
+  <div id="deep-sheet-modal" class="sheet-backdrop" aria-hidden="true">
+    <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-handle"></div>
+      <div id="sheet-body"></div>
+    </div>
+  </div>
+
+  <!-- NIH 15-SECOND WAKING REST MODAL -->
+  <div id="nih-pause-modal" class="nih-backdrop hidden" aria-hidden="true">
+    <div class="nih-card" role="dialog" aria-modal="true">
+      <h2 style="margin: 0 0 6px; font-size: 20px;">🧘 Pausa Neural NIH (15s)</h2>
+      <p class="muted" style="margin: 0;">
+        Estudios del NIH muestran que 10–15 segundos de reposo despierto sin mirar nada disparan la repetición neuronal <strong>20x</strong> y consolidan lo recién aprendido.
+      </p>
+      <div id="nih-countdown-circle" class="nih-circle">15</div>
+      <p id="nih-caption" class="muted" style="margin-bottom: 16px;">Respira profundo. Deja que tu hipocampo consolide las reglas.</p>
+      <button type="button" id="nih-close-btn" class="btn btn-primary" style="width: 100%;">Continuar</button>
+    </div>
+  </div>
+
+  <div id="toast-banner" class="toast hidden"></div>
+
+  <script defer src="./js/neuro-engine.js"></script>
+  <script defer src="./js/sync-engine.js"></script>
+  <script defer src="./js/ui-app.js"></script>
+</body>
+</html>
