@@ -26,5 +26,5 @@ actualizado: 2026-12-08
 
 ## Resuelto
 - `2026-12-08` Descargados PDFs oficiales de Google Cloud (`Guia_Oficial_Examen_GenAI_Leader_Espanol.pdf` y `Student Workbook`) e identificadas las traducciones exactas de `Spanish-Modern` y nuevos nombres de marca (`Agent Platform`, `Agent Studio`, `Agent Search`, `Gemini Enterprise`, `Gemini Notebook`, `Instrucciones basadas en funciones`).
-- `2026-12-08` Configurada identidad local de Git exclusivamente en `git-andres-patino` (`45313826+git-andres-patino@users.noreply.github.com`) para no mezclar jamás con `andres-innovbo`.
+- `2026-12-08` Configurada identidad local de Git exclusivamente en `git-andres-patino` (`45313826+git-andres-patino@users.noreply.github.com`) para no mezclar jamás con other accounts.
 - `2026-12-08` Creado Plano Maestro (`docs/superpowers/specs/2026-12-08-neuro-pwa-genai-leader-design.md`) con los 6 Brain Hacks de neurociencia aprobados por Andrés.
