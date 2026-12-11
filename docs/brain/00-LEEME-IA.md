@@ -26,11 +26,11 @@ Plataforma web progresiva (**PWA optimizada para iPhone y Mac**) y ecosistema co
 - **Andrés Patiño:** Dueño del proyecto y candidato al examen `PR000309` (estudia desde iPhone y Mac).
 
 ## Reglas que no se negocian
-- **Cuenta Git y GitHub 100 % en `git-andres-patino` (NUNCA `andres-innovbo`)** — porqué: es un proyecto personal de certificación de Andrés; tanto `git config --local user.name/email` como el remoto `git-andres-patino/genai-leader-estudio` deben pertenecer exclusivamente a `git-andres-patino`.
+- **Cuenta Git y GitHub 100 % en `git-andres-patino` (NUNCA other accounts)** — porqué: es un proyecto personal de certificación de Andrés; tanto `git config --local user.name/email` como el remoto `git-andres-patino/genai-leader-estudio` deben pertenecer exclusivamente a `git-andres-patino`.
 - **100 % Español `Spanish-Modern` con taxonomía oficial `1.1`–`4.3`** — porqué: el examen fue comprado en `Spanish-Modern` y Google actualizó los nombres de productos en la guía oficial en español (nota: [[2026-12-08-arquitectura-neuro-pwa-iphone]]).
 - **Aplicar los 6 Brain Hacks de neurociencia en la UX** — porqué: Andrés quiere hackear la comprensión y retención real (Hipercorrección, Pre-Test, Shuffling + Interrogación Elaborativa, Codificación Dual SVG, Duelo de Pares Confusos y Pausa Neural NIH de 15 s) (nota: [[2026-12-08-seis-hacks-neurociencia-aprendizaje]]).
 - **Optimización nativa para iPhone (iOS Safari + Home Screen PWA)** — porqué: su celular es un iPhone; requiere `safe-area-inset`, inputs `≥ 16px` sin zoom accidental, Service Worker offline y sincronización iPhone ↔ Mac porque iOS aísla `localStorage` en PWAs (nota: [[2026-12-08-arquitectura-neuro-pwa-iphone]]).
-- **Commits en formato LoggiApp (`<gitmoji> <type>(<scope>): <english subject>`) y cero secretos en Git** — porqué: regla global de repositorios de Andrés.
+- **Commits en Conventional Commits + gitmoji (`<gitmoji> <type>(<scope>): <english subject>`) y cero secretos en Git** — porqué: regla global de repositorios de Andrés.
 
 ## Glosario Crítico (`Spanish-Modern` en Examen `PR000309`)
 - **`Agent Platform` / `Gemini Enterprise Agent Platform`**: Nombre actualizado de *Vertex AI* en la Guía Oficial en español.
