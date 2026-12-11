@@ -10,8 +10,8 @@
 
 ## Global Constraints
 
-- **Cuenta Git/GitHub exclusiva:** `git-andres-patino` (`45313826+git-andres-patino@users.noreply.github.com`). NUNCA usar `andres-innovbo`.
-- **Formato obligatorio de commits (LoggiApp):** `<gitmoji> <type>(<scope>): <subject en inglés, imperativo, sin punto final>`.
+- **Cuenta Git/GitHub exclusiva:** `git-andres-patino` (`45313826+git-andres-patino@users.noreply.github.com`). NUNCA usar other accounts.
+- **Formato obligatorio de commits (Conventional Commits):** `<gitmoji> <type>(<scope>): <subject en inglés, imperativo, sin punto final>`.
 - **Idioma 100 % Español (`Spanish-Modern`):** Las 172 preguntas, opciones, explicaciones, fichas de documentación y textos de interfaz deben estar en español usando los términos oficiales del PDF `data-sources/exam_guide_spanish.md` (`Agent Platform`, `Agent Studio`, `Agent Search`, `Gemini Enterprise`, `Gemini Notebook`, `Paquete de interacción con los clientes de Google`, `Instrucciones basadas en funciones`, `Fundamentación`, `Generación mejorada por recuperación [RAG]`, `Top-P [muestreo de núcleo]`, `Monitoreo de las desviaciones`, `Interacción humana [HITL]`).
 - **Cero secretos en Git:** Jamás incluir tokens de GitHub en ningún archivo rastreado. El payload de sincronización viaja únicamente en `#sync=...` dentro de `sync-qr-local.html` (ignorado en `.gitignore`).
 - **Requisitos iOS Safari / iPhone PWA:** Todo `<input>`, `<select>` y `<textarea>` debe tener `font-size: 16px` mínimo (evita zoom forzado en iPhone); barra inferior con `padding-bottom: calc(10px + env(safe-area-inset-bottom))`; meta tags `apple-mobile-web-app-capable` y `viewport-fit=cover`.
